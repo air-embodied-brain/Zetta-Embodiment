@@ -1,0 +1,41 @@
+name: Deploy RSR website
+
+on:
+  push:
+    branches: [feat/rsr]
+    paths:
+      - website/**
+      - .github/workflows/rsr-pages.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rsr-github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out the website from this feature-branch commit
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: website
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload the static website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: website
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
