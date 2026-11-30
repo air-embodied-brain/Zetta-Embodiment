@@ -1,0 +1,108 @@
+{
+  "task": "ChargePhone",
+  "episode": "charge_phone_3--episode090",
+  "scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode090/scene_charger_v7_phone160_case55_stock_lift29_fullclose",
+  "source_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode090/scene_charger_v7_phone160_case50",
+  "dimensions_mm": {
+    "phone": {
+      "body_length": 159.9999964237213
+    },
+    "spare_earphone": {
+      "body_width_without_loop": 50.00000074505806
+    }
+  },
+  "pose_refit": {
+    "three_view_checks": {
+      "front": {
+        "frame_index": 0,
+        "status": "manual_silhouette_center",
+        "center_residual_px": [
+          7.962319270196076,
+          11.742605479697374
+        ],
+        "iou": 0.46
+      },
+      "left": {
+        "frame_index": 0,
+        "status": "behind_view"
+      },
+      "right": {
+        "frame_index": 0,
+        "status": "matched",
+        "center_residual_px": [
+          -3.1994648384948903,
+          1.0608375089698256
+        ],
+        "iou": 0.6610239290718251
+      }
+    },
+    "grasp_time_s": 4.62986328,
+    "release_time_s": 11.702281061,
+    "original_release_center_charger_mm": [
+      -37.718476200963025,
+      9.840798435085174,
+      112.68068652390495
+    ],
+    "decision": "multiview silhouette correction within existing grasp/release tolerance",
+    "pose_updates": {
+      "phone": {
+        "xy_delta_mm": [
+          0.014970200060250391,
+          -1.9507712862273558
+        ]
+      }
+    }
+  },
+  "scene_sha256": "e135591acd4f8f88aeac57d2f5c10a8559549bb0d74bdd76e89832b8f86f3ec7",
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 4.630478135,
+    "last_grasp_dispatch_s": 4.630478135,
+    "release_dispatch_s": 11.703959473,
+    "target_xy_adjustment_mm": [
+      -0.7675752713847128,
+      0.3201467879755526
+    ],
+    "estimated_release_before_charger_mm": [
+      -36.81558352704029,
+      -0.304613186006053,
+      102.98758438000988
+    ],
+    "estimated_release_after_charger_mm": [
+      -37.55577563505197,
+      -0.2960532874939359,
+      103.36667293756196
+    ],
+    "stock_grasp_point_above_table_mm": 27.805829038430872,
+    "right_hand_origin_above_table_before_mm": 215.11070338676564,
+    "right_hand_origin_above_table_after_mm": 205.11070358776905
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          -0.009293263,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "dispatched_gripper_commands",
+      "transitions": [
+        [
+          -0.007034202,
+          false
+        ],
+        [
+          4.630478135,
+          true
+        ],
+        [
+          11.703959473,
+          false
+        ]
+      ]
+    }
+  }
+}

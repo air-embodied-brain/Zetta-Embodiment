@@ -1,0 +1,901 @@
+{
+  "schema_version": "arx.isaac.physical_replay.v1",
+  "passed": false,
+  "engine": "Isaac Sim / PhysX",
+  "physics_dt_s": 0.0016666666666666668,
+  "kinematic_joint_teleport_each_step": false,
+  "robot_pose_resets_after_initialization": 0,
+  "objects_prescribed": false,
+  "task_success_certified": false,
+  "complete_episode": true,
+  "source_states": 537,
+  "reference_joint_offsets_m": {
+    "joint_lift": 0.3
+  },
+  "gripper_clipped_samples": {
+    "left": 0,
+    "right": 0
+  },
+  "input_sha256": {
+    "stage": "5e1c4ef7179e129f2e2e25e5cff44947ada88f6b150dad4f725fdef3299d364f",
+    "binding": "63bfaa731f5eb7a6958b18f6e3d9faff77efe6ecc49d44ce6443abf7fa79c7d1",
+    "calibration": "5bef3e5cff21c820f4a4ab5b551cf31d8607400120e374b476b07940eb7ab353",
+    "urdf": "2b21a9aeec4763714982b959daf5b41f36e34f5af96a0062d41d5760cee6c047",
+    "states": "a2d4edded4573db3463f1621fb7761848963acebbdf4df996517b17b6d8aa497",
+    "settings": "9da6866fedb9fc51813e29f738506b06f6ae0d721d1168e0a9727dc3bf1edec7"
+  },
+  "limitations": [
+    "Trajectory tracking is not hardware-identified actuator control.",
+    "SDK lift height * 0.01 is provisional per calibration.",
+    "Convex robot collision approximations need scene-specific contact review.",
+    "Ideal robot gravity compensation enabled explicitly; props retain gravity."
+  ],
+  "isaac_version": "5.1.0-rc.19+release.26219.9c81211b.gl",
+  "scene_dependency_sha256": {
+    "foam_cream.png": "afa915d3b62154b93b6de051411bf6943d3c898d67baf93fa7626db841190097",
+    "foam_ochre.png": "1459b335ed5d602a01fc60a1338c708dbe07016ae5b932a4133a25419e331a31",
+    "scene.usd": "5e1c4ef7179e129f2e2e25e5cff44947ada88f6b150dad4f725fdef3299d364f"
+  },
+  "drives": {
+    "joint_wheel1": {
+      "max_force": 10.0,
+      "stiffness": 400.0,
+      "damping": 40.0,
+      "effort_source": "explicit_estimate"
+    },
+    "joint_wheel2": {
+      "max_force": 10.0,
+      "stiffness": 400.0,
+      "damping": 40.0,
+      "effort_source": "explicit_estimate"
+    },
+    "joint_wheel3": {
+      "max_force": 10.0,
+      "stiffness": 400.0,
+      "damping": 40.0,
+      "effort_source": "explicit_estimate"
+    },
+    "joint_lift": {
+      "max_force": 100.0,
+      "stiffness": 4000.0,
+      "damping": 80.0,
+      "effort_source": "URDF"
+    },
+    "joint_h_1": {
+      "max_force": 10.0,
+      "stiffness": 400.0,
+      "damping": 40.0,
+      "effort_source": "explicit_estimate"
+    },
+    "joint_h_2": {
+      "max_force": 10.0,
+      "stiffness": 400.0,
+      "damping": 40.0,
+      "effort_source": "explicit_estimate"
+    },
+    "left_catch_joint1": {
+      "max_force": 20.0,
+      "stiffness": 4000.0,
+      "damping": 80.0,
+      "effort_source": "explicit_estimate"
+    },
+    "left_catch_joint2": {
+      "max_force": 20.0,
+      "stiffness": 4000.0,
+      "damping": 80.0,
+      "effort_source": "explicit_estimate"
+    },
+    "left_arm_joint6": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "left_arm_joint5": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "left_arm_joint4": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "left_arm_joint3": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "left_arm_joint2": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "left_arm_joint1": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "right_catch_joint1": {
+      "max_force": 18.0,
+      "stiffness": 1600.0,
+      "damping": 21.0,
+      "effort_source": "explicit_estimate"
+    },
+    "right_catch_joint2": {
+      "max_force": 18.0,
+      "stiffness": 1600.0,
+      "damping": 21.0,
+      "effort_source": "explicit_estimate"
+    },
+    "right_arm_joint6": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "right_arm_joint5": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "right_arm_joint4": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "right_arm_joint3": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "right_arm_joint2": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    },
+    "right_arm_joint1": {
+      "max_force": 100.0,
+      "stiffness": 3000.0,
+      "damping": 70.0,
+      "effort_source": "explicit_estimate"
+    }
+  },
+  "native_body_properties": {
+    "base_link": {
+      "physics:centerOfMass": "(0.0153000755, -0.003971279, 0.21685784)",
+      "physics:diagonalInertia": "(2.2409127, 7.9105973, 8.073136)",
+      "physics:mass": "67.7696533203125",
+      "physics:principalAxes": "(0.52998203, 0.49139807, 0.5167567, -0.45892206)"
+    },
+    "wheel_1": {
+      "physics:centerOfMass": "(-0.0013052206, 0.0022598673, 1.3189704e-7)",
+      "physics:diagonalInertia": "(0.006629, 0.0066290405, 0.01223596)",
+      "physics:mass": "4.248030185699463",
+      "physics:principalAxes": "(-0.3535389, 0.6123808, -0.3535389, -0.6123808)"
+    },
+    "wheel_2": {
+      "physics:centerOfMass": "(-0.0013052206, -0.0022598673, -1.3189704e-7)",
+      "physics:diagonalInertia": "(0.006629, 0.0066290405, 0.01223596)",
+      "physics:mass": "4.248030185699463",
+      "physics:principalAxes": "(0.6123808, -0.3535389, 0.6123808, 0.3535389)"
+    },
+    "wheel_3": {
+      "physics:centerOfMass": "(0.0026089442, -1.3189704e-7, 2.869568e-7)",
+      "physics:diagonalInertia": "(0.006629, 0.006629, 0.012235)",
+      "physics:mass": "4.248030185699463",
+      "physics:principalAxes": "(0.5, 0.5, 0.5, 0.5)"
+    },
+    "lift_1": {
+      "physics:centerOfMass": "(-0.139569, -0.07061718, 0.073237985)",
+      "physics:diagonalInertia": "(0.17814997, 0.18246382, 0.3020812)",
+      "physics:mass": "17.3874454498291",
+      "physics:principalAxes": "(-0.07177893, 0.7171821, 0.68926495, -0.073562935)"
+    },
+    "h_base_link": {
+      "physics:centerOfMass": "(-0.0020743078, -1.5307881e-8, -0.024619862)",
+      "physics:diagonalInertia": "(0.0003889793, 0.000452, 0.0005340207)",
+      "physics:mass": "0.9930933713912964",
+      "physics:principalAxes": "(0, 0.9982509, 0, -0.05911992)"
+    },
+    "h_link1_1": {
+      "physics:centerOfMass": "(-1.3121513e-8, -0.0017956601, -0.040448558)",
+      "physics:diagonalInertia": "(0.0005167847, 0.0006842153, 0.000714)",
+      "physics:mass": "1.1585686206817627",
+      "physics:principalAxes": "(-0.07379768, 0.7032453, -0.07379768, 0.7032453)"
+    },
+    "h_link2_1": {
+      "physics:centerOfMass": "(0.030815937, -0.022504712, -0.06592404)",
+      "physics:diagonalInertia": "(0.004261322, 0.004761745, 0.0064329333)",
+      "physics:mass": "1.5752562284469604",
+      "physics:principalAxes": "(0.9146055, 0.042645793, 0.081610665, -0.393723)"
+    },
+    "left_base_link": {
+      "physics:centerOfMass": "(-0.00014560501, -0.00007271801, -0.031593543)",
+      "physics:diagonalInertia": "(0.0005235579, 0.0005267759, 0.00053866627)",
+      "physics:mass": "1.1276471614837646",
+      "physics:principalAxes": "(0.9875805, 0.0974954, 0.062911905, 0.105931684)"
+    },
+    "left_link1": {
+      "physics:centerOfMass": "(0.005695029, 0.007271966, -0.020896954)",
+      "physics:diagonalInertia": "(0.00012527368, 0.0002643091, 0.0003324172)",
+      "physics:mass": "0.28144779801368713",
+      "physics:principalAxes": "(-0.35949332, -0.51501423, 0.72532463, 0.28183168)"
+    },
+    "left_link2": {
+      "physics:centerOfMass": "(-0.13152163, -0.014795829, 0.00003909378)",
+      "physics:diagonalInertia": "(0.0017960046, 0.044190995, 0.044232998)",
+      "physics:mass": "3.273832321166992",
+      "physics:principalAxes": "(-0.70321023, 0.70946074, -0.032981277, 0.03275691)"
+    },
+    "left_link3": {
+      "physics:centerOfMass": "(0.14640976, -0.03950335, -0.05515633)",
+      "physics:diagonalInertia": "(0.0024694894, 0.02610536, 0.026302151)",
+      "physics:mass": "2.8273308277130127",
+      "physics:principalAxes": "(0.7739234, 0.6306857, 0.010066886, -0.056362472)"
+    },
+    "left_link4": {
+      "physics:centerOfMass": "(0.039690033, -0.025382087, -0.03336981)",
+      "physics:diagonalInertia": "(0.00027149988, 0.00072783104, 0.00083266903)",
+      "physics:mass": "0.3614635169506073",
+      "physics:principalAxes": "(0.10185836, 0.45157084, 0.06967278, 0.88365966)"
+    },
+    "left_link5": {
+      "physics:centerOfMass": "(0.0035114952, -0.00032438367, 0.053397693)",
+      "physics:diagonalInertia": "(0.0006843493, 0.0021578283, 0.0022268223)",
+      "physics:mass": "1.682735562324524",
+      "physics:principalAxes": "(0.025328701, -0.66676164, 0.021369418, 0.7445339)"
+    },
+    "left_link6": {
+      "physics:centerOfMass": "(0.046061512, -0.0040337583, -0.02029845)",
+      "physics:diagonalInertia": "(0.0010734686, 0.0026847643, 0.0029027672)",
+      "physics:mass": "1.617586612701416",
+      "physics:principalAxes": "(0.033236366, 0.5300911, -0.021057727, 0.84702736)"
+    },
+    "left_link7": {
+      "physics:centerOfMass": "(0.02269637, 0.06755852, 0.008381662)",
+      "physics:diagonalInertia": "(0.000091578, 0.0001373477, 0.00016207431)",
+      "physics:mass": "0.2504715621471405",
+      "physics:principalAxes": "(-0.61413133, 0.77585536, 0.034815364, -0.14028206)"
+    },
+    "left_link8": {
+      "physics:centerOfMass": "(0.01062065, -0.070473954, 0.0022902966)",
+      "physics:diagonalInertia": "(0.00008867486, 0.00014307015, 0.00016425499)",
+      "physics:mass": "0.2504715621471405",
+      "physics:principalAxes": "(-0.56823975, 0.7796467, -0.039442357, 0.2601902)"
+    },
+    "right_base_link": {
+      "physics:centerOfMass": "(-0.00014560501, -0.00007271801, -0.031593543)",
+      "physics:diagonalInertia": "(0.0005235579, 0.0005267759, 0.00053866627)",
+      "physics:mass": "1.1276471614837646",
+      "physics:principalAxes": "(0.9875805, 0.0974954, 0.062911905, 0.105931684)"
+    },
+    "right_link11": {
+      "physics:centerOfMass": "(0.005695029, 0.007271966, -0.020896954)",
+      "physics:diagonalInertia": "(0.00012527368, 0.0002643091, 0.0003324172)",
+      "physics:mass": "0.28144779801368713",
+      "physics:principalAxes": "(-0.35949332, -0.51501423, 0.72532463, 0.28183168)"
+    },
+    "right_link12": {
+      "physics:centerOfMass": "(-0.13152163, -0.014795829, 0.00003909378)",
+      "physics:diagonalInertia": "(0.0017960046, 0.044190995, 0.044232998)",
+      "physics:mass": "3.273832321166992",
+      "physics:principalAxes": "(-0.70321023, 0.70946074, -0.032981277, 0.03275691)"
+    },
+    "right_link13": {
+      "physics:centerOfMass": "(0.14640976, -0.03950335, -0.05515633)",
+      "physics:diagonalInertia": "(0.0024694894, 0.02610536, 0.026302151)",
+      "physics:mass": "2.8273308277130127",
+      "physics:principalAxes": "(0.7739234, 0.6306857, 0.010066886, -0.056362472)"
+    },
+    "right_link14": {
+      "physics:centerOfMass": "(0.039690033, -0.025382087, -0.03336981)",
+      "physics:diagonalInertia": "(0.00027149988, 0.00072783104, 0.00083266903)",
+      "physics:mass": "0.3614635169506073",
+      "physics:principalAxes": "(0.10185836, 0.45157084, 0.06967278, 0.88365966)"
+    },
+    "right_link15": {
+      "physics:centerOfMass": "(0.0035114952, -0.00032438367, 0.053397693)",
+      "physics:diagonalInertia": "(0.0006843493, 0.0021578283, 0.0022268223)",
+      "physics:mass": "1.682735562324524",
+      "physics:principalAxes": "(0.025328701, -0.66676164, 0.021369418, 0.7445339)"
+    },
+    "right_link16": {
+      "physics:centerOfMass": "(0.046061512, -0.0040337583, -0.02029845)",
+      "physics:diagonalInertia": "(0.0010734686, 0.0026847643, 0.0029027672)",
+      "physics:mass": "1.617586612701416",
+      "physics:principalAxes": "(0.033236366, 0.5300911, -0.021057727, 0.84702736)"
+    },
+    "right_link17": {
+      "physics:centerOfMass": "(0.02269637, 0.06755852, 0.008381662)",
+      "physics:diagonalInertia": "(0.000091578, 0.0001373477, 0.00016207431)",
+      "physics:mass": "0.2504715621471405",
+      "physics:principalAxes": "(-0.61413133, 0.77585536, 0.034815364, -0.14028206)"
+    },
+    "right_link18": {
+      "physics:centerOfMass": "(0.01062065, -0.070473954, 0.0022902966)",
+      "physics:diagonalInertia": "(0.00008867486, 0.00014307015, 0.00016425499)",
+      "physics:mass": "0.2504715621471405",
+      "physics:principalAxes": "(-0.56823975, 0.7796467, -0.039442357, 0.2601902)"
+    },
+    "SpongeEraser": {
+      "physics:centerOfMass": "(-inf, -inf, -inf)",
+      "physics:diagonalInertia": "(0, 0, 0)",
+      "physics:mass": "0.03799999877810478",
+      "physics:principalAxes": "(0, 0, 0, 0)"
+    }
+  },
+  "robot_collision_links": [
+    "base_link",
+    "wheel_1",
+    "wheel_2",
+    "wheel_3",
+    "lift_1",
+    "h_base_link",
+    "h_link1_1",
+    "h_link2_1",
+    "left_arm_base_link",
+    "left_arm_left_catch",
+    "left_arm_right_catch",
+    "left_arm_link6",
+    "left_arm_link5",
+    "left_arm_link4",
+    "left_arm_link3",
+    "left_arm_link2",
+    "left_arm_link1",
+    "right_arm_base_link",
+    "right_arm_left_catch",
+    "right_arm_right_catch",
+    "right_arm_link6",
+    "right_arm_link5",
+    "right_arm_link4",
+    "right_arm_link3",
+    "right_arm_link2",
+    "right_arm_link1"
+  ],
+  "mechanical_neighbor_collision_exclusions": [
+    [
+      "base_link",
+      "wheel_1"
+    ],
+    [
+      "base_link",
+      "wheel_2"
+    ],
+    [
+      "base_link",
+      "wheel_3"
+    ],
+    [
+      "base_link",
+      "lift_1"
+    ],
+    [
+      "base_link",
+      "h_base_link"
+    ],
+    [
+      "base_link",
+      "left_arm_base_link"
+    ],
+    [
+      "base_link",
+      "right_arm_base_link"
+    ],
+    [
+      "lift_1",
+      "h_base_link"
+    ],
+    [
+      "lift_1",
+      "h_link1_1"
+    ],
+    [
+      "lift_1",
+      "left_arm_base_link"
+    ],
+    [
+      "lift_1",
+      "left_arm_link1"
+    ],
+    [
+      "lift_1",
+      "right_arm_base_link"
+    ],
+    [
+      "lift_1",
+      "right_arm_link1"
+    ],
+    [
+      "h_base_link",
+      "h_link1_1"
+    ],
+    [
+      "h_base_link",
+      "left_arm_base_link"
+    ],
+    [
+      "h_base_link",
+      "left_arm_link1"
+    ],
+    [
+      "h_base_link",
+      "right_arm_base_link"
+    ],
+    [
+      "h_base_link",
+      "right_arm_link1"
+    ],
+    [
+      "h_link1_1",
+      "h_link2_1"
+    ],
+    [
+      "h_link1_1",
+      "left_arm_base_link"
+    ],
+    [
+      "h_link1_1",
+      "right_arm_base_link"
+    ],
+    [
+      "left_arm_base_link",
+      "left_arm_link1"
+    ],
+    [
+      "left_arm_base_link",
+      "right_arm_base_link"
+    ],
+    [
+      "left_arm_base_link",
+      "right_arm_link1"
+    ],
+    [
+      "left_arm_left_catch",
+      "left_arm_link6"
+    ],
+    [
+      "left_arm_right_catch",
+      "left_arm_link6"
+    ],
+    [
+      "left_arm_link6",
+      "left_arm_link5"
+    ],
+    [
+      "left_arm_link5",
+      "left_arm_link4"
+    ],
+    [
+      "left_arm_link4",
+      "left_arm_link3"
+    ],
+    [
+      "left_arm_link3",
+      "left_arm_link2"
+    ],
+    [
+      "left_arm_link2",
+      "left_arm_link1"
+    ],
+    [
+      "left_arm_link1",
+      "right_arm_base_link"
+    ],
+    [
+      "right_arm_base_link",
+      "right_arm_link1"
+    ],
+    [
+      "right_arm_left_catch",
+      "right_arm_link6"
+    ],
+    [
+      "right_arm_right_catch",
+      "right_arm_link6"
+    ],
+    [
+      "right_arm_link6",
+      "right_arm_link5"
+    ],
+    [
+      "right_arm_link5",
+      "right_arm_link4"
+    ],
+    [
+      "right_arm_link4",
+      "right_arm_link3"
+    ],
+    [
+      "right_arm_link3",
+      "right_arm_link2"
+    ],
+    [
+      "right_arm_link2",
+      "right_arm_link1"
+    ]
+  ],
+  "head_housing_collision_exclusions": [
+    [
+      "/PlacedRobot/Bodies/h_link2_1",
+      "/PlacedRobot/Bodies/right_link14"
+    ],
+    [
+      "/PlacedRobot/Bodies/h_link2_1",
+      "/PlacedRobot/Bodies/right_link15"
+    ],
+    [
+      "/PlacedRobot/Bodies/h_link2_1",
+      "/PlacedRobot/Bodies/right_link13"
+    ]
+  ],
+  "wipe_board_contact_model": {
+    "stiffness": 1500.0,
+    "damping": 28.0,
+    "static_friction": 0.18,
+    "dynamic_friction": 0.13
+  },
+  "solver_max_depenetration_velocity_m_s": 1.0,
+  "robot_gravity_compensation": true,
+  "reset_link_transform_corrections": {
+    "base_link": 0.0,
+    "wheel_1": 0.0,
+    "wheel_2": 0.0,
+    "wheel_3": 0.0,
+    "lift_1": 0.015964754001927317,
+    "h_base_link": 1.9999999999999987,
+    "left_arm_base_link": 1.9999999999999987,
+    "right_arm_base_link": 1.9999999999999987,
+    "h_link1_1": 1.9999999999999987,
+    "h_link2_1": 1.9475843651384683,
+    "left_arm_link1": 1.9999999999999987,
+    "right_arm_link1": 1.9999999999999987,
+    "left_arm_link2": 1.9971344023760684,
+    "right_arm_link2": 1.999886478215128,
+    "left_arm_link3": 1.9983632985621642,
+    "right_arm_link3": 1.9999988357655756,
+    "left_arm_link4": 1.997105471486833,
+    "right_arm_link4": 1.9985434889262268,
+    "left_arm_link5": 1.997105471486833,
+    "right_arm_link5": 1.9985434889262266,
+    "left_arm_link6": 1.9923143818372409,
+    "right_arm_link6": 1.9862847947734634,
+    "left_arm_left_catch": 1.9923143818372409,
+    "left_arm_right_catch": 1.9923143818372409,
+    "right_arm_left_catch": 1.9862847947734634,
+    "right_arm_right_catch": 1.9862847947734634
+  },
+  "fixed_joint_positions": {
+    "joint_lift": 0.49021705627441403
+  },
+  "fixed_joint_body_paths": {
+    "joint_lift": [
+      "/PlacedRobot/Bodies/base_link",
+      "/PlacedRobot/Bodies/lift_1"
+    ]
+  },
+  "fixed_joint_method": "USD fixed joint with displacement baked into parent frame",
+  "reset_constraint_frames": {
+    "robot_world_fixed": {
+      "translation": [
+        -4.8847685008013286e-08,
+        4.550195287222891e-08,
+        3.6721229529357302e-09
+      ],
+      "rotvec": [
+        0.0,
+        0.0,
+        -7.3465418402723915e-09
+      ]
+    },
+    "joint_wheel1": {
+      "translation": [
+        -6.0977303206755096e-09,
+        7.676488333885345e-09,
+        6.705522526129215e-10
+      ],
+      "rotvec": [
+        0.0,
+        0.0,
+        -1.6773732017061676e-18
+      ]
+    },
+    "joint_wheel2": {
+      "translation": [
+        -6.097729765563997e-09,
+        -7.676487889796135e-09,
+        6.705522526129215e-10
+      ],
+      "rotvec": [
+        0.0,
+        0.0,
+        -2.989062928718545e-17
+      ]
+    },
+    "joint_wheel3": {
+      "translation": [
+        -6.080627334981159e-09,
+        -2.220446049250313e-16,
+        6.705522526129215e-10
+      ],
+      "rotvec": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "joint_h_1": {
+      "translation": [
+        8.94067042622737e-11,
+        -4.440892098500626e-16,
+        0.0
+      ],
+      "rotvec": [
+        0.009727478027343753,
+        1.0000008557272446e-24,
+        -4.247475948585093e-24
+      ]
+    },
+    "joint_h_2": {
+      "translation": [
+        3.7252867457482353e-10,
+        0.0,
+        -1.60932578374684e-09
+      ],
+      "rotvec": [
+        0.3252077102661132,
+        -2.113195702452299e-17,
+        -2.4141338645087883e-17
+      ]
+    },
+    "h_fixed": {
+      "translation": [
+        7.139205671080617e-09,
+        2.9802338374906867e-10,
+        7.314677752390253e-10
+      ],
+      "rotvec": [
+        -9.721778801672147e-25,
+        7.657137264885979e-16,
+        2.70027856932137e-17
+      ]
+    },
+    "left_joint7": {
+      "translation": [
+        -0.04363763924598499,
+        -2.386690844957684e-10,
+        -1.1175882441705198e-10
+      ],
+      "rotvec": [
+        -5.3601321809317485e-18,
+        -9.68761274941839e-18,
+        3.040884386967085e-20
+      ]
+    },
+    "left_joint8": {
+      "translation": [
+        0.04363764355816274,
+        1.0381140391757526e-09,
+        -1.1175882441705198e-10
+      ],
+      "rotvec": [
+        -5.3601321809317485e-18,
+        -9.68761274941839e-18,
+        3.040884386967085e-20
+      ]
+    },
+    "left_joint6": {
+      "translation": [
+        -1.993143428080657e-10,
+        9.657274979701924e-11,
+        1.1920930909070648e-10
+      ],
+      "rotvec": [
+        -0.10471534729003909,
+        1.2955146881482698e-10,
+        1.6322217992373398e-16
+      ]
+    },
+    "left_joint5": {
+      "translation": [
+        1.1920930909070648e-10,
+        -1.5380389739583222e-09,
+        1.9025803155159338e-10
+      ],
+      "rotvec": [
+        -0.08449649810791013,
+        1.3954152799770896e-17,
+        -6.331307260181082e-18
+      ]
+    },
+    "left_joint4": {
+      "translation": [
+        -9.764655750643669e-11,
+        -1.6522569978860702e-09,
+        -1.3411045607369942e-09
+      ],
+      "rotvec": [
+        -0.018882751464843753,
+        -3.3154513397469723e-11,
+        1.711120381322174e-17
+      ]
+    },
+    "left_joint3": {
+      "translation": [
+        -1.3792391673206339e-09,
+        1.179410169527273e-08,
+        0.0
+      ],
+      "rotvec": [
+        0.01850128173828123,
+        3.248471196039428e-11,
+        -5.911827240823667e-17
+      ]
+    },
+    "left_joint2": {
+      "translation": [
+        -3.370315138084834e-10,
+        -9.020815205929011e-10,
+        -1.6093254506799326e-09
+      ],
+      "rotvec": [
+        -0.07572269439697267,
+        -1.329546254412144e-10,
+        9.987540157768318e-17
+      ]
+    },
+    "left_joint1": {
+      "translation": [
+        -9.834766334648748e-10,
+        -4.440892098500626e-16,
+        0.0
+      ],
+      "rotvec": [
+        0.03376102275980826,
+        2.774503604472397e-17,
+        -9.370527363712087e-19
+      ]
+    },
+    "arm_left_fixed": {
+      "translation": [
+        4.364013150848223e-09,
+        -7.152557102152457e-09,
+        2.1119115345413775e-09
+      ],
+      "rotvec": [
+        -9.721778801672147e-25,
+        7.657137264885979e-16,
+        2.70027856932137e-17
+      ]
+    },
+    "right_joint17": {
+      "translation": [
+        -0.03840027152061176,
+        -2.2947332922740316e-10,
+        -1.1175838032784213e-10
+      ],
+      "rotvec": [
+        3.744051182895837e-19,
+        -9.303362180093089e-18,
+        -1.748842783250695e-17
+      ]
+    },
+    "right_joint18": {
+      "translation": [
+        0.038400275832790154,
+        1.0289187279965972e-09,
+        -1.1175860237244706e-10
+      ],
+      "rotvec": [
+        3.744051182895837e-19,
+        -9.303362180093089e-18,
+        -1.748842783250695e-17
+      ]
+    },
+    "right_joint16": {
+      "translation": [
+        -1.993152309864854e-10,
+        9.657274979701924e-11,
+        1.1920930909070648e-10
+      ],
+      "rotvec": [
+        -0.15621376037597662,
+        1.9326415097529975e-10,
+        -6.962836193153236e-17
+      ]
+    },
+    "right_joint15": {
+      "translation": [
+        1.1920908704610156e-10,
+        -1.5380379192464488e-09,
+        1.9025758746238353e-10
+      ],
+      "rotvec": [
+        0.01189594063907861,
+        -9.811595449595918e-18,
+        6.299038104551114e-18
+      ]
+    },
+    "right_joint14": {
+      "translation": [
+        -9.764744568485639e-11,
+        -1.6522569978860702e-09,
+        -1.3411045607369942e-09
+      ],
+      "rotvec": [
+        -0.05245304107666016,
+        -9.209755045987059e-11,
+        5.617802036689025e-17
+      ]
+    },
+    "right_joint13": {
+      "translation": [
+        -1.3792402775436585e-09,
+        1.1794102361406544e-08,
+        0.0
+      ],
+      "rotvec": [
+        0.013542175292968753,
+        2.3777484234236294e-11,
+        -1.3884700715140343e-16
+      ]
+    },
+    "right_joint12": {
+      "translation": [
+        -3.37032624031508e-10,
+        -9.020815205929011e-10,
+        -1.609325561702235e-09
+      ],
+      "rotvec": [
+        -0.015068054199218753,
+        -2.6456632515740397e-11,
+        -1.5721276290550889e-16
+      ]
+    },
+    "right_joint11": {
+      "translation": [
+        -9.834766334648748e-10,
+        -2.220446049250313e-16,
+        0.0
+      ],
+      "rotvec": [
+        -0.09136295490132466,
+        2.7678309744772778e-17,
+        2.5358337735049424e-18
+      ]
+    },
+    "arm_right_fixed": {
+      "translation": [
+        4.364013150848223e-09,
+        -7.15255676908555e-09,
+        2.1119115345413775e-09
+      ],
+      "rotvec": [
+        -9.721778801672147e-25,
+        7.657137264885979e-16,
+        2.70027856932137e-17
+      ]
+    },
+    "joint_lift": {
+      "translation": [
+        -1.38282775230536e-08,
+        -2.9802316170446375e-10,
+        -6.994005374849621e-10
+      ],
+      "rotvec": [
+        -5.5642064085630315e-18,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

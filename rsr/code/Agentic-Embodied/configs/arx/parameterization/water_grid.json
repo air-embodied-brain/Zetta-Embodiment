@@ -1,0 +1,9 @@
+{
+  "schema_version": "arx.scene_sweep.v1",
+  "grid": [
+    {"object": "table", "field": "translation_m", "axis": "z", "values": [0.0, 0.03]},
+    {"object": "kettle", "field": "translation_m", "axis": "x", "values": [0.0, -0.05, -0.10]},
+    {"object": "kettle", "field": "translation_m", "axis": "y", "values": [0.0, -0.05, -0.10]},
+    {"object": "kettle", "field": "rotation_deg", "axis": "z", "values": [0.0, 15.0]}
+  ]
+}

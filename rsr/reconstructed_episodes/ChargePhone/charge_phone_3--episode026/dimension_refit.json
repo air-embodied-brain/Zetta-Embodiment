@@ -1,0 +1,54 @@
+{
+  "task": "ChargePhone",
+  "episode": "charge_phone_3--episode026",
+  "scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode026/scene_charger_v7_phone160_case50",
+  "source_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode026/scene_charger_v7_phone_pads",
+  "dimensions_mm": {
+    "phone": {
+      "body_length": 159.9999964237213
+    }
+  },
+  "pose_refit": {
+    "three_view_checks": {
+      "front": {
+        "frame_index": 0,
+        "status": "manual_silhouette_center",
+        "center_residual_px": [
+          10.911029457569953,
+          -27.074578790916462
+        ],
+        "iou": 0.46
+      },
+      "left": {
+        "frame_index": 0,
+        "status": "behind_view"
+      },
+      "right": {
+        "frame_index": 0,
+        "status": "matched",
+        "center_residual_px": [
+          -10.58237825147458,
+          -2.0746754715823386
+        ],
+        "iou": 0.6199603258750308
+      }
+    },
+    "grasp_time_s": 6.83040297,
+    "release_time_s": 12.100839588,
+    "original_release_center_charger_mm": [
+      -44.085995428778446,
+      30.193188607710365,
+      103.13262929860534
+    ],
+    "decision": "multiview silhouette correction within existing grasp/release tolerance",
+    "pose_updates": {
+      "phone": {
+        "xy_delta_mm": [
+          -0.028546365482537008,
+          0.9196182172545502
+        ]
+      }
+    }
+  },
+  "scene_sha256": "03b1e34bc80c1535eaf904376c8a4a9ff47b55ee6e6b1e7db65ff69275742d61"
+}

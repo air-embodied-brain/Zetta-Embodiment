@@ -1,0 +1,32 @@
+{
+  "round": 101,
+  "layouts": [
+    {
+      "id": "layout069",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout069-batch1/layout069/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.40514297072895983,
+        0.043176853319844395,
+        0.5516801759511959
+      ],
+      "pose": {
+        "position": [
+          2.835670021520902,
+          1.0413557478819644,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3399955138231583,
+          0,
+          0,
+          0.9404270575542404
+        ]
+      },
+      "accepted": false
+    }
+  ],
+  "sampling": "Convex combinations of fitting tray-relative XY/yaw, transformed into sampled source tray; source Z unchanged; matching USD/config transforms;069 excluded",
+  "hypotheses": "knowledge/after-round-100",
+  "code": "study/rules_v101.py"
+}

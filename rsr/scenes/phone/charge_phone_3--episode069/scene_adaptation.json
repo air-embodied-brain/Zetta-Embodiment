@@ -1,0 +1,127 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.13817867853094112,
+      0.9904073163566914,
+      2.2507337693370534e-05,
+      2.1513278407590084
+    ],
+    [
+      -0.9904072963312477,
+      -0.13817868026470714,
+      0.0001992338641965528,
+      -1.5085931887822606
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "placement": "opposite/chair side; yaw +180 degrees relative to close-computer",
+  "table_surface_z_m": 0.8124458193778992,
+  "source_episode": "/opt/external/robo_data/archives/ChargePhone/charge_phone_3--episode069",
+  "object_fit": {
+    "phone": [
+      2.3925299678656646,
+      -0.9862993921460619,
+      -10.926788177952147
+    ],
+    "charger": [
+      2.30535992159085,
+      -0.8187302455858061,
+      -8.675882813190526
+    ],
+    "spare": [
+      2.20685569429745,
+      -1.010157762283424,
+      9.0
+    ]
+  },
+  "lift_change": {
+    "delta_m": 0.28,
+    "source_position_m": 0.16598955154418943,
+    "reset_position_m": 0.4459895515441895,
+    "already_applied": true
+  },
+  "room_source": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickuppens-room-v2/artifacts/scene.usd",
+  "chair_side": true,
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 8.042016845,
+    "last_grasp_dispatch_s": 8.042016845,
+    "release_dispatch_s": 14.631003127,
+    "target_xy_adjustment_mm": [
+      -3.7808367092238124,
+      -0.021886578722375566
+    ],
+    "estimated_release_before_charger_mm": [
+      -22.065103323765545,
+      0.5406179041844705,
+      123.2912133305305
+    ],
+    "estimated_release_after_charger_mm": [
+      -25.824802817612014,
+      0.2563361541513265,
+      123.57236959795593
+    ],
+    "stock_grasp_point_above_table_mm": 16.790333270752967,
+    "right_hand_origin_above_table_before_mm": 199.97703977169624,
+    "right_hand_origin_above_table_after_mm": 189.97703997269988
+  },
+  "lift28_verification": {
+    "right_hand_origin_above_table_before_mm": 189.97703997269988,
+    "right_hand_origin_above_table_after_mm": 179.97704017370353,
+    "object_placement_change": null
+  },
+  "placement_pass": {
+    "label": "centered",
+    "evidence": {
+      "native_contact_time_s": 8.1,
+      "approach_clearance_mm": 0.4153087162979338,
+      "catch_first_contact_opening_mm": [
+        33.1008209882813,
+        43.20101423649893
+      ],
+      "target_yaw_change_deg": 0.0,
+      "estimated_release_old_charger_mm": [
+        -22.969010409193377,
+        -7.358090992104875,
+        89.95343919428555
+      ],
+      "score": 16.90791255374892,
+      "final_center_before_correction_charger_mm": [
+        -63.22,
+        20.64,
+        92.19
+      ],
+      "additional_charger_xy_mm": [
+        -11.0,
+        -3.0
+      ],
+      "reason": "centering the supported phone using its measured release and final drift"
+    },
+    "phone_or_case_shift_world_mm": [
+      0.0,
+      -15.000000000000014,
+      -1.1102230246251565e-13
+    ],
+    "charger_shift_world_mm": [
+      1.5197735226530895,
+      -16.799954638954674,
+      -1.1102230246251565e-13
+    ],
+    "charger_shift_local_mm": [
+      4.036568016453028,
+      -16.37847081017152,
+      -1.1102230246251565e-13
+    ]
+  }
+}

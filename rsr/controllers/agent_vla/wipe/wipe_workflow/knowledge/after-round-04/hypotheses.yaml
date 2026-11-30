@@ -1,0 +1,24 @@
+hypotheses:
+  - id: H02
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can repeatedly sweep near a spent mark while other ink remains, causing the tool contact footprint to miss active ink, resulting in incomplete board coverage."
+    desired: "Track live ink and eraser contact to route to the next substantial patch."
+  - id: H03
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can stall just outside useful normal clearance or pull back during wiping, causing an incomplete contact sweep, resulting in little or no ink removal."
+    desired: "Recognize a near-board approach before contact and regulate measured normal depth through the first wipe."
+    revision: "Round 4 L04 never entered the triggered window despite reaching a minimum 33.2 mm clearance and a nearest ink distance of 15.3 mm."
+  - id: H04
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "A takeover can spend stock motions traveling to idealized stroke endpoints or between widely separated marks, causing too little active wiping before the authored allowance ends, resulting in too much residual ink."
+    desired: "Choose a useful local target from the latest ink and advance without requiring a fixed entry waypoint for every stroke."
+    revision: "The strip controller spent a median 69.4% of its action directives outside the active stroke, so use the previous live cell controller as the base."
+  - id: H05
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can enter wiping with a steep eraser face angle, causing a less effective footprint even when contact is preserved, resulting in too little ink removed per distance swept."
+    desired: "Level steep starts once at takeover before work, then retain continuous contact and follow live ink."
+    evidence: "In Round 3, contact moves near active ink removed 2.64 units of initial ink per meter at 16–24 degrees, compared with 4.60–4.66 below 16. Round 4 bins were nonmonotonic, with the best observed rate below 8 degrees, so leveling inside action ownership is a hypothesis to test, not a causal conclusion."

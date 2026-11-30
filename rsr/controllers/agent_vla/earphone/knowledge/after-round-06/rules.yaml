@@ -1,0 +1,239 @@
+{
+  "version": 7,
+  "pregrasp_component": "unchanged v2 parameters and physical committed-state timing; previous VLA target memory permits prewrite Release checks in the same stock gateway",
+  "parameters": {
+    "case_gripper_target_m": [
+      0.07146122670253566,
+      -0.005482297869150908,
+      0.01814445234290246
+    ],
+    "case_gripper_low_m": [
+      0.055,
+      -0.012,
+      -0.009
+    ],
+    "case_gripper_high_m": [
+      0.082,
+      0.002,
+      0.027
+    ],
+    "closing_lead": 0.12,
+    "open_jaw_max": -3.05,
+    "max_motions": 4,
+    "completion_error_m": 0.004,
+    "step_m": 0.01
+  },
+  "robot_kinematics": {
+    "schema_version": "arx.robot.calibration.v1",
+    "base_position": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "base_quaternion": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "links": [
+      {
+        "position": [
+          0.0,
+          0.0,
+          -0.0565
+        ],
+        "quaternion": [
+          0.9990482215818516,
+          0.0,
+          0.0,
+          0.04361938736547762
+        ],
+        "axis": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ]
+      },
+      {
+        "position": [
+          0.022299,
+          0.025403,
+          -0.047
+        ],
+        "quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis": [
+          0.08715597183293103,
+          0.9961946780493547,
+          0.0
+        ],
+        "limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ]
+      },
+      {
+        "position": [
+          -0.262996,
+          0.023009,
+          0.0
+        ],
+        "quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis": [
+          0.08715597183293103,
+          0.9961946780493547,
+          0.0
+        ],
+        "limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ]
+      },
+      {
+        "position": [
+          0.244067,
+          -0.021403,
+          -0.06
+        ],
+        "quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis": [
+          0.08715597183293103,
+          0.9961946780493547,
+          0.0
+        ],
+        "limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ]
+      },
+      {
+        "position": [
+          0.067612,
+          -0.033219,
+          -0.0845
+        ],
+        "quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ]
+      },
+      {
+        "position": [
+          0.02884,
+          -0.002523,
+          0.0845
+        ],
+        "quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "axis": [
+          -0.9961946780493547,
+          0.08715597183293103,
+          0.0
+        ],
+        "limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ]
+      }
+    ],
+    "tcp_offset": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "release_parameters": {
+    "case_stand_low_m": [
+      0.025,
+      -0.03,
+      0.038
+    ],
+    "case_stand_high_m": [
+      0.055,
+      0.015,
+      0.06
+    ],
+    "case_stand_target_m": [
+      0.043,
+      -0.013,
+      0.049
+    ],
+    "phone_clearance_low_m": 0.075,
+    "phone_clearance_target_m": 0.08,
+    "command_lag_risk_m": 0.01,
+    "opening_lead": 0.1,
+    "prestage_xy_radius_m": 0.09,
+    "prestage_height_max_m": 0.075,
+    "max_motions": 3,
+    "completion_error_m": 0.004,
+    "hold_drift_abort_m": 0.018,
+    "phase_policy": "At most one early clearance adjustment and one actual pre-opening support adjustment per verified held-case stage; both remain active."
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "C1 Contact",
+      "hypotheses": [
+        "H01"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "At each new Contact attempt, check the first requested closing lead above0.12 while the measured jaw is still open below-3.05, the case is within140mm of the gripper, and case lift is below15mm. Rearm only after an actual closure and reopening, not by a fixed-time cooldown.",
+      "risk_criterion": "Any measured case-in-gripper position component lies outside x[55,82]mm, y[-12,2]mm or z[-9,27]mm. Bands include fresh favorable grasp diversity and borderline approaches; runtime reads only current committed geometry/state and current policy request.",
+      "action": "For every out-of-band component, set its goal to the favorable gripper-frame median; preserve already favorable components. Convert case-relative error through measured gripper rotation, then inverse stage_arm_base to command world. Issue stock move_eef requests up to10mm at0.03m/s and re-observe until residual<=4mm or4 requests complete. Preserve wrist orientation and jaw command.",
+      "handback": "Resume fresh VLA from the measured corrected open-jaw state. A rejected request or incomplete correction returns to VLA with explicit receipts. Reached components and remaining risk are recorded.",
+      "implementation": "runtime/rule_v2.py"
+    },
+    {
+      "id": "R02",
+      "stage": "R1 Release",
+      "hypotheses": [
+        "H04",
+        "H05",
+        "H06"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "Check the low held-case pre-Release neighborhood for early phone/command-lead risk, then independently recheck at the first actual requested opening lead even after an early correction. Both checks pause the next physical VLA command before execution.",
+      "risk_criterion": "Early: phone projected clearance<75mm or TCP lead>10mm. At requested opening: also case support x[25,55]mm, y[-30,15]mm,z[38,60]mm. The x upper band follows successful fitting90th percentile54.3mm and catches outer-edge release; all criteria use current/past observations.",
+      "action": "Retain v6b measured-state stock correction, with independent early and opening latches so VLA pose drift does not bypass the final support check. Set every bad support component to fitting median; preserve favorable components, correct phone risk toward80mm within x<=55mm. Up to3 stock10mm requests per adjustment; close-loop re-observe and hand back/fallback on lost hold or rejection.",
+      "handback": "Fresh VLA owns opening after measured adjustment. Goal and residual risk logged. Rejection, hold loss or incomplete bounded correction returns to VLA, never ends episode.",
+      "implementation": "runtime/rule_v7.py"
+    }
+  ],
+  "prototype_revision": "Shadow initially triggered every successful approach by misclassifying normal descent height. Before any live action, revised support-coordinate risk to opening intent and retained earlier phone/command-lead checks.",
+  "pilot_revision": "Both two-motion pilot corrections preserved the carried case to micron-scale drift but left7.8/8.4mm pose residual and phone clearance72mm below75mm criterion. Strengthen to3 motions; stock budget failures still hand back, never extend source budgets.",
+  "revision_after_round06": "Three actual Release corrections reached their intended clearance, but case04 then moved to x62mm and slid off during opening while the consumed latch prevented recheck. Add final opening-state check and conservative fitting-derived outer-support band. Keep pregrasp assistance unchanged to isolate Release revision; no score/budget/physics changes."
+}

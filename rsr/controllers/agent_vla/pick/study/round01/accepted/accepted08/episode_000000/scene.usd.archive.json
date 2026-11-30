@@ -1,0 +1,10 @@
+{
+  "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted08/episode_000000/scene.usd",
+  "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted08/episode_000000/scene.usd.gz",
+  "original_sha256": "31c0b27decd76dbd9693a8e8f63b5c6dc8303e874cbff70f34b86aebc5310e4e",
+  "original_bytes": 37866259,
+  "archive_bytes": 12176704,
+  "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted08/episode_000000/scene.usd",
+  "frozen_snapshots_and_trial_locks_unchanged": true,
+  "active_collection_inputs_untouched": true
+}

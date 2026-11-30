@@ -1,0 +1,53 @@
+{
+  "layout-01": [],
+  "layout-02": [],
+  "layout-03": [],
+  "layout-04": [],
+  "layout-05": [],
+  "layout-06": [],
+  "layout-07": [
+    {
+      "event": "left_return_prequalified",
+      "observation": "obs-493",
+      "rejected_alternatives": [],
+      "route": "direct",
+      "segments": 4,
+      "target_wrist": {
+        "position_m": [
+          3.0741164688761193,
+          -0.3816292092000957,
+          0.9017172627565938
+        ],
+        "quaternion_wxyz": [
+          0.1038279455690209,
+          -0.4525819054792693,
+          0.8853832279219266,
+          -0.022043508482547523
+        ]
+      }
+    },
+    {
+      "event": "left_return_prequalified",
+      "observation": "obs-599",
+      "rejected_alternatives": [],
+      "route": "direct",
+      "segments": 3,
+      "target_wrist": {
+        "position_m": [
+          3.0739290745676606,
+          -0.3739205654498099,
+          0.9086957565915377
+        ],
+        "quaternion_wxyz": [
+          0.09401678514574321,
+          -0.4598911764558903,
+          0.8827568492961279,
+          -0.020032347582101193
+        ]
+      }
+    }
+  ],
+  "layout-08": [],
+  "layout-09": [],
+  "layout-10": []
+}

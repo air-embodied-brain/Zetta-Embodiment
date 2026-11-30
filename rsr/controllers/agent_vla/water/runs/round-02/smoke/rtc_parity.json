@@ -1,0 +1,12 @@
+{
+  "right-pour-rgb": {
+    "begins": 16,
+    "fresh": 3,
+    "continuations": 13
+  },
+  "left-cup-narrow-headless": {
+    "begins": 5,
+    "fresh": 2,
+    "continuations": 3
+  }
+}

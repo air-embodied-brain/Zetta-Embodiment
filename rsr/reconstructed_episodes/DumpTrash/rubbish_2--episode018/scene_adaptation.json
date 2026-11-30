@@ -1,0 +1,1219 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.13817867853094112,
+      0.9904073163566914,
+      2.2507337693370534e-05,
+      1.0355332783135416
+    ],
+    [
+      -0.9904072963312477,
+      -0.13817868026470714,
+      0.0001992338641965528,
+      -1.3529208284252807
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_episode": "/opt/external/robo_data/archives/DumpTrash/rubbish_2--episode018",
+  "table_surface_z_m": 0.8124458193778992,
+  "floor_surface_z_m": 0.0171758446842432,
+  "bin_world_center": [
+    0.7565037381728477,
+    -0.7674955035603688,
+    0.0171758446842432
+  ],
+  "bin_radius": 0.123,
+  "bin_height": 0.323,
+  "objects": [
+    {
+      "xy": [
+        2.151739603120208,
+        -0.9125961428986743
+      ],
+      "size": [
+        0.08,
+        0.07200000000000001,
+        0.09301801039899633
+      ],
+      "yaw": 37.39749835378328,
+      "printed": true,
+      "source_close_s": 5.364951335,
+      "source_open_s": 7.783295978,
+      "source_release_xyz": [
+        1.8691739873336544,
+        -0.9591359487164469,
+        0.7694378219019161
+      ],
+      "prior_tabletop_retry": null,
+      "reset_rgb_pixel_xy_halfres": [
+        99,
+        191
+      ],
+      "reset_rgb_center_residual_m": 0.03222021511031562,
+      "introduce_s": 0.0,
+      "name": "paper_01",
+      "path": "/DumpTrash/paper_01",
+      "world_xyz": [
+        1.0359450406747412,
+        -0.7569237825416945,
+        0.8599548245773974
+      ]
+    },
+    {
+      "xy": [
+        2.2428102971390045,
+        -0.9844132871605814
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.07200000000000006
+      ],
+      "yaw": 24.384478808798956,
+      "printed": true,
+      "source_close_s": 12.007984923,
+      "source_open_s": 14.772354315,
+      "source_release_xyz": [
+        1.8765366020352459,
+        -0.9483345178762819,
+        0.7826482781072743
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 0.0,
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_02",
+      "path": "/DumpTrash/paper_02",
+      "world_xyz": [
+        1.1270157346935377,
+        -0.8287409268036016,
+        0.8494458193778992
+      ]
+    },
+    {
+      "xy": [
+        2.230358588809657,
+        -1.0127443165125305
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.07200000000000006
+      ],
+      "yaw": 17.29618931568979,
+      "printed": false,
+      "source_close_s": 19.28589858,
+      "source_open_s": 22.697707585,
+      "source_release_xyz": [
+        1.8666183523119595,
+        -0.9519032049709591,
+        0.6927960306077257
+      ],
+      "prior_tabletop_retry": null,
+      "reset_rgb_pixel_xy_halfres": [
+        164,
+        218
+      ],
+      "reset_rgb_center_residual_m": 0.03137914236952175,
+      "introduce_s": 0.0,
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_03",
+      "path": "/DumpTrash/paper_03",
+      "world_xyz": [
+        1.11456402636419,
+        -0.8570719561555507,
+        0.8494458193778992
+      ]
+    },
+    {
+      "xy": [
+        2.266143125452177,
+        -0.855703740112245
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.08169389036341412
+      ],
+      "yaw": 33.66228497693475,
+      "printed": true,
+      "source_close_s": 27.361820202,
+      "source_open_s": 30.814756719,
+      "source_release_xyz": [
+        1.8775928148998915,
+        -0.915585467354072,
+        0.7630598043862183
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 26.341820202,
+      "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_04",
+      "path": "/DumpTrash/paper_04",
+      "world_xyz": [
+        1.1503485630067103,
+        -0.7000313797552652,
+        0.8542927645596062
+      ]
+    },
+    {
+      "xy": [
+        2.1557718407315334,
+        -1.050418865400949
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.07526857595096548
+      ],
+      "yaw": 26.64941763625845,
+      "printed": true,
+      "source_close_s": 35.66412599,
+      "source_open_s": 39.115181701,
+      "source_release_xyz": [
+        1.877138325799261,
+        -0.9614549076927459,
+        0.7464286935801959
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 34.64412599,
+      "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_05",
+      "path": "/DumpTrash/paper_05",
+      "world_xyz": [
+        1.0399772782860666,
+        -0.8947465050439691,
+        0.8510801073533819
+      ]
+    },
+    {
+      "xy": [
+        2.236557467095544,
+        -0.9942659352660671
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.1080000000000001
+      ],
+      "yaw": 24.54530176779841,
+      "printed": true,
+      "source_close_s": 43.298387912,
+      "source_open_s": 45.868799136,
+      "source_release_xyz": [
+        1.8889949980662777,
+        -0.9737463537903746,
+        0.8947798853579292
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 42.278387912,
+      "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_06",
+      "path": "/DumpTrash/paper_06",
+      "world_xyz": [
+        1.120762904650077,
+        -0.8385935749090873,
+        0.8674458193778992
+      ]
+    },
+    {
+      "xy": [
+        2.423052238048375,
+        -0.9537760553354165
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.09872441767885065
+      ],
+      "yaw": 24.956165054898822,
+      "printed": true,
+      "source_close_s": 55.074314906,
+      "source_open_s": 59.114858424,
+      "source_release_xyz": [
+        1.8786884731967108,
+        -0.9272392004113672,
+        0.690490131960035
+      ],
+      "prior_tabletop_retry": {
+        "close_s": 50.445064313,
+        "open_s": 53.512654754,
+        "distance_m": 0.016539660483901146
+      },
+      "introduce_s": 54.054314905999995,
+      "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_07",
+      "path": "/DumpTrash/paper_07",
+      "world_xyz": [
+        1.3072576756029082,
+        -0.7981036949784367,
+        0.8628080282173245
+      ]
+    },
+    {
+      "xy": [
+        2.293097623208092,
+        -0.9888187333479891
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.1080000000000001
+      ],
+      "yaw": 18.040834029113444,
+      "printed": true,
+      "source_close_s": 63.77045696,
+      "source_open_s": 67.739036958,
+      "source_release_xyz": [
+        1.8845638912948113,
+        -0.9135103793815933,
+        0.7122939874548032
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 62.750456959999994,
+      "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_08",
+      "path": "/DumpTrash/paper_08",
+      "world_xyz": [
+        1.1773030607626254,
+        -0.8331463729910092,
+        0.8674458193778992
+      ]
+    },
+    {
+      "xy": [
+        2.177674128293014,
+        -0.9612690681777848
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.07309518081566746
+      ],
+      "yaw": 11.977749497999373,
+      "printed": true,
+      "source_close_s": 71.93088517,
+      "source_open_s": 74.566522823,
+      "source_release_xyz": [
+        1.8774582754373679,
+        -0.9537955041660094,
+        0.719306784645912
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 70.91088517,
+      "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_09",
+      "path": "/DumpTrash/paper_09",
+      "world_xyz": [
+        1.0618795658475473,
+        -0.805596707820805,
+        0.8499934097857329
+      ]
+    },
+    {
+      "xy": [
+        2.1370627337168298,
+        -1.0165829321496975
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.07578735546356796
+      ],
+      "yaw": 12.560577193266534,
+      "printed": false,
+      "source_close_s": 78.803063713,
+      "source_open_s": 82.048800193,
+      "source_release_xyz": [
+        1.8732933457714358,
+        -0.9256457700919892,
+        0.6686048903706266
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 76.803063713,
+      "introduction_source": "External replenishment inferred from wrist RGB before close and after preceding release; timing approximate.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_10",
+      "path": "/DumpTrash/paper_10",
+      "world_xyz": [
+        1.021268171271363,
+        -0.8609105717927177,
+        0.8513394971096832
+      ]
+    },
+    {
+      "xy": [
+        2.2902680210557373,
+        -0.8876112552547688
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.10563254341527784
+      ],
+      "yaw": 35.21780101921768,
+      "printed": true,
+      "source_close_s": 86.23053022,
+      "source_open_s": 88.920989115,
+      "source_release_xyz": [
+        1.8807208744678054,
+        -0.9350406563308217,
+        0.7052140435310228
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 85.21053022000001,
+      "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_11",
+      "path": "/DumpTrash/paper_11",
+      "world_xyz": [
+        1.1744734586102705,
+        -0.731938894897789,
+        0.8662620910855381
+      ]
+    },
+    {
+      "xy": [
+        2.3646866849034267,
+        -1.0160281671271005
+      ],
+      "size": [
+        0.075,
+        0.067,
+        0.07815186046300915
+      ],
+      "yaw": 13.330430202097187,
+      "printed": true,
+      "source_close_s": 93.231544511,
+      "source_open_s": 95.789655667,
+      "source_release_xyz": [
+        1.8630295046608096,
+        -0.9380012099584153,
+        0.7213549370033768
+      ],
+      "prior_tabletop_retry": null,
+      "introduce_s": 91.231544511,
+      "introduction_source": "External replenishment inferred from wrist RGB before close and after preceding release; timing approximate.",
+      "stable_dynamics": true,
+      "jaw_sides": true,
+      "name": "paper_12",
+      "path": "/DumpTrash/paper_12",
+      "world_xyz": [
+        1.2488921224579599,
+        -0.8603558067701207,
+        0.8525217496094037
+      ]
+    }
+  ],
+  "gripper_phases": {
+    "left": {
+      "source": "dispatched_gripper_commands",
+      "transitions": [
+        [
+          -0.012117751,
+          false
+        ],
+        [
+          5.364951335,
+          true
+        ],
+        [
+          7.783295978,
+          false
+        ],
+        [
+          12.007984923,
+          true
+        ],
+        [
+          14.772354315,
+          false
+        ],
+        [
+          19.28589858,
+          true
+        ],
+        [
+          22.697707585,
+          false
+        ],
+        [
+          27.361820202,
+          true
+        ],
+        [
+          30.814756719,
+          false
+        ],
+        [
+          35.66412599,
+          true
+        ],
+        [
+          39.115181701,
+          false
+        ],
+        [
+          43.298387912,
+          true
+        ],
+        [
+          45.868799136,
+          false
+        ],
+        [
+          50.445064313,
+          true
+        ],
+        [
+          53.512654754,
+          false
+        ],
+        [
+          55.074314906,
+          true
+        ],
+        [
+          59.114858424,
+          false
+        ],
+        [
+          63.77045696,
+          true
+        ],
+        [
+          67.739036958,
+          false
+        ],
+        [
+          71.93088517,
+          true
+        ],
+        [
+          74.566522823,
+          false
+        ],
+        [
+          78.803063713,
+          true
+        ],
+        [
+          82.048800193,
+          false
+        ],
+        [
+          86.23053022,
+          true
+        ],
+        [
+          88.920989115,
+          false
+        ],
+        [
+          93.231544511,
+          true
+        ],
+        [
+          95.789655667,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          -0.002344337,
+          false
+        ]
+      ]
+    }
+  },
+  "resupply": [
+    {
+      "name": "paper_04",
+      "time_s": 26.341820202,
+      "position_m": [
+        1.1503485630067103,
+        -0.7000313797552652,
+        0.8542927645596062
+      ],
+      "quaternion_wxyz": [
+        0.9571622560845409,
+        0.0,
+        0.0,
+        0.2895520946689074
+      ],
+      "source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure."
+    },
+    {
+      "name": "paper_05",
+      "time_s": 34.64412599,
+      "position_m": [
+        1.0399772782860666,
+        -0.8947465050439691,
+        0.8510801073533819
+      ],
+      "quaternion_wxyz": [
+        0.9730795732836182,
+        0.0,
+        0.0,
+        0.23046939939647437
+      ],
+      "source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure."
+    },
+    {
+      "name": "paper_06",
+      "time_s": 42.278387912,
+      "position_m": [
+        1.120762904650077,
+        -0.8385935749090873,
+        0.8674458193778992
+      ],
+      "quaternion_wxyz": [
+        0.9771471493701068,
+        0.0,
+        0.0,
+        0.21256398678486005
+      ],
+      "source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure."
+    },
+    {
+      "name": "paper_07",
+      "time_s": 54.054314905999995,
+      "position_m": [
+        1.3072576756029082,
+        -0.7981036949784367,
+        0.8628080282173245
+      ],
+      "quaternion_wxyz": [
+        0.976378730778164,
+        0.0,
+        0.0,
+        0.2160661335888197
+      ],
+      "source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure."
+    },
+    {
+      "name": "paper_08",
+      "time_s": 62.750456959999994,
+      "position_m": [
+        1.1773030607626254,
+        -0.8331463729910092,
+        0.8674458193778992
+      ],
+      "quaternion_wxyz": [
+        0.9876325333844771,
+        0.0,
+        0.0,
+        0.15678641204058363
+      ],
+      "source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure."
+    },
+    {
+      "name": "paper_09",
+      "time_s": 70.91088517,
+      "position_m": [
+        1.0618795658475473,
+        -0.805596707820805,
+        0.8499934097857329
+      ],
+      "quaternion_wxyz": [
+        0.9945421731479366,
+        0.0,
+        0.0,
+        0.10433535273424653
+      ],
+      "source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure."
+    },
+    {
+      "name": "paper_10",
+      "time_s": 76.803063713,
+      "position_m": [
+        1.021268171271363,
+        -0.8609105717927177,
+        0.8513394971096832
+      ],
+      "quaternion_wxyz": [
+        0.9939986484069986,
+        0.0,
+        0.0,
+        0.10939235332078719
+      ],
+      "source": "External replenishment inferred from wrist RGB before close and after preceding release; timing approximate."
+    },
+    {
+      "name": "paper_11",
+      "time_s": 85.21053022000001,
+      "position_m": [
+        1.1744734586102705,
+        -0.731938894897789,
+        0.8662620910855381
+      ],
+      "quaternion_wxyz": [
+        0.9531436851864299,
+        0.0,
+        0.0,
+        0.30251795878795673
+      ],
+      "source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure."
+    },
+    {
+      "name": "paper_12",
+      "time_s": 91.231544511,
+      "position_m": [
+        1.2488921224579599,
+        -0.8603558067701207,
+        0.8525217496094037
+      ],
+      "quaternion_wxyz": [
+        0.9932412985906577,
+        0.0,
+        0.0,
+        0.11606775079212965
+      ],
+      "source": "External replenishment inferred from wrist RGB before close and after preceding release; timing approximate."
+    }
+  ],
+  "placement": "chair side near left end",
+  "fit": {
+    "shift_m": -1.1266017147142058,
+    "bin_xy": [
+      1.8722983006183145,
+      -0.9231678639173486
+    ],
+    "bin_radius": 0.123,
+    "bin_height": 0.323,
+    "paper": [
+      {
+        "xy": [
+          2.151739603120208,
+          -0.9125961428986743
+        ],
+        "size": [
+          0.08,
+          0.07200000000000001,
+          0.09301801039899633
+        ],
+        "yaw": 37.39749835378328,
+        "printed": true,
+        "source_close_s": 5.364951335,
+        "source_open_s": 7.783295978,
+        "source_release_xyz": [
+          1.8691739873336544,
+          -0.9591359487164469,
+          0.7694378219019161
+        ],
+        "prior_tabletop_retry": null,
+        "reset_rgb_pixel_xy_halfres": [
+          99,
+          191
+        ],
+        "reset_rgb_center_residual_m": 0.03222021511031562,
+        "introduce_s": 0.0
+      },
+      {
+        "xy": [
+          2.2428102971390045,
+          -0.9844132871605814
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.07200000000000006
+        ],
+        "yaw": 24.384478808798956,
+        "printed": true,
+        "source_close_s": 12.007984923,
+        "source_open_s": 14.772354315,
+        "source_release_xyz": [
+          1.8765366020352459,
+          -0.9483345178762819,
+          0.7826482781072743
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 0.0,
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.230358588809657,
+          -1.0127443165125305
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.07200000000000006
+        ],
+        "yaw": 17.29618931568979,
+        "printed": false,
+        "source_close_s": 19.28589858,
+        "source_open_s": 22.697707585,
+        "source_release_xyz": [
+          1.8666183523119595,
+          -0.9519032049709591,
+          0.6927960306077257
+        ],
+        "prior_tabletop_retry": null,
+        "reset_rgb_pixel_xy_halfres": [
+          164,
+          218
+        ],
+        "reset_rgb_center_residual_m": 0.03137914236952175,
+        "introduce_s": 0.0,
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.266143125452177,
+          -0.855703740112245
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.08169389036341412
+        ],
+        "yaw": 33.66228497693475,
+        "printed": true,
+        "source_close_s": 27.361820202,
+        "source_open_s": 30.814756719,
+        "source_release_xyz": [
+          1.8775928148998915,
+          -0.915585467354072,
+          0.7630598043862183
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 26.341820202,
+        "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.1557718407315334,
+          -1.050418865400949
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.07526857595096548
+        ],
+        "yaw": 26.64941763625845,
+        "printed": true,
+        "source_close_s": 35.66412599,
+        "source_open_s": 39.115181701,
+        "source_release_xyz": [
+          1.877138325799261,
+          -0.9614549076927459,
+          0.7464286935801959
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 34.64412599,
+        "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.236557467095544,
+          -0.9942659352660671
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.1080000000000001
+        ],
+        "yaw": 24.54530176779841,
+        "printed": true,
+        "source_close_s": 43.298387912,
+        "source_open_s": 45.868799136,
+        "source_release_xyz": [
+          1.8889949980662777,
+          -0.9737463537903746,
+          0.8947798853579292
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 42.278387912,
+        "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.423052238048375,
+          -0.9537760553354165
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.09872441767885065
+        ],
+        "yaw": 24.956165054898822,
+        "printed": true,
+        "source_close_s": 55.074314906,
+        "source_open_s": 59.114858424,
+        "source_release_xyz": [
+          1.8786884731967108,
+          -0.9272392004113672,
+          0.690490131960035
+        ],
+        "prior_tabletop_retry": {
+          "close_s": 50.445064313,
+          "open_s": 53.512654754,
+          "distance_m": 0.016539660483901146
+        },
+        "introduce_s": 54.054314905999995,
+        "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.293097623208092,
+          -0.9888187333479891
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.1080000000000001
+        ],
+        "yaw": 18.040834029113444,
+        "printed": true,
+        "source_close_s": 63.77045696,
+        "source_open_s": 67.739036958,
+        "source_release_xyz": [
+          1.8845638912948113,
+          -0.9135103793815933,
+          0.7122939874548032
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 62.750456959999994,
+        "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.177674128293014,
+          -0.9612690681777848
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.07309518081566746
+        ],
+        "yaw": 11.977749497999373,
+        "printed": true,
+        "source_close_s": 71.93088517,
+        "source_open_s": 74.566522823,
+        "source_release_xyz": [
+          1.8774582754373679,
+          -0.9537955041660094,
+          0.719306784645912
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 70.91088517,
+        "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.1370627337168298,
+          -1.0165829321496975
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.07578735546356796
+        ],
+        "yaw": 12.560577193266534,
+        "printed": false,
+        "source_close_s": 78.803063713,
+        "source_open_s": 82.048800193,
+        "source_release_xyz": [
+          1.8732933457714358,
+          -0.9256457700919892,
+          0.6686048903706266
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 76.803063713,
+        "introduction_source": "External replenishment inferred from wrist RGB before close and after preceding release; timing approximate.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.2902680210557373,
+          -0.8876112552547688
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.10563254341527784
+        ],
+        "yaw": 35.21780101921768,
+        "printed": true,
+        "source_close_s": 86.23053022,
+        "source_open_s": 88.920989115,
+        "source_release_xyz": [
+          1.8807208744678054,
+          -0.9350406563308217,
+          0.7052140435310228
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 85.21053022000001,
+        "introduction_source": "Human replenishment approximation; introduced after interfering preceding arm sweep, before archived closure.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      },
+      {
+        "xy": [
+          2.3646866849034267,
+          -1.0160281671271005
+        ],
+        "size": [
+          0.075,
+          0.067,
+          0.07815186046300915
+        ],
+        "yaw": 13.330430202097187,
+        "printed": true,
+        "source_close_s": 93.231544511,
+        "source_open_s": 95.789655667,
+        "source_release_xyz": [
+          1.8630295046608096,
+          -0.9380012099584153,
+          0.7213549370033768
+        ],
+        "prior_tabletop_retry": null,
+        "introduce_s": 91.231544511,
+        "introduction_source": "External replenishment inferred from wrist RGB before close and after preceding release; timing approximate.",
+        "stable_dynamics": true,
+        "jaw_sides": true
+      }
+    ],
+    "sheet": true,
+    "initial_source_paper_count": 3,
+    "reset_visible_paper_xyz": [
+      [
+        2.1278260298278933,
+        -0.9213165556156501,
+        0.8574458193778992
+      ],
+      [
+        2.222122221024365,
+        -0.8720813868750341,
+        0.8574458193778992
+      ],
+      [
+        2.2227150731082586,
+        -0.982229735777804,
+        0.8574458193778992
+      ],
+      [
+        2.5204280628220683,
+        -0.8803574385186073,
+        0.8574458193778992
+      ]
+    ],
+    "initial_grasp_pair_count": 13,
+    "bin_release_votes": 12,
+    "ignored_attempts": [
+      {
+        "close_s": 50.445064313,
+        "open_s": 53.512654754,
+        "reason": "released above tabletop; retry or moved piece"
+      }
+    ],
+    "source_has_completed_grasp": true,
+    "unshifted_table_left_edge_points": [
+      [
+        2.1122815790223504,
+        -0.7364845258724408,
+        0.805
+      ],
+      [
+        2.0926237643243266,
+        -0.8367237897979043,
+        0.805
+      ],
+      [
+        2.079319702869575,
+        -0.9174855720822082,
+        0.805
+      ]
+    ],
+    "full_open_on_dispatch": true,
+    "collision_pair_exclusions": [
+      [
+        "left_link3",
+        "h_link2_1"
+      ],
+      [
+        "left_link4",
+        "h_link2_1"
+      ],
+      [
+        "left_link6",
+        "h_link2_1"
+      ],
+      [
+        "left_link8",
+        "h_link2_1"
+      ]
+    ],
+    "fit_variant": "Native cache refit with archive-confirmed full opening; dynamic grasp physics unchanged.",
+    "refit_details": [
+      {
+        "paper": "paper_02",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 0.0029668211936950684,
+        "hand_error_m": 4.187369885317836e-05,
+        "displaced_before_close_m": 0.08585594538403901,
+        "xy_adjustment_m": [
+          -0.0027826485773425613,
+          -0.00299156115122301
+        ]
+      },
+      {
+        "paper": "paper_03",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 2.60770320892334e-07,
+        "hand_error_m": 0.0001027721775750415,
+        "displaced_before_close_m": 0.7945649175013877,
+        "xy_adjustment_m": [
+          0.002239694136332071,
+          -0.006321211046341646
+        ]
+      },
+      {
+        "paper": "paper_04",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 0.0,
+        "hand_error_m": 0.0006621888363651238,
+        "displaced_before_close_m": 0.09838880921661597,
+        "xy_adjustment_m": [
+          -0.0026531304995238703,
+          -0.0027463699900716065
+        ]
+      },
+      {
+        "paper": "paper_05",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 0.005112886428833008,
+        "hand_error_m": 0.0010646225187244415,
+        "displaced_before_close_m": 0.039182014283258605,
+        "xy_adjustment_m": [
+          -0.007221673801837802,
+          -0.004400954937887391
+        ]
+      },
+      {
+        "paper": "paper_06",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 0.0,
+        "hand_error_m": 0.00033715296981339286,
+        "displaced_before_close_m": 0.0767508768677104,
+        "xy_adjustment_m": [
+          -0.01793641416417313,
+          -0.008356983705049115
+        ]
+      },
+      {
+        "paper": "paper_07",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 0.019384443759918213,
+        "hand_error_m": 0.03247327170725606,
+        "displaced_before_close_m": 0.0469213870249125,
+        "xy_adjustment_m": [
+          -0.0008494151544347073,
+          -0.00419402803490232
+        ]
+      },
+      {
+        "paper": "paper_08",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": -0.07747623324394226,
+        "hand_error_m": 0.012211069849436691,
+        "displaced_before_close_m": 0.6301327664803072,
+        "xy_adjustment_m": [
+          -0.010863721317339703,
+          0.005418267419823097
+        ]
+      },
+      {
+        "paper": "paper_09",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 0.0,
+        "hand_error_m": 8.998452386275511e-05,
+        "displaced_before_close_m": 0.1013585404419692,
+        "xy_adjustment_m": [
+          -0.009349365626040163,
+          -0.003536547238309984
+        ]
+      },
+      {
+        "paper": "paper_10",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 0.036665380001068115,
+        "hand_error_m": 0.00014032171537771293,
+        "displaced_before_close_m": 0.00526313421958658,
+        "xy_adjustment_m": [
+          -0.008417895112886375,
+          -0.002597110907140321
+        ]
+      },
+      {
+        "paper": "paper_11",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 8.356571197509766e-05,
+        "hand_error_m": 0.00661264338638014,
+        "displaced_before_close_m": 0.2009592695389644,
+        "xy_adjustment_m": [
+          0.0007780987641519133,
+          -0.0011945592161292096
+        ]
+      },
+      {
+        "paper": "paper_12",
+        "fix": "bilateral native grasp fit",
+        "source_lift_m": 0.0014725327491760254,
+        "hand_error_m": 0.023634960756119806,
+        "displaced_before_close_m": 0.025179564801781552,
+        "xy_adjustment_m": [
+          -0.005607578323969964,
+          -0.002819957210961399
+        ]
+      }
+    ]
+  },
+  "room_source": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickuppens-room-v2/artifacts/scene.usd"
+}

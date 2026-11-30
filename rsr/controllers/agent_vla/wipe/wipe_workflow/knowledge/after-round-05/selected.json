@@ -1,0 +1,18 @@
+{
+  "source_round": 5,
+  "factory": "wipe_workflow.knowledge.after-round-05.critic:factory",
+  "runtime": "v3",
+  "sha256": {
+    "wipe_workflow/knowledge/after-round-05/hypotheses.yaml": "300fae6ded8e1319cc9b918b85bf5e01b84236ca4f7980463afe0f1dd493182a",
+    "wipe_workflow/knowledge/after-round-05/rules.yaml": "9205f7958b3365facc01d608898db2f505f101562908f9df3356e8fd0fb67578",
+    "wipe_workflow/knowledge/after-round-05/critic.py": "643da2d2de9b002a7a498b6cdc5f08dda7e11e11b0ca339261049cfdb3bdf504",
+    "wipe_workflow/knowledge/after-round-05/v3": "de9d9e872a390d6375f94e4e7b1a171f68fee5d378226a46c46bb279173db2e4",
+    "wipe_workflow/adaptive_takeover.py": "823c1bca8328596d5c032fbd14dbda5117a22e1e4ecb7deedb5b3c93d5138edf",
+    "wipe_workflow/align_then_sweep.py": "974f479020fead6bade2b37cd8f2756f04701fdcfa09c7a0f3fc9e249d194a7e",
+    "wipe_workflow/ink_sweep.py": "44fe257bb94f3895df8b85c44d9ecc12cef9ffd8a4389305a2eb276a2a7e9afc",
+    "wipe_workflow/panel_clearance.py": "0e5a1fd7ab7d08af4fe708f054588dc1cbe2f7a2929b05c6b9222f8a165ee6ba",
+    "wipe_workflow/adjustment.py": "f87cc4de18d200a4f6530bfcba4a1acc2b3168b3f564827e53d1aa700dbf0e86",
+    "wipe_workflow/wipe_v3.py": "b25a425b1ed7781bf30ec6b4b8f12f6fb7241c1c30506f3111b546a38586f473"
+  },
+  "deployment_validation_status": "not_run"
+}

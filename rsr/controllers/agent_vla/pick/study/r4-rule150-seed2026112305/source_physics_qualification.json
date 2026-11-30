@@ -1,0 +1,14 @@
+{
+  "pick--episode029": {
+    "matches_paired_R4_source": true,
+    "sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049"
+  },
+  "pick--episode003": {
+    "matches_paired_R4_source": true,
+    "sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d"
+  },
+  "pick--episode000": {
+    "matches_paired_R4_source": true,
+    "sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be"
+  }
+}

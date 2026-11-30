@@ -1,0 +1,24 @@
+{
+  "sample_time_s": 3.3619063900000006,
+  "source": "observed jaw feedback threshold and RGB shaft",
+  "tool_center_world_m": [
+    2.2602022739299215,
+    -1.0225521121762198,
+    0.8166737089751352
+  ],
+  "visual_center_xy_m": [
+    2.243751938187088,
+    -1.0007406006597914
+  ],
+  "visual_pixels": [
+    [
+      297,
+      398
+    ],
+    [
+      413,
+      480
+    ]
+  ],
+  "release_time_s": 5.647839481
+}

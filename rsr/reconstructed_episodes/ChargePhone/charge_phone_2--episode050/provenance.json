@@ -1,0 +1,260 @@
+{
+  "scene": "/opt/zetta-rsr/reconstructed_episodes/ChargePhone/charge_phone_2--episode050",
+  "source_input": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode050/input",
+  "source_episode": "charge_phone_2/episode050",
+  "lerobot_episode_index": 39,
+  "task": "ChargePhone",
+  "annotations": {
+    "target": [
+      207,
+      108
+    ],
+    "target_axis": [
+      [
+        189,
+        89
+      ],
+      [
+        228,
+        127
+      ]
+    ],
+    "yaw": 0,
+    "dock": {
+      "front": [
+        153,
+        68
+      ],
+      "right": [
+        74,
+        92
+      ]
+    },
+    "fit_time_offset_s": 0.05,
+    "release_weight": 0.95
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          0.0,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          0.0,
+          false
+        ],
+        [
+          2.900424126,
+          true
+        ],
+        [
+          8.133919207,
+          false
+        ]
+      ]
+    }
+  },
+  "grasp_time_s": 2.900424126,
+  "release_time_s": 8.133919207,
+  "duration_s": 10.787845457,
+  "grasp_hand_world": [
+    [
+      0.044858774487147084,
+      0.9512606120511984,
+      0.30510807644421967,
+      2.405998091133751
+    ],
+    [
+      0.15221908427131925,
+      0.29534058344840197,
+      -0.9431878339715581,
+      -1.0388915849729303
+    ],
+    [
+      -0.9873282335348826,
+      0.08875352234327354,
+      -0.13155140263999368,
+      0.9650273492952928
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "release_hand_world": [
+    [
+      0.35624175695938737,
+      0.9314552098298783,
+      -0.07404730028344858,
+      2.2574602982295975
+    ],
+    [
+      0.8784189378618384,
+      -0.3608639268787282,
+      -0.313300807345503,
+      -0.9657905648525253
+    ],
+    [
+      -0.31854666880092897,
+      0.04656627919903279,
+      -0.946762695419179,
+      0.9565574210887987
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "target_world": [
+    [
+      0.997954852624316,
+      -0.06392270428869322,
+      0.0,
+      2.407236926166108
+    ],
+    [
+      0.06392270428869322,
+      0.997954852624316,
+      0.0,
+      -1.0047422533478765
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.8185458183288574
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "charger_world": [
+    [
+      0.9986295347545738,
+      0.05233595624294387,
+      -3.3881317890172014e-21,
+      2.3312295604207685
+    ],
+    [
+      -0.052335956242943835,
+      0.9986295347545742,
+      -2.710505431213761e-20,
+      -0.8303895235244358
+    ],
+    [
+      -1.0164395367051604e-20,
+      -8.131516293641283e-20,
+      1.0000000000000002,
+      0.8124458193778988
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "charger_visual_xy": [
+    2.363208010971514,
+    -0.8040209203219024
+  ],
+  "charger_release_xy": [
+    2.300154943057408,
+    -0.8294381636891168
+  ],
+  "template": "/opt/zetta-rsr/reconstructed_episodes/ChargePhone/charge_phone_3--episode002",
+  "fit_candidates": 0,
+  "camera_serials": {
+    "front": "218622277430",
+    "left": "315122270885",
+    "right": "230422272728"
+  },
+  "replay": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode050/replay_production1",
+  "video": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/comparisons/production1/charge_phone_2--episode050-camera-v2.mp4",
+  "video_sha256": "57c3d1ae61dbebb5af154ccbb293bd2a3d51c8e3e3668207f39f4f776e8684af",
+  "comparison_frames": 216,
+  "comparison_fps": 20,
+  "max_sync_error_s": 0.03281945600000036,
+  "camera_alignment": {
+    "front": {
+      "count": 233,
+      "end_s": 10.784829223,
+      "max_capture_error_s": 0.0033249936666672752
+    },
+    "left": {
+      "count": 233,
+      "end_s": 10.804014866,
+      "max_capture_error_s": 0.003332462333332842
+    },
+    "right": {
+      "count": 233,
+      "end_s": 10.778063328,
+      "max_capture_error_s": 0.0033276286666668042
+    }
+  },
+  "physical_success": false,
+  "task_audit": {
+    "physics_gate": false,
+    "physics_reporting_error": "Physical replay acceptance gates failed; see physics.json",
+    "target": "phone",
+    "duration_s": 10.806666666666667,
+    "maximum_lift_m": 0.0016418695449829102,
+    "final_charger_local_position_m": [
+      0.12204233448047486,
+      -0.15657119772378192,
+      0.0059506893157963425
+    ],
+    "final_charger_local_orientation_euler_xyz_deg": [
+      -1.016593272602112e-06,
+      3.871489915100311e-05,
+      13.92441003675631
+    ],
+    "final_collider_bottom_above_table_m": 6.632436088116478e-07,
+    "last_second_drift_m": 0.0,
+    "contact_pair_samples": {
+      "/PlacedRobot/Bodies/phone / /Supports/Table": 12961,
+      "/PlacedRobot/Bodies/right_link18 / /PlacedRobot/Bodies/phone": 1066,
+      "/PlacedRobot/Bodies/right_link17 / /PlacedRobot/Bodies/phone": 2038
+    },
+    "final_supported_on_charger": false
+  },
+  "preloaded_phone": null,
+  "placement_v2": {
+    "previous_scene": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode050/scene_production1",
+    "previous_replay": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode050/replay_production1",
+    "label": "grip2",
+    "target_translation_mm": [
+      -11.450061614362905,
+      -14.071667351328587,
+      -0.3000010490415983
+    ],
+    "target_yaw_change_deg": -7.500138047841367,
+    "charger_translation_mm": [
+      27.921963967655117,
+      -2.222222003679719,
+      0.0
+    ],
+    "evidence": {
+      "score": 11.39636561080376,
+      "predicted_side_gap_mm": [
+        38.92582837362311,
+        39.31403274469296
+      ],
+      "surface_normal_z_max": 0.83146974
+    }
+  }
+}

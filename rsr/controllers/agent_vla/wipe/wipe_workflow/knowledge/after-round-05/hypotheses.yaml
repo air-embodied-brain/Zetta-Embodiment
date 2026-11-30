@@ -1,0 +1,29 @@
+hypotheses:
+  - id: H02
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can repeatedly sweep near a spent mark while other ink remains, causing the tool contact footprint to miss active ink, resulting in incomplete board coverage."
+    desired: "Reach remaining ink patches and sustain productive contact across them."
+    status: retained
+    review: "All ten takeovers erased ink, but nine retained large visible marks. Live coverage remains a limiting mechanism."
+  - id: H03
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can stall just outside useful normal clearance or pull back during wiping, causing incomplete physical contact, resulting in little or no ink removal."
+    desired: "Establish and maintain board contact after the near-board entry cue."
+    status: supported_for_contact_reliability
+    review: "Round 5 takeover reached contact and erased ink in 10/10, compared with 7/10 contact and 6/10 erasure in pure VLA. The expanded entry cue triggered three times, including the sole rule pass."
+  - id: H04
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "A takeover can spend stock motions correcting pose or transferring between ink patches, causing insufficient active wiping within the authored allowance, resulting in too much ink remaining at time expiration."
+    desired: "Spend more of the available motion on productive ink removal and less on setup or bare-board travel."
+    status: retained
+    review: "Nine of ten Round 5 controllers reached the existing stock motion budget and fell back to VLA. Setup rotations consumed 31–62 steps in five episodes and none of those five passed."
+  - id: H05
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can enter wiping with a steep eraser face angle, causing a smaller effective contact footprint, resulting in too little ink removed per distance swept."
+    desired: "Present a usable wiping face while preserving enough task budget to complete coverage."
+    status: unresolved
+    review: "Conditional leveling executed in five episodes but its joint effect with the controller did not improve pass frequency. Angle and coverage are not causally separated by these cohorts."

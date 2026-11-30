@@ -1,0 +1,62 @@
+{
+  "schema_version": "arx.scene_parameterization.v1",
+  "task_relevant_objects": [
+    "kettle",
+    "cup_red"
+  ],
+  "particle_attachments": [
+    {
+      "object": "kettle",
+      "particles_prim": "/World/Water",
+      "reset_file": "fluid/water_reset.npz"
+    }
+  ],
+  "objects": {
+    "table": {
+      "prim_paths": [
+        "/World/Bodies/table"
+      ],
+      "translate_axes": [
+        "z"
+      ],
+      "rotate_axes": [],
+      "attached_objects": [
+        "kettle",
+        "cup_red",
+        "cup_blue"
+      ]
+    },
+    "kettle": {
+      "prim_paths": [
+        "/World/Bodies/kettle"
+      ],
+      "translate_axes": [
+        "x",
+        "y"
+      ],
+      "rotate_axes": [
+        "z"
+      ],
+      "attached_objects": []
+    },
+    "cup_red": {
+      "prim_paths": [
+        "/World/Bodies/cup_red"
+      ],
+      "translate_axes": [
+        "x",
+        "y"
+      ],
+      "rotate_axes": [],
+      "attached_objects": []
+    },
+    "cup_blue": {
+      "prim_paths": [
+        "/World/Bodies/cup_blue"
+      ],
+      "translate_axes": [],
+      "rotate_axes": [],
+      "attached_objects": []
+    }
+  }
+}

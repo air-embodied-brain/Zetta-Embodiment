@@ -1,0 +1,10 @@
+rules:
+  - id: R02
+    stage: Interaction
+    hypotheses: [H03]
+    intervention_type: adjustment
+    check_timing: "At each committed observation before first physical eraser-panel contact, check while the closest eraser hull point is 13–34 mm clear and closing along the board normal at least 5 mm/s."
+    risk_criterion: "An approach entering this window with more than 16 mm normal gap can still finish with inadequate closure."
+    action: "Use successive stock relative move_eef calls towards the board normal until measured clearance is 9–10.5 mm. Preserve tangent location, orientation and jaw. If measured motion stops reducing clearance or board contact begins, return control from the last valid committed state."
+    handback: "Resume fresh VLA while the eraser is still clear, or from the last valid state on fallback. VLA starts the first wiping stroke."
+    implementation: wipe_workflow/knowledge/after-round-01/critic.py

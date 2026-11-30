@@ -1,0 +1,226 @@
+[
+  {
+    "id": "layout000",
+    "before_sha256": "944c53799ce277c8bb14d006c6c0064f1a5832a212302552cd6bf90de60a8b7e",
+    "after_sha256": "f7c46e9332e5bae4c53e8380beefb71c3988f8d18140918f9fce4ec5d6a1c4f2",
+    "bytes_saved": 37865744,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout001",
+    "before_sha256": "0310acbabcf495a9ed903f35f75152b6a058c1b5020748047d29f98e55210e37",
+    "after_sha256": "f31fbbc92c93af6f0d14aea5b3a60f941b9a9ec8b9121bbe04225f0450946712",
+    "bytes_saved": 37866948,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout002",
+    "before_sha256": "16faec80e9ee2af9f30ba91fe40dae76b46c2aae0bbb498f47a2e07b9dee1b7d",
+    "after_sha256": "6ba5cf1d8e6318405c4006b2426424a5bee18a7086f724d679e64fc7ca32452f",
+    "bytes_saved": 37865741,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout003",
+    "before_sha256": "8f387c265bf1b2fac756956ece3b03cee9974e2b41687dbf1bab36096a95d189",
+    "after_sha256": "65c885ff817d506abc5f1f54ca0761410d86b22639109a3a1ca7e04b28802323",
+    "bytes_saved": 37913969,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout004",
+    "before_sha256": "9385b2ace5324383b876b7f34755cce7cd391ed574c7af01b9a512e53f591eb8",
+    "after_sha256": "74598c82457667dbfd5afa724f7678c7b039fc04c3144c6a4d6d8084a4f08e21",
+    "bytes_saved": 37865740,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout005",
+    "before_sha256": "254a9af1c0bb0267a07876ffc899c4dd945e233225b4ac8a03570e3775d22641",
+    "after_sha256": "dbeb6853130eaf582300704da1de91bc8f1cbcafe655e437c09b8dcb4eda43c5",
+    "bytes_saved": 37865743,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout006",
+    "before_sha256": "7b71e24ce16e9c1a661609937ca01b777bc042b958fb8bf0440a105468a4ea8b",
+    "after_sha256": "4af349e03cce7216d9981734dc7fafc85777d4dc4c5ab23a8f2d94a9305ced04",
+    "bytes_saved": 37913970,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout007",
+    "before_sha256": "3181171face8578be7bc61c431cac1909316b484d92168110990f8782efd1b65",
+    "after_sha256": "19a4ba00824867e0fa76dcf02f949019d2bf0a2713347ab89e9343526730e1ab",
+    "bytes_saved": 37913969,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout008",
+    "before_sha256": "df127f91dc343f4a148bcfa4e65fa1dad476bbb2db64772db3028803265d9744",
+    "after_sha256": "e6cfa718c3d2bb384ab22ef3b1b93c5e0cab62abe30ea3b80efd1e29dbd03f44",
+    "bytes_saved": 37913969,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout009",
+    "before_sha256": "41788c73d781112791d930a5511cde0d71abd3b3fbc5da43cd2b53e5979e518f",
+    "after_sha256": "3b587819a726832d431011d5998ccadda60234f099785590d9892731de06f195",
+    "bytes_saved": 37865740,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout010",
+    "before_sha256": "0187af3beeb9e89ca51a7dcca5b156803ccf6e792297a64febdef54b1c9ec0a3",
+    "after_sha256": "d451c25d793114bb654e1292d7f8f8e2ba8db518d208910e8f4bf970f81a5adf",
+    "bytes_saved": 37865740,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout011",
+    "before_sha256": "d066bed6dfe946dd27f6d63724206874e098797953a79478edffbf8bba8d0a7d",
+    "after_sha256": "b6aceb781384f4aafa3a611c75bf6848d65d63bf63e6a8bf2ceabb7f8786ed13",
+    "bytes_saved": 37865739,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout012",
+    "before_sha256": "1520f0f50d52ee3009f275e5d9b3f7dd81c214cbfa192dd08b3c5e7281a6478e",
+    "after_sha256": "04a5e8a97bc166f963d0741faca6544531f6e28d04184e38245424ad77bbc38a",
+    "bytes_saved": 37866948,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout013",
+    "before_sha256": "26c48da21573905fa2f9edbb0e02d6d1e242f6980b34dec4e2c8cab97f95b3b4",
+    "after_sha256": "cb06b39448ee5e5f51470aa2f0add27b4cd80d2b23e53c6f25e07735eb6eb72a",
+    "bytes_saved": 37865739,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout014",
+    "before_sha256": "4d391ac088d0aa52be35757f5aa373c79d25c9b81097f9031083f5585c1b2fd0",
+    "after_sha256": "47f39350def2cf60b8156ffae7a9cec5a471851637ce456b087e023252a6cc86",
+    "bytes_saved": 37865743,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout015",
+    "before_sha256": "f30555266a9dcd7824d14df671c95c3c2363ad5103b9a8223337b6880e0d7ae5",
+    "after_sha256": "2883e2cb72c3683703d161f6eb80b1fda4e162177a285e2d26c94f2875127287",
+    "bytes_saved": 37913970,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout016",
+    "before_sha256": "958fa647bc775d34099fb668262852e64949ea2ff0ad79e68f01388a4323baa5",
+    "after_sha256": "bda9df3cf5e1e6df4358f10adce1515bf961f63c890cc987a2067b82b3c43eb0",
+    "bytes_saved": 37913970,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout017",
+    "before_sha256": "8742a63135f8511c4a16b2f31c3fea78769cba19ee627b5d20186c10147cd3cb",
+    "after_sha256": "4ae3489a195b98bf9e9be6cb8518ac7419b9e839a5541611edcade860c7780df",
+    "bytes_saved": 37866949,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout018",
+    "before_sha256": "fbcd72782e9d990331bc0257cebc28103518f5969a34fb56e4ca5b830372b0e7",
+    "after_sha256": "99aa87831e2180295cd46997cd9311c493b8f1dfaeb638258d052e77e6f414d4",
+    "bytes_saved": 37865739,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout019",
+    "before_sha256": "f90a4bfdee50493993c3cdd7a1ad5b71b92b50413c4af128353b9d3c8ee5d980",
+    "after_sha256": "caf8ee0873b9f60de7f08bd52473074496501199d971793d2d9d9499a917f4ee",
+    "bytes_saved": 37913969,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout020",
+    "before_sha256": "9904bf80f756fe6bafb45c85b83faa75d77b6c7f6ec1ad778e71cd63bb663220",
+    "after_sha256": "6ff5c06bb0363b586e354e8ffa4b4c2f18b68fdaf3ee1110dc745c1c54f0c1ef",
+    "bytes_saved": 37866950,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout021",
+    "before_sha256": "fc822d98665519a2f111b2b051e4a0ba7454cf94c0a624a5f52784ee947311a9",
+    "after_sha256": "3821dcd4e8e5361c729b0134e1d46842dec0bd6a4ee8098b477ac68f2f308949",
+    "bytes_saved": 37913969,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout022",
+    "before_sha256": "70f8f1ffa56eda322cb53baffecb6c797aba15e35c81fb2cf696b563bc34e647",
+    "after_sha256": "e380ea254290a69d73bcc649295b7f5629f2f89543b855586686708d1083ccf0",
+    "bytes_saved": 37913971,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout023",
+    "before_sha256": "c44971483f4255310a5119342752e8c3bb020e92a706f0b277a0de0235481642",
+    "after_sha256": "12d3d7f93169ef2d3a244344d330852ec4e674edd96e584529f291bcfd0ab503",
+    "bytes_saved": 37913970,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout027",
+    "before_sha256": "60283fdc4d02177674fa106427ed35fa96fadeb0496d428af7aa7c6be402da2a",
+    "after_sha256": "8b27614ff67d9ce6bf8b8fe5b796d06db4ed1d953754c4d9713b29f72c3146eb",
+    "bytes_saved": 37866949,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout028",
+    "before_sha256": "410e9f8c22f69339c0234b0e290dec381ba93e11dc9fe4cdd53ef353b485dd1c",
+    "after_sha256": "8750d16d0dcfd2ce681b3043fda60ef1707a4fd013b52ecccf7e9483da725bfd",
+    "bytes_saved": 37913969,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout029",
+    "before_sha256": "925fd9b4e37ff953adcc75642885ef8a03e228c76ba789d6ce9878c0d6e83b32",
+    "after_sha256": "7c2bcdc5bb6135e1eee47bd76fc2a7283845b79d573180c494afb1757c3503fd",
+    "bytes_saved": 37866949,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  },
+  {
+    "id": "layout031",
+    "before_sha256": "d829770b318a96f7ca710c90baca75b9bb880c0f18d2e8345bebe0a5baea0fe4",
+    "after_sha256": "520100645c9eaf0cdc29aea0a6c72ce0713f822db51d31689495358815845b0f",
+    "bytes_saved": 37913970,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "equivalence": "1065 composed primpaths and eraser/support/robot matrices exact"
+  }
+]

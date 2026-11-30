@@ -1,0 +1,123 @@
+{
+  "status": "completed",
+  "review": "agent-authored following each round",
+  "selected_frozen_rule": "round-05.rules.json",
+  "rounds": [
+    {
+      "round": 1,
+      "review": "round-01/review.md",
+      "arms": {
+        "pure": {
+          "outcomes": {
+            "failure": 7,
+            "success": 3
+          },
+          "adjustments": {}
+        },
+        "rules": {
+          "outcomes": {
+            "failure": 6,
+            "success": 4
+          },
+          "adjustments": {
+            "contact completed": 5,
+            "release completed": 2
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "review": "round-02/review.md",
+      "arms": {
+        "pure": {
+          "outcomes": {
+            "failure": 5,
+            "success": 5
+          },
+          "adjustments": {}
+        },
+        "rules": {
+          "outcomes": {
+            "failure": 4,
+            "success": 6
+          },
+          "adjustments": {
+            "contact completed": 6,
+            "release completed": 4
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "review": "round-03/review.md",
+      "arms": {
+        "pure": {
+          "outcomes": {
+            "failure": 8,
+            "success": 2
+          },
+          "adjustments": {}
+        },
+        "rules": {
+          "outcomes": {
+            "failure": 6,
+            "success": 4
+          },
+          "adjustments": {
+            "contact completed": 8,
+            "release completed": 4
+          }
+        }
+      }
+    },
+    {
+      "round": 4,
+      "review": "round-04/review.md",
+      "arms": {
+        "pure": {
+          "outcomes": {
+            "success": 4,
+            "failure": 6
+          },
+          "adjustments": {}
+        },
+        "rules": {
+          "outcomes": {
+            "failure": 8,
+            "success": 2
+          },
+          "adjustments": {
+            "release completed": 7,
+            "contact completed": 8,
+            "release rejected": 2
+          }
+        }
+      }
+    },
+    {
+      "round": 5,
+      "review": "round-05/review.md",
+      "arms": {
+        "pure": {
+          "outcomes": {
+            "failure": 7,
+            "success": 3
+          },
+          "adjustments": {}
+        },
+        "rules": {
+          "outcomes": {
+            "failure": 4,
+            "success": 6
+          },
+          "adjustments": {
+            "contact completed": 4,
+            "release completed": 5
+          }
+        }
+      }
+    }
+  ]
+}

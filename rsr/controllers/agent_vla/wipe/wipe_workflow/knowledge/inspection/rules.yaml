@@ -1,0 +1,10 @@
+rules:
+  - id: R01
+    stage: Interaction
+    hypotheses: [H01]
+    intervention_type: adjustment
+    check_timing: "On every committed VLA observation before the first physical eraser-panel contact, check while the eraser hull is 9–27 mm clear of the panel and closing at least 8 mm/s."
+    risk_criterion: "The wiping face normal is tilted at least 11.5 degrees from the panel normal."
+    action: "Rotate the held eraser face toward the board normal with a 5 degree target and up to 5.4 degrees of correction, compensating the translation induced around the wrist pivot within 9.5 mm. Retain grasp and avoid advancing into the board."
+    handback: "After the bound move returns, start fresh VLA on the resulting committed observation."
+    implementation: wipe_workflow/knowledge/inspection/critic.py

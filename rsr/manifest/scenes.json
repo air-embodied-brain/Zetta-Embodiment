@@ -1,0 +1,1613 @@
+[
+  {
+    "task": "pen",
+    "id": "pen--episode043",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode043/episode_000000",
+    "episode": "scenes/pen/pen--episode043"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode054",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode054/episode_000000",
+    "episode": "scenes/pen/pen--episode054"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode068",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode068/episode_000000",
+    "episode": "scenes/pen/pen--episode068"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode073",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode073/episode_000000",
+    "episode": "scenes/pen/pen--episode073"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode099",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode099/episode_000000",
+    "episode": "scenes/pen/pen--episode099"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode130",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode130/episode_000000",
+    "episode": "scenes/pen/pen--episode130"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode132",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode132/episode_000000",
+    "episode": "scenes/pen/pen--episode132"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode134",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode134/episode_000000",
+    "episode": "scenes/pen/pen--episode134"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode214",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode214/episode_000000",
+    "episode": "scenes/pen/pen--episode214"
+  },
+  {
+    "task": "pen",
+    "id": "pen--episode241",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pen/pen--episode241/episode_000000",
+    "episode": "scenes/pen/pen--episode241"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode004",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode004/episode_000000",
+    "episode": "scenes/water/pourwater--episode004"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode005",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode005/episode_000000",
+    "episode": "scenes/water/pourwater--episode005"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode007",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode007/episode_000000",
+    "episode": "scenes/water/pourwater--episode007"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode012",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode012/episode_000000",
+    "episode": "scenes/water/pourwater--episode012"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode032",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode032/episode_000000",
+    "episode": "scenes/water/pourwater--episode032"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode058",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode058/episode_000000",
+    "episode": "scenes/water/pourwater--episode058"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode082",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode082/episode_000000",
+    "episode": "scenes/water/pourwater--episode082"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode108",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode108/episode_000000",
+    "episode": "scenes/water/pourwater--episode108"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode136",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode136/episode_000000",
+    "episode": "scenes/water/pourwater--episode136"
+  },
+  {
+    "task": "water",
+    "id": "pourwater--episode160",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/water/pourwater--episode160/episode_000000",
+    "episode": "scenes/water/pourwater--episode160"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode002",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode002/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode002"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode014",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode014/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode014"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode026",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode026/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode026"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode036",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode036/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode036"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode047",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode047/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode047"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode059",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode059/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode059"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode069",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode069/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode069"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode079",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode079/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode079"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode090",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode090/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode090"
+  },
+  {
+    "task": "phone",
+    "id": "charge_phone_3--episode100",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode100/episode_000000",
+    "episode": "scenes/phone/charge_phone_3--episode100"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode003",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode003/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode003"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode029",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode029/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode029"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode053",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode053/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode053"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode074",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode074/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode074"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode095",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode095/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode095"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode115",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode115/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode115"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode135",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode135/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode135"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode156",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode156/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode156"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode177",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode177/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode177"
+  },
+  {
+    "task": "earphone",
+    "id": "charge_earphone--episode199",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/earphone/charge_earphone--episode199/episode_000000",
+    "episode": "scenes/earphone/charge_earphone--episode199"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode000",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode000/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode000"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode002",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode002/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode002"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode004",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode004/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode004"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode008",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode008/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode008"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode010",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode010/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode010"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode012",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode012/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode012"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode015",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode015/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode015"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode018",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode018/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode018"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode020",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode020/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode020"
+  },
+  {
+    "task": "trash",
+    "id": "rubbish_2--episode022",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/trash/rubbish_2--episode022/episode_000000",
+    "episode": "scenes/trash/rubbish_2--episode022"
+  },
+  {
+    "task": "pick",
+    "id": "pick--episode000",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode000/episode_000000",
+    "episode": "scenes/pick/pick--episode000"
+  },
+  {
+    "task": "pick",
+    "id": "pick--episode003",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode003/episode_000000",
+    "episode": "scenes/pick/pick--episode003"
+  },
+  {
+    "task": "pick",
+    "id": "pick--episode029",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029/episode_000000",
+    "episode": "scenes/pick/pick--episode029"
+  },
+  {
+    "task": "pick",
+    "id": "pick--episode069",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode069/episode_000000",
+    "episode": "scenes/pick/pick--episode069"
+  },
+  {
+    "task": "wipe",
+    "id": "wipe--episode044",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/wipe/wipe--episode044/episode_000000",
+    "episode": "scenes/wipe/wipe--episode044"
+  },
+  {
+    "task": "wipe",
+    "id": "wipe--episode045",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/wipe/wipe--episode045/episode_000000",
+    "episode": "scenes/wipe/wipe--episode045"
+  },
+  {
+    "task": "wipe",
+    "id": "wipe--episode046",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/wipe/wipe--episode046/episode_000000",
+    "episode": "scenes/wipe/wipe--episode046"
+  },
+  {
+    "task": "wipe",
+    "id": "wipe--episode049",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/wipe/wipe--episode049/episode_000000",
+    "episode": "scenes/wipe/wipe--episode049"
+  },
+  {
+    "task": "wipe",
+    "id": "wipe--episode050",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/wipe/wipe--episode050/episode_000000",
+    "episode": "scenes/wipe/wipe--episode050"
+  },
+  {
+    "task": "wipe",
+    "id": "wipe--episode057",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/wipe/wipe--episode057/episode_000000",
+    "episode": "scenes/wipe/wipe--episode057"
+  },
+  {
+    "task": "wipe",
+    "id": "wipe--episode060",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/wipe/wipe--episode060/episode_000000",
+    "episode": "scenes/wipe/wipe--episode060"
+  },
+  {
+    "task": "wipe",
+    "id": "wipe--episode064",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/wipe/wipe--episode064/episode_000000",
+    "episode": "scenes/wipe/wipe--episode064"
+  },
+  {
+    "task": "laptop",
+    "id": "episode000",
+    "source": "/opt/external/Agentic-Embodied/runs/pi05_aligned_laptop_room_test1/episode_000000",
+    "episode": "scenes/laptop/episode000"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode001",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode001/scene_link_opposite_v3",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode001",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode001/replay_link_opposite_v3"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode012",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode012/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode012",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode012/replay_link_opposite_v1"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode025",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode025/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode025",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode025/replay_link_opposite_v1"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode036",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode036/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode036",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode036/replay_link_opposite_v1"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode047",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode047/scene_link_opposite_v3",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode047",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode047/replay_link_opposite_v3"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode059",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode059/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode059",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode059/replay_link_opposite_v1"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode070",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode070/scene_link_opposite_v5",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode070",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode070/replay_link_opposite_v5"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode081",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode081/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode081",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode081/replay_link_opposite_v1"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode093",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode093/scene_link_opposite_v4",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode093",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode093/replay_link_opposite_v4"
+  },
+  {
+    "task": "PushChair",
+    "id": "chair-push--episode105",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode105/scene_link_opposite_v4",
+    "episode": "reconstructed_episodes/PushChair/chair-push--episode105",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PushChair/chair-push--episode105/replay_link_opposite_v4"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode001",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode001/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode001",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode001/replay_link_opposite_v1"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode024",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode024/scene_link_opposite_v9",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode024",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode024/replay_link_opposite_v9"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode047",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode047/scene_link_opposite_v9",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode047",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode047/replay_link_opposite_v9"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode068",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode068/scene_link_opposite_v8",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode068",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode068/replay_link_opposite_v8"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode091",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode091/scene_link_opposite_v9",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode091",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode091/replay_link_opposite_v9"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode114",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode114/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode114",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode114/replay_link_opposite_v1"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode137",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode137/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode137",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode137/replay_link_opposite_v1"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode160",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode160/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode160",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode160/replay_link_opposite_v1"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode183",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode183/scene_link_opposite_v9",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode183",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode183/replay_link_opposite_v9"
+  },
+  {
+    "task": "PullChair",
+    "id": "pull_chair_head--episode204",
+    "source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode204/scene_link_opposite_v1",
+    "episode": "reconstructed_episodes/PullChair/pull_chair_head--episode204",
+    "kind": "reconstruction",
+    "selection": "selected chair manifest",
+    "replay_source": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/PullChair/pull_chair_head--episode204/replay_link_opposite_v1"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode010",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode010/scene_refit_e",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode010",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode010/replay_refit_e.log"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode022",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode022/scene_refit_e",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode022",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode022/replay_refit_e.log"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode020",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode020/scene_refit_e",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode020",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode020/replay_refit_e.log"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode004",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode004/scene_refit_e",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode004",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode004/replay_refit_e.log"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode000",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode000/scene_refit_e",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode000",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode000/replay_refit_e.log"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode008",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode008/scene_refit_c",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode008",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode008/replay_refit_c"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode012",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode012/scene_batch_a",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode012",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode012/replay_batch_a.log"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode018",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode018/scene_refit_d",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode018",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode018/replay_refit_d.log"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode002",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode002/scene_pilot_b_sheet",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode002",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode002/replay_pilot_b_styled"
+  },
+  {
+    "task": "DumpTrash",
+    "id": "rubbish_2--episode015",
+    "source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode015/scene_refit_e",
+    "episode": "reconstructed_episodes/DumpTrash/rubbish_2--episode015",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/DumpTrash/mesh_replay_v1/rubbish_2--episode015/replay_refit_e.log"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode055",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode055/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode055",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode055/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode161",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode161/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode161",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode161/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode216",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode216/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode216",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode216/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode250",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode250/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode250",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode250/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode030",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode030/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode030",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode030/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode082",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode082/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode082",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode082/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode135",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode135/inputs_axial16_rack7",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode135",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode135/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode000",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode000/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode000",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode000/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode187",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode187/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode187",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode187/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode109",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode109/inputs",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode109",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PutPenInBox/styled_replays/opposite_side/pen--episode109/replay"
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode073",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode073/clear2",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode073",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode134",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode134/clear2",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode134",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode241",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode241/clear2",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode241",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode130",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode130/low2",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode130",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode043",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode043/clear",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode043",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode068",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode068/grasp2",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode068",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode099",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode099/centered",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode099",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode214",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode214/centered2",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode214",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode054",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode054/cup6",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode054",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PutPenInBox",
+    "id": "pen--episode132",
+    "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/scenes/pen--episode132/v5",
+    "episode": "reconstructed_episodes/PutPenInBox/pen--episode132",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode011",
+    "source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode011/aim-v5/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode011",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode029",
+    "source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode029/aim-v3/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode029",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode029/aim-v3/camera_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode013",
+    "source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode013/grasp-first/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode013",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode013/grasp-first/camera_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode028",
+    "source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode028/contact-fit/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode028",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode027",
+    "source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode027/aim-v5/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode027",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode027/aim-v5/camera_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode031",
+    "source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode031/grasp-first/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode031",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode031/grasp-first/camera_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode008",
+    "source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode008/wrist-v1/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode008",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/lerobot-new5-kettle21x11-camera-v2/pourwater--episode008/wrist-v1/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode004",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode004/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode004",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode004/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode032",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/grasp-refit-v1/pourwater--episode032/handle-pivot/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode032",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/grasp-refit-v1/pourwater--episode032/handle-pivot/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode108",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/grasp-refit-v1/pourwater--episode108/handle-pivot/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode108",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/grasp-refit-v1/pourwater--episode108/handle-pivot/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode136",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode136/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode136",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode136/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode007",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode007/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode007",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode007/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode012",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode012/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode012",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode012/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode160",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode160/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode160",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode160/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode082",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode082/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode082",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode082/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode058",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode058/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode058",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode058/physical_replay"
+  },
+  {
+    "task": "PourWater",
+    "id": "pourwater--episode005",
+    "source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode005/scene",
+    "episode": "reconstructed_episodes/PourWater/pourwater--episode005",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode005/physical_replay"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode036",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode036/scene_charger_v7_phone160_case55_stock_lift28_fullclose_phonefit",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode036",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode036/replay_charger_v7_phone160_case55_stock_lift28_fullclose_phonefit_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode002",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode002/scene_charger_v7_phone160_case55_stock_lift28_fullclose_placement_dock1",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode002",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode002/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_dock1_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode079",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode079/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode079",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode079/replay_charger_v7_phone160_case55_stock_lift28_fullclose_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode059",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode059/scene_charger_v7_phone160_case55_stock_lift28_fullclose_phonefit_approachfit",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode059",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode059/replay_charger_v7_phone160_case55_stock_lift28_fullclose_phonefit_approachfit_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode090",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode090/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode090",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode090/replay_charger_v7_phone160_case55_stock_lift28_fullclose_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode026",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode026/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode026",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode026/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_lever2_probe"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode047",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode047/scene_charger_v7_phone160_case55_stock_lift28_fullclose_phonefit",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode047",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode047/replay_charger_v7_phone160_case55_stock_lift28_fullclose_phonefit_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode100",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode100/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode100",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode100/replay_charger_v7_phone160_case55_stock_lift28_fullclose_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode069",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode069/scene_charger_v7_phone160_case55_stock_lift28_fullclose_placement_centered",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode069",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode069/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_centered_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_3--episode014",
+    "source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode014/scene_charger_v7_phone160_case55_stock_lift28_fullclose_phonefit",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_3--episode014",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode014/replay_charger_v7_phone160_case55_stock_lift28_fullclose_phonefit_full"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode050",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode050/scene_placement_v2_grip2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode050",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode050/replay_production1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode144",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode144/scene_production1",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode144",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode144/replay_production1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode020",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode020/scene_production1",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode020",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode020/replay_production1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode010",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode010/scene_placement_v2_grip2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode010",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode010/replay_placement_v2fast_grip1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode112",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode112/scene_placement_v2fast_anchor2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode112",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode112/replay_placement_v2fast_anchor1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode200",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode200/scene_placement_v2transfer_anchor2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode200",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode200/replay_placement_v2transfer_anchor1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode023",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode023/scene_placement_v2upright_3",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode023",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode023/replay_placement_v2transfer_grip1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode045",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode045/scene_contact_refit",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode045",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode045/replay_contact_refit"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode028",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode028/scene_placement_v2transfer_anchor2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode028",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode028/replay_placement_v2transfer_anchor1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode109",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode109/scene_placement_v2fast_grip2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode109",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode109/replay_placement_v2fast_grip1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode167",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode167/scene_placement_v2_anchor2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode167",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode167/replay_production1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode184",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode184/scene_placement_v2fast_grip2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode184",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode184/replay_production1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode183",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode183/scene_placement_v2_grip2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode183",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode183/replay_production1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode033",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode033/scene_placement_v2fast_grip2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode033",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode033/replay_production1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode067",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode067/scene_placement_v2_grip2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode067",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode067/replay_placement_v2fast_grip1"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode171",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode171/scene_contact_refit",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode171",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode171/replay_contact_refit"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode068",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode068/scene_placement_v2transfer_anchor2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode068",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode068/replay_placement_v2transfer_anchor2"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode061",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode061/scene_placement_v2_clear",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode061",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode061/replay_placement_v2fast_deeper"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode078",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode078/scene_contact_refit",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode078",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode078/replay_contact_refit"
+  },
+  {
+    "task": "ChargePhone",
+    "id": "charge_phone_2--episode074",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode074/scene_placement_v2_anchor2",
+    "episode": "reconstructed_episodes/ChargePhone/charge_phone_2--episode074",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode074/replay_production1"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone3--episode029",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode029/scene_placement_v2_clear",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone3--episode029",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode029/replay_placement_v2fast_clear"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone2--episode004",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone2--episode004/scene_placement_v2_clear",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone2--episode004",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone2--episode004/replay_contact_refit"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone2--episode047",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone2--episode047/scene_contact_refit",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone2--episode047",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone2--episode047/replay_contact_refit"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone3--episode070",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode070/scene_contact_refit",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone3--episode070",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode070/replay_contact_refit"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone3--episode104",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode104/scene_contact_refit",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone3--episode104",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode104/replay_contact_refit"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone3--episode089",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode089/scene_production1",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone3--episode089",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode089/replay_production1"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone3--episode153",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode153/scene_placement_v2_clear",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone3--episode153",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode153/replay_contact_refit"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone3--episode112",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode112/scene_placement_v2upright_3",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone3--episode112",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode112/replay_placement_v2fast_grip1"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone2--episode039",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone2--episode039/scene_contact_refit",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone2--episode039",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone2--episode039/replay_contact_refit"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone2--episode042",
+    "source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone2--episode042/scene_placement_v2transfer_grip2",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone2--episode042",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone2--episode042/replay_production1"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode003",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode003/scene_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_approach",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode003",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode003/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_approach_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode135",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode135/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode135",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode135/replay_charger_v7_phone160_case55_stock_lift28_fullclose_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode156",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode156/scene_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_visual",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode156",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode156/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_visual_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode095",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode095/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode095",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode095/replay_charger_v7_phone160_case55_stock_lift28_fullclose_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode074",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode074/scene_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_visual",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode074",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode074/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_small_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode029",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode029/scene_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_approach",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode029",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode029/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_approach_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode199",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode199/scene_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_visual",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode199",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode199/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_visual_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode115",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode115/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode115",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode115/replay_charger_v7_phone160_case55_stock_lift28_fullclose_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode053",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode053/scene_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_visual",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode053",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode053/replay_charger_v7_phone160_case55_stock_lift28_fullclose_placement_charger_visual_full"
+  },
+  {
+    "task": "ChargeEarphone",
+    "id": "charge_earphone--episode177",
+    "source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode177/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+    "episode": "reconstructed_episodes/ChargeEarphone/charge_earphone--episode177",
+    "kind": "reconstruction",
+    "selection": "delivery index",
+    "replay_source": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode177/replay_charger_v7_phone160_case55_stock_lift28_fullclose_full"
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-029",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-029/basefit/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-029",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-066",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-066/basefit/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-066",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-067",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-067/basefit/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-067",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-069",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-069/grasp/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-069",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-002",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-002/basefit/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-002",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-091",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-091/basefit/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-091",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-000",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-000/exact/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-000",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-001",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-001/basefit/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-001",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-093",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-093/basefit/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-093",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "PickEraser",
+    "id": "episode-003",
+    "source": "/opt/external/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-003/clearance/bundle",
+    "episode": "reconstructed_episodes/PickEraser/episode-003",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-050",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-050/refit_head/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-050",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-032",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-032/refit_pressure/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-032",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-046",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-046/refit_head/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-046",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-045",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-045/refit_head_top/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-045",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-049",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-049/refit_pressure/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-049",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-013",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-013/refit_compliance/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-013",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-060",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-060/refit_compliance/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-060",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-064",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-064/pilot6_centered/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-064",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-057",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-057/delivery/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-057",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  },
+  {
+    "task": "WipeWhiteboard",
+    "id": "episode-044",
+    "source": "/opt/external/astra-real2sim-refinement/runs/wipewhiteboard-ten-20261116/episode-044/refit_head/bundle",
+    "episode": "reconstructed_episodes/WipeWhiteboard/episode-044",
+    "kind": "reconstruction",
+    "selection": "latest available configured scene; physical success not inferred",
+    "replay_source": null
+  }
+]

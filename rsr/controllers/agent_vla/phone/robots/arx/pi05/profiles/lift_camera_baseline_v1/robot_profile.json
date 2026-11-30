@@ -1,0 +1,51 @@
+{
+  "schema_version": "arx.pi05.robot_profile.v1",
+  "profile_id": "lift-camera-baseline-v1",
+  "robot": "LIFT",
+  "archive_inputs": {
+    "calibration": "calibration/lift_camera_baseline_v1.json",
+    "urdf": "robot/urdf/lift.urdf"
+  },
+  "repository_inputs": {
+    "alignment_archive": "pi05-simulation-alignment.zip",
+    "alignment_archive_sha256": "9ed176d224dc463336d3e8d592394cb0438c5abd6f64b2c98398d36ae89ecaee",
+    "camera_calibration": "/opt/zetta-rsr/code/astra-real2sim-refinement/robot/lift_camera_baseline_v1.json",
+    "camera_calibration_sha256": "737904eb06365cff7aeb38b454a752a8c4c968788f0767ff4fd08319a3502b78"
+  },
+  "joint_conventions": {
+    "arm_channels": 6,
+    "left_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "right_signs_from_calibration": true,
+    "locked_auxiliary_joints": [],
+    "left_finger_logical_ids": [
+      "left_finger_a",
+      "left_finger_b"
+    ],
+    "right_finger_logical_ids": [
+      "right_finger_a",
+      "right_finger_b"
+    ],
+    "maximum_per_catch_travel_m": 0.0445,
+    "maximum_total_opening_m": 0.089,
+    "gripper_command_limits": [
+      -3.4,
+      0.0
+    ],
+    "gripper_sdk_action_limits": [
+      0.0,
+      5.0
+    ],
+    "lift_sdk_to_m": 0.01
+  },
+  "execution": {
+    "per_sample_joint_step_guard": null,
+    "body_state_from_archive_metadata": true
+  }
+}

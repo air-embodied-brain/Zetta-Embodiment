@@ -1,0 +1,60 @@
+{
+  "id": 79,
+  "draw": 0,
+  "source": "pick--episode029",
+  "source_path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029",
+  "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-079-draw-00/trial.json",
+  "sample_weights": [
+    0.14321986561246605,
+    0.181460047781357,
+    0.6753200866061769
+  ],
+  "pose": {
+    "position": [
+      2.770611522492,
+      1.0709874431052053,
+      0.8222488476266185
+    ],
+    "quaternion_wxyz": [
+      -0.33431506451717774,
+      0,
+      0,
+      0.9424613719600795
+    ]
+  },
+  "environment_seed": 2026112384,
+  "inference_seed": 2026112384,
+  "dependencies": {
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "resolved_assets": [
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029/episode_000000/foam_cream.png",
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029/episode_000000/foam_ochre.png"
+    ],
+    "unresolved": [],
+    "preserved_robot_tray_matrices": true,
+    "stage_metadata_preserved": true
+  },
+  "accepted": true,
+  "accepted_pose": {
+    "position_m": [
+      2.77099347114563,
+      1.0705515146255493,
+      0.8217242956161499
+    ],
+    "quaternion_wxyz": [
+      -0.3343205295961721,
+      0.002157831088380933,
+      -0.005402852171848733,
+      0.9424414764026137
+    ]
+  },
+  "validation": {
+    "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/probes/reset-079-draw-00-a00",
+    "drift10_15_m": 0.0,
+    "authored_z_difference_m": 0.0005245520104686374,
+    "initial_finger_contacts": false,
+    "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc"
+  },
+  "execution_lock_sha256": "1afa894feb37d421509a94e959d65e20f8788e77d9e3a25da3122c65366eefd1",
+  "scene_sha256": "685d92abab1e6bb5bb2774b4d615c045b4e6952cc2e1c3e64f0a672c4d6c6696"
+}

@@ -1,0 +1,26 @@
+{
+  "authors": [],
+  "affiliations": [],
+  "paperUrl": "",
+  "codeUrl": "https://github.com/air-embodied-brain/Zetta-Embodiment/tree/feat/rsr/rsr",
+  "bibtex": "",
+  "room": {
+    "modelUrl": "assets/models/room-web-v3.glb",
+    "bounds": {
+      "min": [
+        -2.7,
+        0.15,
+        -2.7
+      ],
+      "max": [
+        3.2,
+        2.9,
+        2.5
+      ]
+    }
+  },
+  "videos": {
+    "demo": "assets/videos/demo.mp4?v=2",
+    "method": "assets/videos/method.mp4"
+  }
+}

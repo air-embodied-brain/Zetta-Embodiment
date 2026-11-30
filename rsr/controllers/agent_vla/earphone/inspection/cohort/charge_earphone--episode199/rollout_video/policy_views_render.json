@@ -1,0 +1,16 @@
+{
+  "rollout": "/opt/zetta-rsr/controllers/agent_vla/earphone/inspection/cohort/charge_earphone--episode199",
+  "max_step": 294,
+  "frames": 295,
+  "fps": 20,
+  "resolution": [
+    320,
+    240
+  ],
+  "views": [
+    "front_rgb",
+    "left_rgb",
+    "right_rgb"
+  ],
+  "combined_video": "three_view.mp4"
+}

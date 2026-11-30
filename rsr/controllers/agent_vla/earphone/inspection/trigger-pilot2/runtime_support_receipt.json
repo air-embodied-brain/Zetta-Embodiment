@@ -1,0 +1,146 @@
+{
+  "support": "LIVE confirmed",
+  "tools": "arx.zeva -> bound arx.move_eef -> refreshed standalone arx.move_eef sequence -> fresh arx.zeva",
+  "contact_trigger_observation": "obs-66",
+  "contact_moves": [
+    {
+      "event": "post_motion",
+      "version": 1,
+      "step": 95,
+      "observation_id": "obs-95",
+      "rule": "R01",
+      "motion_index": 1,
+      "feature_m": [
+        0.008351880280897813,
+        0.01741614720085052,
+        0.08694332161288965
+      ],
+      "residual_m": 0.020453137488906526,
+      "executed_steps": 29,
+      "completion": "plan_exhausted"
+    },
+    {
+      "event": "post_motion",
+      "version": 1,
+      "step": 124,
+      "observation_id": "obs-124",
+      "rule": "R01",
+      "motion_index": 2,
+      "feature_m": [
+        0.004275325963943126,
+        0.011353299860619472,
+        0.08013623353856883
+      ],
+      "residual_m": 0.010467504971764201,
+      "executed_steps": 29,
+      "completion": "plan_exhausted"
+    },
+    {
+      "event": "post_motion",
+      "version": 1,
+      "step": 153,
+      "observation_id": "obs-153",
+      "rule": "R01",
+      "motion_index": 3,
+      "feature_m": [
+        0.000196964841042722,
+        0.005291517400362639,
+        0.07332927715221109
+      ],
+      "residual_m": 0.00048187237552014075,
+      "executed_steps": 29,
+      "completion": "plan_exhausted"
+    }
+  ],
+  "contact_handback": [
+    {
+      "event": "handback",
+      "version": 1,
+      "step": 153,
+      "observation_id": "obs-153",
+      "rule": "R01",
+      "residual_m": 0.00048187237552014075,
+      "achieved": true
+    }
+  ],
+  "fresh_vla_begin_records": [
+    {
+      "fresh_inference": true,
+      "generation": 0,
+      "observation_id": "obs-0"
+    },
+    {
+      "fresh_inference": false,
+      "generation": 0,
+      "observation_id": "obs-30"
+    },
+    {
+      "fresh_inference": false,
+      "generation": 0,
+      "observation_id": "obs-60"
+    },
+    {
+      "fresh_inference": true,
+      "generation": 1,
+      "observation_id": "obs-153"
+    },
+    {
+      "fresh_inference": false,
+      "generation": 1,
+      "observation_id": "obs-183"
+    },
+    {
+      "fresh_inference": false,
+      "generation": 1,
+      "observation_id": "obs-213"
+    },
+    {
+      "fresh_inference": false,
+      "generation": 1,
+      "observation_id": "obs-243"
+    },
+    {
+      "fresh_inference": true,
+      "generation": 2,
+      "observation_id": "obs-276"
+    }
+  ],
+  "videos_verified": {
+    "passed": true,
+    "expected_observations": 286,
+    "streams": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "duration": "14.300000",
+        "nb_read_frames": "286"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "duration": "14.300000",
+        "nb_read_frames": "286"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "duration": "14.300000",
+        "nb_read_frames": "286"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "duration": "14.300000",
+        "nb_read_frames": "286"
+      },
+      "external_side_front": {
+        "width": 1280,
+        "height": 720,
+        "duration": "14.300000",
+        "nb_read_frames": "286"
+      }
+    },
+    "policy_source": "recorded original camera images; no physics rerun"
+  },
+  "late_release_pilot": "R02 opening-lead timing revised before round1; see knowledge/inspection/pilot_timing_revision.md"
+}

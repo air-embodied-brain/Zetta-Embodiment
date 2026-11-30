@@ -1,0 +1,115 @@
+{
+  "stage": "scene.usd",
+  "articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "table_prim": "/Supports/Table",
+  "target_prims": {
+    "pen": "/PlacedRobot/Bodies/pen",
+    "book": "/PlacedRobot/Bodies/book",
+    "pen_rack": "/PlacedRobot/Bodies/pen_rack",
+    "pen_rack_1": "/PlacedRobot/Bodies/pen_rack_1",
+    "pen_rack_2": "/PlacedRobot/Bodies/pen_rack_2"
+  },
+  "initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_lift": 0.4773117446899414,
+    "joint_h_1": -0.00324249267578125,
+    "left_joint1": 0.01316070556640625,
+    "right_joint11": -0.23174667358398438,
+    "joint_h_2": 0.6666288375854492,
+    "left_joint2": 0.01163482666015625,
+    "right_joint12": -1.500152587890625,
+    "left_joint3": 0.01964569091796875,
+    "right_joint13": 1.2716484069824219,
+    "left_joint4": -0.02193450927734375,
+    "right_joint14": -0.3824291229248047,
+    "left_joint5": 0.01125335693359375,
+    "right_joint15": 0.18825817108154297,
+    "left_joint6": -0.06809329986572266,
+    "right_joint16": 0.21572399139404297,
+    "left_joint7": -0.035876368045806885,
+    "left_joint8": 0.035876368045806885,
+    "right_joint17": -0.04285675978660583,
+    "right_joint18": 0.04285675978660583
+  },
+  "initial_object_poses": {
+    "pen": {
+      "position_m": [
+        2.3698377260405015,
+        -0.9710511398433405,
+        0.8168461149399859
+      ],
+      "quaternion_wxyz": [
+        0.4023292191649182,
+        0.581491274427718,
+        -0.40233068850799114,
+        0.5814887051828792
+      ]
+    },
+    "book": {
+      "position_m": [
+        2.1609950730050813,
+        -0.968387032267714,
+        0.8152759051999492
+      ],
+      "quaternion_wxyz": [
+        0.9977734031467913,
+        1.9729477714938536e-06,
+        6.840861491037858e-07,
+        -0.06669509703501453
+      ]
+    },
+    "pen_rack": {
+      "position_m": [
+        2.296550487916801,
+        -0.7936864447411166,
+        0.8599991878336751
+      ],
+      "quaternion_wxyz": [
+        0.9969615686529449,
+        1.9338644366448097e-06,
+        7.893568037267372e-07,
+        -0.07789499743049268
+      ]
+    },
+    "pen_rack_1": {
+      "position_m": [
+        2.2184016578185752,
+        -0.7669104778075955,
+        0.9077438281822566
+      ],
+      "quaternion_wxyz": [
+        0.9951020825508354,
+        -0.0047534455728133595,
+        -0.06086225985414805,
+        -0.07774982561795617
+      ]
+    },
+    "pen_rack_2": {
+      "position_m": [
+        2.2323708824143798,
+        -0.7678382515903588,
+        0.9077438281822566
+      ],
+      "quaternion_wxyz": [
+        0.9951020825508354,
+        -0.0047534455728133595,
+        -0.06086225985414805,
+        -0.07774982561795617
+      ]
+    }
+  },
+  "lift_adaptation": {
+    "delta_m": 0.3,
+    "source_position_m": 0.1773117446899414,
+    "reset_position_m": 0.4773117446899414,
+    "already_applied": true
+  },
+  "camera_prims": {
+    "front_rgb": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+    "left_rgb": "/PlacedRobot/Bodies/left_link6/left_rgb",
+    "right_rgb": "/PlacedRobot/Bodies/right_link16/right_rgb"
+  },
+  "contact_target_id": "pen"
+}

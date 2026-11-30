@@ -1,0 +1,242 @@
+{
+  "schema_version": "arx.isaacsim.scene.v2",
+  "stage": "scene.usd",
+  "articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "mapped_dofs": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    "left_joint7",
+    "left_joint8",
+    "right_joint11",
+    "right_joint12",
+    "right_joint13",
+    "right_joint14",
+    "right_joint15",
+    "right_joint16",
+    "right_joint17",
+    "right_joint18"
+  ],
+  "auxiliary_robot_dofs": [
+    "joint_wheel1",
+    "joint_wheel2",
+    "joint_wheel3",
+    "joint_lift",
+    "joint_h_1",
+    "joint_h_2"
+  ],
+  "camera_prims": {
+    "front_rgb": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+    "left_rgb": "/PlacedRobot/Bodies/left_link6/left_rgb",
+    "right_rgb": "/PlacedRobot/Bodies/right_link16/right_rgb"
+  },
+  "target_prims": {
+    "pen": "/PlacedRobot/Bodies/pen",
+    "book": "/PlacedRobot/Bodies/book",
+    "pen_rack": "/PlacedRobot/Bodies/pen_rack",
+    "pen_target_2": "/PlacedRobot/Bodies/pen_target_2",
+    "pen_target_3": "/PlacedRobot/Bodies/pen_target_3",
+    "pen_target_4": "/PlacedRobot/Bodies/pen_target_4",
+    "pen_target_5": "/PlacedRobot/Bodies/pen_target_5"
+  },
+  "contact_target_id": "pen",
+  "finger_prims": {
+    "left_link7": "/PlacedRobot/Bodies/left_link7",
+    "left_link8": "/PlacedRobot/Bodies/left_link8",
+    "right_link17": "/PlacedRobot/Bodies/right_link17",
+    "right_link18": "/PlacedRobot/Bodies/right_link18"
+  },
+  "physics_dt": 0.0033333333333333335,
+  "rendering_dt": 0.016666666666666666,
+  "commands_per_action": 1,
+  "physics_steps_per_command": 15,
+  "policy_step_s": 0.05,
+  "timing_tolerance_s": 1e-08,
+  "initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_lift": 0.46609704208374025,
+    "joint_h_1": -0.00324249267578125,
+    "left_joint1": 0.01316070556640625,
+    "right_joint11": -0.23174667358398438,
+    "joint_h_2": 0.6666288375854492,
+    "left_joint2": 0.01163482666015625,
+    "right_joint12": -1.500152587890625,
+    "left_joint3": 0.01964569091796875,
+    "right_joint13": 1.2716484069824219,
+    "left_joint4": -0.02193450927734375,
+    "right_joint14": -0.3824291229248047,
+    "left_joint5": 0.01125335693359375,
+    "right_joint15": 0.18825817108154297,
+    "left_joint6": -0.06809329986572266,
+    "right_joint16": 0.21572399139404297,
+    "left_joint7": -0.035876368045806885,
+    "left_joint8": 0.035876368045806885,
+    "right_joint17": -0.04285675978660583,
+    "right_joint18": 0.04285675978660583
+  },
+  "initial_object_poses": {
+    "pen": {
+      "position_m": [
+        2.0071098009669956,
+        -0.3729590688101244,
+        0.8168461149399859
+      ],
+      "quaternion_wxyz": [
+        -0.5900405995455565,
+        0.3896807762521343,
+        0.5900431999188024,
+        0.38967936272919856
+      ]
+    },
+    "book": {
+      "position_m": [
+        2.3618256121725536,
+        -0.42443575485774643,
+        0.8152759051999492
+      ],
+      "quaternion_wxyz": [
+        0.07739171803197074,
+        -6.628882558446746e-07,
+        1.980170681707611e-06,
+        0.9970007632773905
+      ]
+    },
+    "pen_rack": {
+      "position_m": [
+        2.305021834403446,
+        -0.5960830751536272,
+        0.8599991878336751
+      ],
+      "quaternion_wxyz": [
+        0.016050476847916703,
+        -9.075177436683615e-07,
+        1.8813100137477068e-06,
+        0.9998711827973599
+      ]
+    },
+    "pen_target_2": {
+      "position_m": [
+        2.1576909352533997,
+        -0.3088705703628296,
+        0.8168461149399859
+      ],
+      "quaternion_wxyz": [
+        -0.3370794570271176,
+        0.6215934578675342,
+        0.3370810856265418,
+        0.6215909865011054
+      ]
+    },
+    "pen_target_3": {
+      "position_m": [
+        2.0370218368630386,
+        -0.44983878382640796,
+        0.8168461149399859
+      ],
+      "quaternion_wxyz": [
+        -0.2667495267410725,
+        0.6548633875749553,
+        0.2667508739718388,
+        0.6548607522462526
+      ]
+    },
+    "pen_target_4": {
+      "position_m": [
+        2.101294595950348,
+        -0.47277156169315593,
+        0.8168461149399859
+      ],
+      "quaternion_wxyz": [
+        -0.2984747351319541,
+        0.6410257696777173,
+        0.29847620970518907,
+        0.6410232034310646
+      ]
+    },
+    "pen_target_5": {
+      "position_m": [
+        2.1663572217586706,
+        -0.49688975751684084,
+        0.8168461149399859
+      ],
+      "quaternion_wxyz": [
+        -0.492619240079323,
+        0.507273265805739,
+        0.49262147633823894,
+        0.5072713269570679
+      ]
+    }
+  },
+  "task_joint_positions": {},
+  "task_joints_not_robot_dofs": true,
+  "reset_method": "scripts/validate_room_tasks.py; explicit native world reset; fluids require full solver restart",
+  "calibrated_policy_output": "Camera.get_rgba then common.warp_maps/cv2.remap; USD camera alone is intermediate pinhole",
+  "measured_replay_physics_dt": "Union of exposure/worker-host events and300Hz grid, rounded0.1us; max3.3334ms, nearest cache exposure error<=217ns",
+  "state_dim": 17,
+  "action_dim": 16,
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "96b76be0c943514cbce99cab5c638af7bdf581c67b24d1be63a4973cf5ba7c65",
+  "calibration_version": 1,
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_per_catch_m": 0.0445,
+  "camera_extrinsics": "Transferred baseline v1, not independently measured for this episode.",
+  "auxiliary_joint_hold": {
+    "joint_lift": {
+      "mode": "position_drive_plus_constant_effort",
+      "position_m": 0.46609704208374025,
+      "effort_N": 436.15590230083495,
+      "lifted_mass_kg": 44.46033751964569
+    }
+  },
+  "reset_pose_frame": "world",
+  "initial_robot_pose": {
+    "position_m": [
+      2.1513278407590084,
+      -1.5085931887822606,
+      0.06706302336306251
+    ],
+    "quaternion_wxyz": [
+      -0.656437853323526,
+      7.388186962923163e-05,
+      6.776169761951634e-05,
+      0.7543800996008729
+    ]
+  },
+  "side_camera_prim": "/Cameras/placement_review",
+  "lift_adaptation": {
+    "delta_m": 0.287,
+    "source_position_m": 0.17909704208374025,
+    "reset_position_m": 0.46609704208374025,
+    "already_applied": true
+  },
+  "table_prim": "/Supports/Table"
+}

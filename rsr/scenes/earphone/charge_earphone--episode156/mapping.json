@@ -1,0 +1,57 @@
+{
+  "actuator_names": [
+    "left_joint1_motor",
+    "left_joint2_motor",
+    "left_joint3_motor",
+    "left_joint4_motor",
+    "left_joint5_motor",
+    "left_joint6_motor",
+    [
+      "left_joint7_motor",
+      "left_joint8_motor"
+    ],
+    "right_joint11_motor",
+    "right_joint12_motor",
+    "right_joint13_motor",
+    "right_joint14_motor",
+    "right_joint15_motor",
+    "right_joint16_motor",
+    [
+      "right_joint17_motor",
+      "right_joint18_motor"
+    ]
+  ],
+  "finger_position_ranges": [
+    [
+      0,
+      0.0445
+    ],
+    [
+      0,
+      0.0445
+    ]
+  ],
+  "joint_names": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    [
+      "left_joint7",
+      "left_joint8"
+    ],
+    "right_joint11",
+    "right_joint12",
+    "right_joint13",
+    "right_joint14",
+    "right_joint15",
+    "right_joint16",
+    [
+      "right_joint17",
+      "right_joint18"
+    ]
+  ],
+  "schema_version": 2
+}

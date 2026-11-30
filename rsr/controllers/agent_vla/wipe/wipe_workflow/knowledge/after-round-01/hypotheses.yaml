@@ -1,0 +1,20 @@
+hypotheses:
+  - id: H01
+    stage: Interaction
+    failure_stage: Interaction
+    status: unsupported_as_primary_cause
+    risk: "VLA can approach the whiteboard with the eraser face tilted, causing a smaller effective contact footprint, resulting in insufficient wiping during Interaction."
+    desired: "The sponge presents a usable wiping face while establishing contact."
+    revision: "Round 1 changed tilt substantially in all seven executed cases, but fewer erasers touched the board and overall scores did not improve. Orientation-only correction is retired for Round 2."
+  - id: H02
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can keep sweeping near a spent mark while other ink remains, causing the active contact footprint to miss the remaining ink, resulting in incomplete coverage during Interaction."
+    desired: "The contact sweep covers separated ink clusters and stops once the board meets the ink threshold."
+    revision: "Persisted in both arms. L04 passed after reaching a second cluster, whereas both arms of L09 retained the visible second cluster after wiping the first."
+  - id: H03
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can stop closing the normal gap while the eraser is still clear of the board, causing tangential motion without wiping contact, resulting in no erasure during Interaction."
+    desired: "The eraser begins VLA-owned wiping close enough to make panel contact during its first stroke."
+    evidence: "Physical contact fell from eight layouts to five after the tilt-only move commonly increased clearance, while L02 missed contact in both arms even with a low-tilt approach."

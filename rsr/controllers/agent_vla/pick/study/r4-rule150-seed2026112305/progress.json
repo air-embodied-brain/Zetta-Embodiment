@@ -1,0 +1,25 @@
+{
+  "active_rule_rollouts": [],
+  "active_reset_probes": [],
+  "time": 1795450905.0710015,
+  "phase": "complete",
+  "coordinator_pid": 3201278,
+  "coordinator_alive": false,
+  "prepared": 150,
+  "qualified": 150,
+  "valid_completed": 150,
+  "successes": 79,
+  "failures": 71,
+  "native_terminal_statuses": {
+    "completed": 150,
+    "execution_uncertain": 1
+  },
+  "reset_terminal_statuses": {
+    "completed": 178
+  },
+  "infrastructure_attempts": 1,
+  "rejected_draws": 28,
+  "owned_policy_receipts": 8,
+  "errors": [],
+  "free_bytes": 5773463552
+}

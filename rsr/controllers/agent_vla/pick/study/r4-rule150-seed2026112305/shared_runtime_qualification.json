@@ -1,0 +1,10 @@
+{
+  "study/spec.json": true,
+  "study/launch.py": true,
+  "study/rules_v06.py": true,
+  "runs/pi05_multitask_v14_replay7_step1800/run_parallel.py": true,
+  "runs/pi05_multitask_v14_replay7_step1800/serve_v14.py": true,
+  "scripts/deployment/run_arx_heartbeat_rollout.py": true,
+  "robots/arx/deployment/heartbeat_workflow.py": true,
+  "robots/arx/gateway/stage_backend.py": true
+}

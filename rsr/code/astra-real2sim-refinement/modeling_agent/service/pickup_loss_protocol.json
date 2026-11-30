@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "views": [
+    "front",
+    "left",
+    "right"
+  ],
+  "classes": [
+    "pink_label",
+    "green_label",
+    "blue_label",
+    "rack"
+  ],
+  "sam_full_tube_qa": "12 front frames from episodes0,8,12,20: masks leak onto rack or omit transparent sections. Six full masks disabled following visual QA; evidence sam_preview.jpg.",
+  "class_weights": [
+    0.3,
+    0.25,
+    0.2,
+    0.25
+  ],
+  "mask_weight": 0.8,
+  "photometric_weight": 0.2,
+  "photometric": "0.65*MSE[0,1]+0.35*(1-SSIM)/2; report PSNR separately",
+  "full_tube_masks_enabled": false,
+  "full_tube_weight": 0.15,
+  "missing_mask": "unknown and excluded, never perfect overlap; when all classes unavailable use photometric loss only",
+  "camera_proposals": 0,
+  "gate": {
+    "min_improvement": 0.0002,
+    "max_episode_regression": 0.015,
+    "max_worst_window_regression": 0.03,
+    "max_class_iou_regression": 0.01,
+    "penetration_absolute_slack_m": 0.002,
+    "numerical_warnings": 0,
+    "force_limit_violations": 0
+  },
+  "search": "deterministic bounded object/light candidates diagnosed from frozen mask residuals; full-frame all-episode gate before promotion"
+}

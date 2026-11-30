@@ -1,0 +1,35 @@
+{
+  "schema_version": "arx.rollout.trial.v1",
+  "trial_id": "water-v3-smoke-left-cup-narrow-headless",
+  "mode": "baseline",
+  "environment": {
+    "scene": "/opt/zetta-rsr/code/Agentic-Embodied/runs/pi05_multitask900_pen_physics_v1/water_finger20n_v1/pourwater--episode004/episode_000000",
+    "mapping": "/opt/zetta-rsr/code/Agentic-Embodied/runs/pi05_multitask900_pen_physics_v1/water_finger20n_v1/pourwater--episode004/episode_000000/mapping.json",
+    "task": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-03/smoke/left-cup-narrow-headless/task-smoke-with-return-budget.json",
+    "model_contract": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-03/smoke/left-cup-narrow-headless/diagnostic_backend.json",
+    "seed": 0
+  },
+  "vla": {
+    "host": "127.0.0.1",
+    "port": 57341,
+    "inference_seed": 42
+  },
+  "gateway": {
+    "python": "/home/user/miniconda3/envs/zetta-isaacsim/bin/python",
+    "host": "127.0.0.1",
+    "port": 53597,
+    "runtime_limits": "/opt/zetta-rsr/code/Agentic-Embodied/runs/pi05_multitask900_pen_physics_v1/water_finger20n_v1/pourwater--episode004/runtime_limits.json"
+  },
+  "runner_limits": {
+    "startup_timeout_s": 600,
+    "episode_timeout_s": 7200,
+    "reconciliation_timeout_s": 250,
+    "shutdown_timeout_s": 30,
+    "heartbeat_interval_s": 1,
+    "max_tool_attempts": 26,
+    "max_agent_calls": 1,
+    "max_recovery_agent_calls": 1,
+    "max_contract_retries": 0
+  },
+  "evaluation": "none"
+}

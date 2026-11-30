@@ -1,0 +1,284 @@
+{
+  "schema_version": "arx.portable_scene.v1",
+  "resolution": [
+    640,
+    480
+  ],
+  "calibration": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "2f1f4a56aa594d883cdc258b91cad2a64bc9fcddbbae64ae1397901ac75c4709",
+  "views": {
+    "front": {
+      "prim": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+      "parent_link_native": "h_link2_1",
+      "parent_link_normalized": "h_link2_1",
+      "T_parent_from_optical_camera": [
+        [
+          -0.01280179595937625,
+          0.027698928944133172,
+          0.9995343332534219,
+          0.059459082855510784
+        ],
+        [
+          0.9998934167082102,
+          0.007371703103799199,
+          0.012602111605800381,
+          -0.03230265292919589
+        ],
+        [
+          -0.007019205352992941,
+          0.9995891292565204,
+          -0.027790347738395837,
+          -0.0776449800845691
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            434.273681640625,
+            0.0,
+            319.66424560546875
+          ],
+          [
+            0.0,
+            433.6851806640625,
+            240.3541717529297
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "inverse_brown_conrady",
+        "distortion_coefficients": [
+          -0.0547342374920845,
+          0.06146132946014404,
+          -0.00036403583362698555,
+          5.318536750564817e-06,
+          -0.020353103056550026
+        ]
+      },
+      "status": "Original extrinsic orientation retained; parent-local translation delta specified by camera_variant; shared RGB model from ZIP.",
+      "attachment": "Rigid head-link mount; base-axis specification applies at zero head yaw/pitch, then follows native head FK",
+      "serial": "218622277430",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "reference_intrinsics": "shared_reference_rgb_intrinsics",
+        "recorded_pixel_from_reference_pixel": [
+          [
+            1.2076051693455736,
+            -0.0005847015945406556,
+            -65.84334659066826
+          ],
+          [
+            -0.00013609400583373065,
+            1.2076941699987664,
+            22.08355918942013
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "ray_formula": "recorded pixel -> inverse(A) -> inverse-Brown deprojection using shared reference K/D",
+        "derived_matrix_is_rectified_K": false
+      },
+      "source_timestamps": "reference/cameras/head/frames.jsonl",
+      "motion": "Measured head joints on fixed base; small recorded head motion"
+    },
+    "left": {
+      "prim": "/PlacedRobot/Bodies/left_arm_link6/left_rgb",
+      "parent_link_native": "left_arm_link6",
+      "parent_link_normalized": "left_link6",
+      "T_parent_from_optical_camera": [
+        [
+          0.09265382340005437,
+          -0.5236026487433642,
+          0.8469094020249649,
+          0.0841376285309198
+        ],
+        [
+          0.9944946271272421,
+          0.09047619647885402,
+          -0.052862978404245246,
+          -0.02057241468790537
+        ],
+        [
+          -0.04894594594447278,
+          0.8471448070428346,
+          0.5291029864553295,
+          -0.06415340693691693
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            434.273681640625,
+            0.0,
+            319.66424560546875
+          ],
+          [
+            0.0,
+            433.6851806640625,
+            240.3541717529297
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "inverse_brown_conrady",
+        "distortion_coefficients": [
+          -0.0547342374920845,
+          0.06146132946014404,
+          -0.00036403583362698555,
+          5.318536750564817e-06,
+          -0.020353103056550026
+        ]
+      },
+      "status": "Original extrinsic orientation retained; parent-local translation delta specified by camera_variant; shared RGB model from ZIP.",
+      "serial": "315122270885",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "reference_intrinsics": "shared_reference_rgb_intrinsics",
+        "recorded_pixel_from_reference_pixel": [
+          [
+            1.2076753334612944,
+            0.0003149851719777051,
+            -65.9395715837753
+          ],
+          [
+            -0.00028033277192535827,
+            1.2067268873760042,
+            22.309617166698274
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "ray_formula": "recorded pixel -> inverse(A) -> inverse-Brown deprojection using shared reference K/D",
+        "derived_matrix_is_rectified_K": false
+      },
+      "source_timestamps": "reference/cameras/left_wrist/frames.jsonl",
+      "motion": "Moving wrist camera, fresh native FK from once-converted raw joints"
+    },
+    "right": {
+      "prim": "/PlacedRobot/Bodies/right_arm_link6/right_rgb",
+      "parent_link_native": "right_arm_link6",
+      "parent_link_normalized": "right_link16",
+      "T_parent_from_optical_camera": [
+        [
+          0.10808368671519028,
+          -0.4914030690082157,
+          0.8641995952529482,
+          0.06938426606202144
+        ],
+        [
+          0.9934206451537324,
+          0.08649173906412151,
+          -0.07506397841837524,
+          -0.01712412169353933
+        ],
+        [
+          -0.037859456525166875,
+          0.8666269109847433,
+          0.497518299873125,
+          -0.07185128542620477
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            434.273681640625,
+            0.0,
+            319.66424560546875
+          ],
+          [
+            0.0,
+            433.6851806640625,
+            240.3541717529297
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "inverse_brown_conrady",
+        "distortion_coefficients": [
+          -0.0547342374920845,
+          0.06146132946014404,
+          -0.00036403583362698555,
+          5.318536750564817e-06,
+          -0.020353103056550026
+        ]
+      },
+      "status": "Original extrinsic orientation retained; parent-local translation delta specified by camera_variant; shared RGB model from ZIP.",
+      "serial": "230422272728",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "reference_intrinsics": "shared_reference_rgb_intrinsics",
+        "recorded_pixel_from_reference_pixel": [
+          [
+            1.207232759452875,
+            0.00048722274775312146,
+            -65.79299505019063
+          ],
+          [
+            -0.0003293549223478344,
+            1.2077045899476921,
+            22.171983915093108
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "ray_formula": "recorded pixel -> inverse(A) -> inverse-Brown deprojection using shared reference K/D",
+        "derived_matrix_is_rectified_K": false
+      },
+      "source_timestamps": "reference/cameras/right_wrist/frames.jsonl",
+      "motion": "Moving wrist camera, fresh native FK from once-converted raw joints"
+    }
+  },
+  "render_warp": "Native pinhole f=320, then per-device inverse(A)/inverse-Brown warp; A*K is not treated as rectified K",
+  "video_timing": "CFR at source mean host rate; exact asynchronous frame mapping in frame_map.csv"
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "zetta_arx_task_v1",
+  "task_id": 0,
+  "name": "ChargePhone",
+  "display_name": "ChargePhone",
+  "instruction": "Place the phone on the wireless charging stand.",
+  "execution_steps": 30,
+  "max_steps": 297,
+  "control": {
+    "arm_filter_alpha": 0.35,
+    "gripper_command_offsets": [
+      0,
+      0
+    ],
+    "gripper_filter_alpha": 0.35,
+    "lock_left_arm": false,
+    "lock_right_arm": false,
+    "lock_right_gripper": false,
+    "max_gripper_delta": 100.0,
+    "max_gripper_step": 0.32,
+    "max_joint_delta": 100.0,
+    "max_joint_step": 0.0,
+    "model_left_gripper": null,
+    "model_right_gripper": null,
+    "zero_left_model_state": false,
+    "zero_right_model_state": false
+  },
+  "starting_scenes": {
+    "selection": "explicit",
+    "default_scene_id": "charge_phone_3--episode036",
+    "allowed_scene_ids": [
+      "charge_phone_3--episode036"
+    ]
+  },
+  "start_state": [
+    -0.00286102294921875,
+    0.01277923583984375,
+    0.02040863037109375,
+    -0.040627479553222656,
+    -0.00807922799140215,
+    -0.00019073486328125,
+    -3.3303971873240528,
+    0.00705718994140625,
+    -0.00667572021484375,
+    0.07724857330322266,
+    -0.21496105194091797,
+    -0.06656742095947266,
+    -0.04475832358002663,
+    -3.3307393112879122
+  ],
+  "success": {
+    "evaluator": "unscored",
+    "parameters": {}
+  },
+  "failure": {
+    "evaluator": "nonfinite_state",
+    "parameters": {}
+  }
+}

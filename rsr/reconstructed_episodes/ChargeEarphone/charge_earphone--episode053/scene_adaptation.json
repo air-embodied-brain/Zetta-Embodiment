@@ -1,0 +1,151 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.13817867853094112,
+      0.9904073163566914,
+      2.2507337693370534e-05,
+      2.1513278407590084
+    ],
+    [
+      -0.9904072963312477,
+      -0.13817868026470714,
+      0.0001992338641965528,
+      -1.5085931887822606
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "placement": "opposite/chair side; yaw +180 degrees relative to close-computer",
+  "table_surface_z_m": 0.8124458193778992,
+  "source_episode": "/opt/external/robo_data/archives/ChargeEarphone/charge_earphone--episode053",
+  "object_fit": {
+    "earphone": [
+      2.258934620700607,
+      -0.9757554452401022,
+      15.89130187859871
+    ],
+    "charger": [
+      2.2629318865695436,
+      -0.8485056379056957,
+      3.8154237842517773
+    ],
+    "pad_depth_m": 0.0020618478537992096
+  },
+  "lift_change": {
+    "delta_m": 0.28,
+    "source_position_m": 0.16736286163330077,
+    "reset_position_m": 0.4473628616333008,
+    "already_applied": true
+  },
+  "room_source": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickuppens-room-v2/artifacts/scene.usd",
+  "chair_side": true,
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 3.741838221,
+    "last_grasp_dispatch_s": 3.741838221,
+    "release_dispatch_s": 6.603938512,
+    "target_xy_adjustment_mm": [
+      0.20670706486686438,
+      1.8869256041425735
+    ],
+    "estimated_release_before_charger_mm": [
+      34.09327698850406,
+      -1.107493025094719,
+      42.675802416227036
+    ],
+    "estimated_release_after_charger_mm": [
+      34.45722889556002,
+      -0.1513586897052832,
+      44.27472773914698
+    ],
+    "stock_grasp_point_above_table_mm": 24.17268427868946,
+    "right_hand_origin_above_table_before_mm": 206.55519649780075,
+    "right_hand_origin_above_table_after_mm": 196.5551966988044
+  },
+  "lift28_verification": {
+    "right_hand_origin_above_table_before_mm": 196.5551966988044,
+    "right_hand_origin_above_table_after_mm": 186.55519689980815,
+    "object_placement_change": null
+  },
+  "placement_pass": {
+    "label": "charger_visual",
+    "evidence": {
+      "release_time_s": 6.603938512,
+      "case_held_at_final_release": true,
+      "release_charger_local_before_mm": [
+        18.022755721900886,
+        -17.29263259086045,
+        59.59910154342686
+      ],
+      "release_charger_local_after_mm": [
+        23.522755721900886,
+        -16.79263259086045,
+        59.59910154342686
+      ],
+      "front_projected_pixel_shift": [
+        -5.237187221159047,
+        0.721942103070262
+      ],
+      "anchors": {
+        "front": {
+          "real_minus_sim_reset_px": [
+            -5.714285714285714,
+            17.142857142857142
+          ],
+          "world_to_pixel_local_jacobian_px_per_mm": [
+            [
+              0.9807177139963414,
+              -0.31352041164166167
+            ],
+            [
+              -0.08891685537560079,
+              -0.46579879700891524
+            ]
+          ],
+          "residual_after_shift_px": [
+            -0.4770984931266673,
+            16.42091503978688
+          ]
+        }
+      },
+      "finger_and_case_min_clearance_before_mm": [
+        -2.6533266891560667,
+        -2.179370443982854
+      ],
+      "finger_and_case_min_clearance_after_mm": [
+        -3.0815253077888136,
+        -0.9834112909828454
+      ],
+      "preloaded_phone_support_gaps_m": {
+        "bottom_gap": 0.0002500000000000141,
+        "back_gap": 0.00019999999999984613,
+        "lip_gap": 0.0005143568550401503
+      }
+    },
+    "phone_or_case_shift_world_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "charger_shift_world_mm": [
+      -5.454538502161377,
+      -0.8648755566210697,
+      0.0
+    ],
+    "charger_shift_local_mm": [
+      -5.5000000000001386,
+      -0.4999999999999611,
+      0.0
+    ]
+  }
+}

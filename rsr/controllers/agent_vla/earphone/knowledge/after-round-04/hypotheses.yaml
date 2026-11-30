@@ -1,0 +1,31 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "stage": "C1 Contact",
+      "risk": "VLA can start closing with the case outside a favorable aperture relation in the gripper frame, causing edge contact or weak capture, resulting in Contact failure before Release.",
+      "status": "limited support; test nearest-interior correction while preserving favorable coordinates",
+      "evidence_for": [
+        "Round2 physically corrected02 gains Contact and full placement; intrinsic correction can sometimes help.",
+        "Round3 all9 pose targets converge but Contact still fails6/10; position is not a complete explanation.",
+        "Round4 full takeover consumes75\u2013192 physical steps and yields0 placements versus2 pure; stage ownership has a substantial downstream cost."
+      ],
+      "evidence_against": [
+        "Some in-band VLA approaches still miss; orientation and grasp dynamics remain unresolved.",
+        "Late corrected VLA grasps can still drop, disturb phone or exhaust the original budget."
+      ],
+      "falsifier": "Nearest-interior corrections achieve their declared pose effect across varied layouts but do not improve corrected episode or downstream task robustness."
+    }
+  ],
+  "retired": [
+    {
+      "id": "H03",
+      "risk": "VLA can change the corrected relation while closing or lift before a retained hold forms, causing the case to slip or remain on the table, resulting in Contact failure before Release.",
+      "reason": "Full Contact takeover has2/10 completed controller exits and0/10 task placements under original budgets; some partial controllers help later VLA lift, but overall ownership is too costly."
+    },
+    {
+      "id": "H02",
+      "reason": "Held-case release translations lost the case and disturbed the phone; no new support."
+    }
+  ]
+}

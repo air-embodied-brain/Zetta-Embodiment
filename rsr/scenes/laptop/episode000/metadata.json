@@ -1,0 +1,91 @@
+{
+  "schema_version": "arx.portable_scene.v2",
+  "producer_schema_version": "zetta_prepared_scene_v1",
+  "scene_id": "close_computer_room_lift_plus_040m",
+  "task_name": "close_laptop",
+  "task_id": "CloseComputerEpisode009FoundationPose",
+  "episode": 9,
+  "robot": "LIFT native full tree",
+  "authoritative_stage": "scene.usd",
+  "legacy_geometry_provenance": "model.xml is original task provenance only; never reconstruct this room from MJCF",
+  "logical_body_map": {
+    "table": "table",
+    "laptop_base": "laptop_base",
+    "laptop_display": "laptop_display",
+    "left_link7": "left_link7",
+    "left_link8": "left_link8",
+    "right_link17": "right_link17",
+    "right_link18": "right_link18"
+  },
+  "task_joints": {
+    "lid_hinge": "native USD one DOF, negative opening; MJCF legacy positive opening",
+    "free_root": "laptop_base floating articulation root, not robot joint"
+  },
+  "initial_object_poses": {
+    "laptop_base": {
+      "position_m": [
+        2.259021781411292,
+        -0.44535457841170056,
+        0.8265828693378126
+      ],
+      "quaternion_wxyz": [
+        0.7294513296220336,
+        4.0641715149469556e-21,
+        0.0,
+        0.684032716843754
+      ]
+    }
+  },
+  "body_sdk": null,
+  "body_conversion": "native meters/radians authoritative; legacy SDK body reset not used",
+  "objects_motion": "native unactuated floating laptop articulation under gravity/contact; no cached replay",
+  "portable_archive_integrity": "SHA256SUMS covers every packaged regular file except itself; ZIP and post-seal portable_validation.json are external outputs",
+  "runtime_requirements": {
+    "python": "numpy, scipy, mujoco, opencv-python, av, trimesh, usd-core",
+    "native_isaac_sim": "5.1.0 (native Isaac Python, NVIDIA RTX GPU and driver required)",
+    "blender": "4.5.3",
+    "python_observed": "3.13.13"
+  },
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "a168efe9d22dc1505425e051efaa54781c406cc07a890351813fbe678dabb5d4",
+  "calibration_version": 1,
+  "camera_extrinsics": "unmodified transferred baseline v1, not independently measured for episode009",
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_total_opening_m": 0.089,
+  "maximum_per_catch_m": 0.0445,
+  "required_capabilities": [
+    "scene_roles.v1",
+    "world_reset.v1",
+    "native_articulations.v1",
+    "calibrated_rgb.v1",
+    "auxiliary_hold.v1"
+  ],
+  "scene_roles": "scene_roles.json",
+  "scene_adaptation": "scene_adaptation.json",
+  "lift_height_change_m": 0.4,
+  "native_validation": "external validation/native_relocation.json, exact archive SHA256 sidecar"
+}

@@ -1,0 +1,4496 @@
+{
+  "pure": [
+    {
+      "id": "layout00",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure/layout00",
+      "onset": 71,
+      "first_touch": 71,
+      "first_closing": 114,
+      "pre_step": 70,
+      "pre_delta_mm": [
+        -67.93534479920238,
+        -28.89183018004715,
+        88.04070571708678
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 49.23932421335064,
+      "last_step": 258,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.827218770980835,
+          1.050398588180542,
+          0.8390362858772278
+        ],
+        "quaternion_wxyz": [
+          -0.33959654923149757,
+          7.275956783766797e-12,
+          1.516653296381858e-11,
+          0.940571200787085
+        ]
+      },
+      "reset_drift_mm": 0.4732608945303658
+    },
+    {
+      "id": "layout01",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure/layout01",
+      "onset": 78,
+      "first_touch": 78,
+      "first_closing": 105,
+      "pre_step": 77,
+      "pre_delta_mm": [
+        -74.08331898666987,
+        -36.52845799501492,
+        85.54747322845458
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 50.83791679332017,
+      "last_step": 249,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.8586270809173584,
+          1.040520429611206,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.31417540856311105,
+          -1.8189892742173346e-12,
+          3.939959189662156e-12,
+          0.9493649522992738
+        ]
+      },
+      "reset_drift_mm": 0.6907429528034785
+    },
+    {
+      "id": "layout02",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure-recovery/layout02",
+      "onset": 78,
+      "first_touch": 78,
+      "first_closing": 90,
+      "pre_step": 77,
+      "pre_delta_mm": [
+        -48.28547985241238,
+        -27.405258234441064,
+        85.31677345085143
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 45.56985348340681,
+      "last_step": 274,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.7666547298431396,
+          1.0687474012374878,
+          0.8222221732139587
+        ],
+        "quaternion_wxyz": [
+          -0.3291056999834706,
+          5.456967908959554e-12,
+          -8.629541048738774e-12,
+          0.9442930891616171
+        ]
+      },
+      "reset_drift_mm": 0.772068109419875
+    },
+    {
+      "id": "layout03",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure/layout03",
+      "onset": 97,
+      "first_touch": null,
+      "first_closing": 97,
+      "pre_step": 96,
+      "pre_delta_mm": [
+        -20.853757017326835,
+        -29.312666995590764,
+        54.817911184310894
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.74143648147583,
+          1.0826971530914307,
+          0.8222221732139587
+        ],
+        "quaternion_wxyz": [
+          -0.3177667103465057,
+          -1.273292496452986e-11,
+          1.7514877253106077e-12,
+          0.9481689289338477
+        ]
+      },
+      "reset_drift_mm": 1.347621875398631
+    },
+    {
+      "id": "layout04",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure/layout04",
+      "onset": 82,
+      "first_touch": 82,
+      "first_closing": 100,
+      "pre_step": 81,
+      "pre_delta_mm": [
+        -50.05419876389716,
+        -38.95300691511117,
+        81.10555628585814
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 46.03474563084431,
+      "last_step": 121,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.7613775730133057,
+          1.0730376243591309,
+          0.8222221732139587
+        ],
+        "quaternion_wxyz": [
+          -0.3278020137712597,
+          -2.728483782297635e-12,
+          -1.815436474940223e-11,
+          0.9447464420507266
+        ]
+      },
+      "reset_drift_mm": 0.4733205442088682
+    },
+    {
+      "id": "layout05",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure/layout05",
+      "onset": 90,
+      "first_touch": 90,
+      "first_closing": 114,
+      "pre_step": 89,
+      "pre_delta_mm": [
+        -75.54005947317765,
+        -73.56896113228694,
+        30.40033201026915
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 46.43186082667561,
+      "last_step": 143,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.8311057090759277,
+          1.0958696603775024,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.33302068973743876,
+          -8.18545151334961e-12,
+          -3.789679309587686e-11,
+          0.9429195194749129
+        ]
+      },
+      "reset_drift_mm": 0.4732609545854177
+    },
+    {
+      "id": "layout06",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure/layout06",
+      "onset": 75,
+      "first_touch": 75,
+      "first_closing": 98,
+      "pre_step": 74,
+      "pre_delta_mm": [
+        -59.226767712630135,
+        -30.662753740175575,
+        89.15146807479857
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 45.271226671110384,
+      "last_step": 122,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.847914934158325,
+          1.039143681526184,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.30362339223376866,
+          -8.185451959470486e-12,
+          3.175770619171295e-11,
+          0.9527921261683784
+        ]
+      },
+      "reset_drift_mm": 0.6821019738362681
+    },
+    {
+      "id": "layout07",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure/layout07",
+      "onset": 76,
+      "first_touch": 76,
+      "first_closing": 99,
+      "pre_step": 75,
+      "pre_delta_mm": [
+        -82.82984017824813,
+        -40.911229541824135,
+        87.15343097496032
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.8515336513519287,
+          1.052919864654541,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.31758995120393496,
+          -1.2732924605081048e-11,
+          -1.532640534216508e-11,
+          0.9482281491783938
+        ]
+      },
+      "reset_drift_mm": 0.9396599562273393
+    },
+    {
+      "id": "layout08",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure/layout08",
+      "onset": 98,
+      "first_touch": 109,
+      "first_closing": 98,
+      "pre_step": 97,
+      "pre_delta_mm": [
+        -82.43416757058597,
+        -58.98239026890395,
+        29.372330701827988
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 52.23302814624853,
+      "last_step": 123,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.8489580154418945,
+          1.0859829187393188,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.3409985333907801,
+          -4.547473189329928e-12,
+          -2.406608076915699e-11,
+          0.9400638277400833
+        ]
+      },
+      "reset_drift_mm": 0.4732608945303658
+    },
+    {
+      "id": "layout09",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-pure-recovery/layout09",
+      "onset": 110,
+      "first_touch": 116,
+      "first_closing": 110,
+      "pre_step": 109,
+      "pre_delta_mm": [
+        -79.31030132742211,
+        -54.3310070411378,
+        34.41050270843504
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 49.6705506506574,
+      "last_step": 133,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.839184284210205,
+          1.0959546566009521,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.3401613048048158,
+          5.456967861720536e-12,
+          1.1496580729510196e-11,
+          0.9403671021008153
+        ]
+      },
+      "reset_drift_mm": 0.4732608945303658
+    }
+  ],
+  "rule": [
+    {
+      "id": "layout00",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule/layout00",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 355,
+      "pre_delta_mm": [
+        -90.34097245734873,
+        -127.64263680463328,
+        92.93859819221495
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 32,
+          "error_mm": [
+            66.24893025501599,
+            55.583166433625465
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 33,
+          "after": 65,
+          "error_mm": [
+            53.17580445720494,
+            42.0327322146591
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 66,
+          "after": 98,
+          "error_mm": [
+            39.633701213388704,
+            28.523519378810573
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 99,
+          "after": 130,
+          "error_mm": [
+            27.341619908338068,
+            146.5024224395338
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 131,
+          "after": 162,
+          "error_mm": [
+            147.75192443573923,
+            137.55275407188623
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 163,
+          "after": 194,
+          "error_mm": [
+            136.98350872672967,
+            126.70428808163481
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 195,
+          "after": 226,
+          "error_mm": [
+            128.67025118536424,
+            118.95780357127795
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 227,
+          "after": 257,
+          "error_mm": [
+            120.72186927194622,
+            111.00962630753679
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 258,
+          "after": 288,
+          "error_mm": [
+            112.80184970747828,
+            104.35565543457217
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 289,
+          "after": 319,
+          "error_mm": [
+            105.18168604580767,
+            95.46735826618371
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 320,
+          "after": 349,
+          "error_mm": [
+            96.9877616106137,
+            87.35044165093171
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 350,
+          "after": 350,
+          "error_mm": [
+            87.83482105788447,
+            87.83482105788447
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 351,
+          "after": 351,
+          "error_mm": [
+            88.31242476685516,
+            88.31242476685516
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 352,
+          "after": 352,
+          "error_mm": [
+            89.44888299899671,
+            89.44888299899671
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            89.49124561493349,
+            89.49124561493349
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            90.71188754893036,
+            90.71188754893036
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            91.17945195349866,
+            91.17945195349866
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            91.52815785867917,
+            91.52815785867917
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            92.22074920220038,
+            92.22074920220038
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            92.87519177873091,
+            92.87519177873091
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            93.48077837038655,
+            93.48077837038655
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-32"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-65"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-98"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-130"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-162"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-194"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-226"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-257"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-288"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-319"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-349"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-350"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-351"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 19,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 20,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 21,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.827218770980835,
+          1.050398588180542,
+          0.8390362858772278
+        ],
+        "quaternion_wxyz": [
+          -0.33959654923149757,
+          7.275956783766797e-12,
+          1.516653296381858e-11,
+          0.940571200787085
+        ]
+      },
+      "reset_drift_mm": 0.4732608945303658
+    },
+    {
+      "id": "layout01",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule/layout01",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 360,
+      "pre_delta_mm": [
+        -83.87554733257119,
+        -100.10153269333355,
+        61.08378986167906
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 33,
+          "error_mm": [
+            65.1711357991373,
+            177.9455989891942
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 34,
+          "after": 66,
+          "error_mm": [
+            53.301780975003105,
+            42.66628065048011
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 67,
+          "after": 99,
+          "error_mm": [
+            40.99158814395362,
+            30.305045328157775
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 100,
+          "after": 132,
+          "error_mm": [
+            28.743935358436556,
+            18.142110362566246
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 133,
+          "after": 164,
+          "error_mm": [
+            17.09782694570247,
+            6.776964250598871
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 165,
+          "after": 196,
+          "error_mm": [
+            134.92192977692739,
+            126.26964292017148
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 197,
+          "after": 227,
+          "error_mm": [
+            124.94326132330427,
+            114.46714947349206
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 228,
+          "after": 258,
+          "error_mm": [
+            114.25878346525451,
+            104.84535382876108
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 259,
+          "after": 288,
+          "error_mm": [
+            103.85394042275541,
+            93.53450587481397
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 289,
+          "after": 318,
+          "error_mm": [
+            91.89975131186479,
+            82.26426829263389
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 319,
+          "after": 347,
+          "error_mm": [
+            80.09119817413638,
+            70.52108333975177
+          ],
+          "executed_steps": 28,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 348,
+          "after": 348,
+          "error_mm": [
+            70.51696066259922,
+            70.51696066259922
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 349,
+          "after": 349,
+          "error_mm": [
+            69.77142669360977,
+            69.77142669360977
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 350,
+          "after": 350,
+          "error_mm": [
+            71.31510829356151,
+            71.31510829356151
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 351,
+          "after": 351,
+          "error_mm": [
+            71.93210297188924,
+            71.93210297188924
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 352,
+          "after": 352,
+          "error_mm": [
+            71.57866775402243,
+            71.57866775402243
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            71.35152020116902,
+            71.35152020116902
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            71.49170318869278,
+            71.49170318869278
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            71.0165160311282,
+            71.0165160311282
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            70.1108533983653,
+            70.1108533983653
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            68.48151507203379,
+            68.48151507203379
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            67.45377039578544,
+            67.45377039578544
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            66.78973104034688,
+            66.78973104034688
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-33"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-66"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-99"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-132"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-164"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-196"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-227"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-258"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-288"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-318"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-347"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-348"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-349"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-350"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-351"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 19,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 20,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 21,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 22,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 23,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.8586270809173584,
+          1.040520429611206,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.31417540856311105,
+          -1.8189892742173346e-12,
+          3.939959189662156e-12,
+          0.9493649522992738
+        ]
+      },
+      "reset_drift_mm": 0.6907429528034785
+    },
+    {
+      "id": "layout02",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule-recovery/layout02",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 360,
+      "pre_delta_mm": [
+        -48.849577857715154,
+        -192.99417913233395,
+        158.18029264259337
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 32,
+          "error_mm": [
+            208.07153346755047,
+            196.5057034241885
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 33,
+          "after": 63,
+          "error_mm": [
+            194.17534469983448,
+            183.05059959829558
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 64,
+          "after": 95,
+          "error_mm": [
+            181.7606985829307,
+            171.1845475134334
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 96,
+          "after": 127,
+          "error_mm": [
+            171.3000751122895,
+            161.42855665120587
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 128,
+          "after": 158,
+          "error_mm": [
+            61.512116208421865,
+            42.3003052598407
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 159,
+          "after": 189,
+          "error_mm": [
+            43.92996049261727,
+            35.512333267644884
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 190,
+          "after": 220,
+          "error_mm": [
+            36.54746273847818,
+            27.325597369890676
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 221,
+          "after": 251,
+          "error_mm": [
+            29.413800026202527,
+            20.221259088662567
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 252,
+          "after": 283,
+          "error_mm": [
+            22.928350236234742,
+            167.72593135390588
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 284,
+          "after": 315,
+          "error_mm": [
+            66.16610661758108,
+            18.60331873716732
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 316,
+          "after": 346,
+          "error_mm": [
+            20.94907360901223,
+            11.843841934453133
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 347,
+          "after": 347,
+          "error_mm": [
+            19.401066910770343,
+            19.401066910770343
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 348,
+          "after": 348,
+          "error_mm": [
+            17.26613011919181,
+            17.26613011919181
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 349,
+          "after": 349,
+          "error_mm": [
+            27.214894190000276,
+            27.214894190000276
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 350,
+          "after": 350,
+          "error_mm": [
+            27.47073389609864,
+            27.47073389609864
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 351,
+          "after": 351,
+          "error_mm": [
+            27.37232880680968,
+            27.37232880680968
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 352,
+          "after": 352,
+          "error_mm": [
+            27.374973546088114,
+            27.374973546088114
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            24.87959916592019,
+            24.87959916592019
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            56.50103263887348,
+            56.50103263887348
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            37.117612072576,
+            37.117612072576
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            39.70687031457277,
+            39.70687031457277
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            37.97071232611986,
+            37.97071232611986
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            41.6462658923817,
+            41.6462658923817
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            47.20250999019328,
+            47.20250999019328
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-32"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-63"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-95"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-127"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-158"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-189"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-220"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-251"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-283"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-315"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-346"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-347"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-348"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-349"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-350"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-351"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 19,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 20,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 21,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 22,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 23,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 24,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.7666547298431396,
+          1.0687474012374878,
+          0.8222221732139587
+        ],
+        "quaternion_wxyz": [
+          -0.3291056999834706,
+          5.456967908959554e-12,
+          -8.629541048738774e-12,
+          0.9442930891616171
+        ]
+      },
+      "reset_drift_mm": 0.772068109419875
+    },
+    {
+      "id": "layout03",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule/layout03",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 291,
+      "pre_delta_mm": [
+        -56.99527730936005,
+        -234.21598184139359,
+        159.2377088432313
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 32,
+          "error_mm": [
+            230.06844048021023,
+            220.25505706347255
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 33,
+          "after": 64,
+          "error_mm": [
+            219.25027685485094,
+            208.72851401352918
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 65,
+          "after": 96,
+          "error_mm": [
+            127.3185796261506,
+            97.37259391735637
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 97,
+          "after": 128,
+          "error_mm": [
+            67.87379169135409,
+            59.272039576009846
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 129,
+          "after": 160,
+          "error_mm": [
+            72.28067145807795,
+            62.99469344854547
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 161,
+          "after": 192,
+          "error_mm": [
+            47.178983347211236,
+            41.469360614368156
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 193,
+          "after": 224,
+          "error_mm": [
+            41.931896088890056,
+            32.531440757566536
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 225,
+          "after": 256,
+          "error_mm": [
+            48.46634564240377,
+            30.39335681331292
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 257,
+          "after": 288,
+          "error_mm": [
+            40.55097606223486,
+            31.2499674946389
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 289,
+          "after": 320,
+          "error_mm": [
+            24.574564032017616,
+            15.27113338562261
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 321,
+          "after": 352,
+          "error_mm": [
+            16.894534691317677,
+            7.637819261065401
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            18.83749927879435,
+            18.83749927879435
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            11.983887284455832,
+            11.983887284455832
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            14.339040568600149,
+            14.339040568600149
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            27.05596461304801,
+            27.05596461304801
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            25.764525840745808,
+            25.764525840745808
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            27.24845445604946,
+            27.24845445604946
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            28.731469695406044,
+            28.731469695406044
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-32"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-64"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-96"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-128"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-160"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-192"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-224"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-256"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-288"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-320"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.74143648147583,
+          1.0826971530914307,
+          0.8222221732139587
+        ],
+        "quaternion_wxyz": [
+          -0.3177667103465057,
+          -1.273292496452986e-11,
+          1.7514877253106077e-12,
+          0.9481689289338477
+        ]
+      },
+      "reset_drift_mm": 1.347621875398631
+    },
+    {
+      "id": "layout04",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule/layout04",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 292,
+      "pre_delta_mm": [
+        -63.89046067912618,
+        -211.24335564482743,
+        155.24744609642028
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 33,
+          "error_mm": [
+            105.72353756574417,
+            205.55530639781458
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 34,
+          "after": 66,
+          "error_mm": [
+            60.639526916699865,
+            102.60303283007376
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 67,
+          "after": 98,
+          "error_mm": [
+            105.04307705948881,
+            44.28018753450043
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 99,
+          "after": 130,
+          "error_mm": [
+            76.92551267860935,
+            67.94986928892635
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 131,
+          "after": 162,
+          "error_mm": [
+            30.917576735120953,
+            33.56614030458093
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 163,
+          "after": 194,
+          "error_mm": [
+            56.0127037480248,
+            14.357443106597804
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 195,
+          "after": 226,
+          "error_mm": [
+            16.063871068651398,
+            6.8270754432795915
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 227,
+          "after": 258,
+          "error_mm": [
+            73.35352360821382,
+            63.516412345206454
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 259,
+          "after": 290,
+          "error_mm": [
+            31.523735367955837,
+            21.9027219345927
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 291,
+          "after": 323,
+          "error_mm": [
+            29.417290467122417,
+            19.642766378457853
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 324,
+          "after": 356,
+          "error_mm": [
+            20.425260390965366,
+            10.664988120870234
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            38.255830087931066,
+            38.255830087931066
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            71.22641604617134,
+            71.22641604617134
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            20.035198734723608,
+            20.035198734723608
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-33"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-66"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-98"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-130"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-162"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-194"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-226"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-258"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-290"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-323"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.7613775730133057,
+          1.0730376243591309,
+          0.8222221732139587
+        ],
+        "quaternion_wxyz": [
+          -0.3278020137712597,
+          -2.728483782297635e-12,
+          -1.815436474940223e-11,
+          0.9447464420507266
+        ]
+      },
+      "reset_drift_mm": 0.4733205442088682
+    },
+    {
+      "id": "layout05",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule/layout05",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 356,
+      "pre_delta_mm": [
+        -85.00158463140428,
+        -184.46286436018778,
+        109.8851821784973
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 32,
+          "error_mm": [
+            53.58686240630191,
+            43.74548270571441
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 33,
+          "after": 64,
+          "error_mm": [
+            228.00137581215265,
+            217.50177974194943
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 65,
+          "after": 96,
+          "error_mm": [
+            93.7383765741773,
+            83.25398104798852
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 97,
+          "after": 128,
+          "error_mm": [
+            82.9870653227224,
+            72.90215672462139
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 129,
+          "after": 160,
+          "error_mm": [
+            72.98063797315945,
+            63.06684337788497
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 161,
+          "after": 192,
+          "error_mm": [
+            64.13012677859234,
+            54.59994698743373
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 193,
+          "after": 224,
+          "error_mm": [
+            55.86025576039559,
+            46.37012947903693
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 225,
+          "after": 256,
+          "error_mm": [
+            46.500011472579615,
+            36.570586033925615
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 257,
+          "after": 287,
+          "error_mm": [
+            166.462630585122,
+            156.72244390184972
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 288,
+          "after": 318,
+          "error_mm": [
+            158.68236351400867,
+            148.7720884798592
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 319,
+          "after": 349,
+          "error_mm": [
+            148.5543590851523,
+            138.55111120610314
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 350,
+          "after": 350,
+          "error_mm": [
+            139.1017535484234,
+            139.1017535484234
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 351,
+          "after": 351,
+          "error_mm": [
+            139.97667696928073,
+            139.97667696928073
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 352,
+          "after": 352,
+          "error_mm": [
+            139.5981582508783,
+            139.5981582508783
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            141.39280153982583,
+            141.39280153982583
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            141.32586550769057,
+            141.32586550769057
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            141.873473479095,
+            141.873473479095
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            142.35054260185913,
+            142.35054260185913
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            143.0534242776128,
+            143.0534242776128
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            143.7703066846862,
+            143.7703066846862
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            143.4640138720121,
+            143.4640138720121
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-32"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-64"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-96"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-128"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-160"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-192"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-224"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-256"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-287"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-318"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-349"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-350"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-351"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 19,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 20,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 21,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.8311057090759277,
+          1.0958696603775024,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.33302068973743876,
+          -8.18545151334961e-12,
+          -3.789679309587686e-11,
+          0.9429195194749129
+        ]
+      },
+      "reset_drift_mm": 0.4732609545854177
+    },
+    {
+      "id": "layout06",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule/layout06",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 339,
+      "pre_delta_mm": [
+        -108.09289779003706,
+        -189.63336356949955,
+        131.80365780639647
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 4,
+          "after": 33,
+          "error_mm": [
+            8.52644180735772,
+            0.14575424130717862
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 37,
+          "after": 66,
+          "error_mm": [
+            8.436058065641484,
+            0.867040290464565
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 70,
+          "after": 99,
+          "error_mm": [
+            8.051540919918706,
+            0.5652459865125525
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 104,
+          "after": 133,
+          "error_mm": [
+            8.968980709962734,
+            0.17032464403970787
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 138,
+          "after": 169,
+          "error_mm": [
+            48.201690098652996,
+            37.302560089894776
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 170,
+          "after": 201,
+          "error_mm": [
+            23.703518398056268,
+            15.172446029372542
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 202,
+          "after": 233,
+          "error_mm": [
+            17.368677259313714,
+            10.097507222119612
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 234,
+          "after": 264,
+          "error_mm": [
+            9.502167547206003,
+            1.0438344444341598
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 270,
+          "after": 300,
+          "error_mm": [
+            49.12909972200903,
+            38.403984589373465
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 301,
+          "after": 331,
+          "error_mm": [
+            36.790450117692025,
+            32.15521543763137
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 332,
+          "after": 332,
+          "error_mm": [
+            36.08821585168118,
+            36.08821585168118
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 333,
+          "after": 333,
+          "error_mm": [
+            23.312688053502615,
+            23.312688053502615
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 334,
+          "after": 334,
+          "error_mm": [
+            22.063091092362843,
+            22.063091092362843
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 335,
+          "after": 335,
+          "error_mm": [
+            21.060629387533623,
+            21.060629387533623
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 336,
+          "after": 336,
+          "error_mm": [
+            20.37395681696024,
+            20.37395681696024
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 337,
+          "after": 337,
+          "error_mm": [
+            19.927616275885732,
+            19.927616275885732
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 338,
+          "after": 338,
+          "error_mm": [
+            19.714867554342074,
+            19.714867554342074
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 339,
+          "after": 339,
+          "error_mm": [
+            19.867514753164897,
+            19.867514753164897
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 340,
+          "after": 340,
+          "error_mm": [
+            20.7575831601762,
+            20.7575831601762
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 341,
+          "after": 341,
+          "error_mm": [
+            148.4776362647685,
+            148.4776362647685
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 342,
+          "after": 342,
+          "error_mm": [
+            22.094964122043322,
+            22.094964122043322
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 343,
+          "after": 343,
+          "error_mm": [
+            22.57711102204599,
+            22.57711102204599
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 344,
+          "after": 344,
+          "error_mm": [
+            22.890482433022616,
+            22.890482433022616
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 345,
+          "after": 345,
+          "error_mm": [
+            22.978501073719105,
+            22.978501073719105
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 346,
+          "after": 346,
+          "error_mm": [
+            22.925133643056736,
+            22.925133643056736
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 347,
+          "after": 347,
+          "error_mm": [
+            22.842333683906933,
+            22.842333683906933
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 348,
+          "after": 348,
+          "error_mm": [
+            22.77787955414581,
+            22.77787955414581
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 349,
+          "after": 349,
+          "error_mm": [
+            22.422860804163573,
+            22.422860804163573
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 350,
+          "after": 350,
+          "error_mm": [
+            22.05767027229243,
+            22.05767027229243
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 351,
+          "after": 351,
+          "error_mm": [
+            22.055239498271423,
+            22.055239498271423
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 352,
+          "after": 352,
+          "error_mm": [
+            22.218626411240987,
+            22.218626411240987
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            22.34083289287769,
+            22.34083289287769
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            22.160334046207172,
+            22.160334046207172
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            21.746363270215685,
+            21.746363270215685
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            21.60430754320463,
+            21.60430754320463
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            21.454679056122924,
+            21.454679056122924
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            21.30206423535815,
+            21.30206423535815
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            20.973452575614566,
+            20.973452575614566
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-33"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-66"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-99"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-133"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-169"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-201"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-233"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-264"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-300"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-331"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-332"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-333"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-334"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-335"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-336"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-337"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-338"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-339"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 19,
+          "observation_id": "obs-340"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 20,
+          "observation_id": "obs-341"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 21,
+          "observation_id": "obs-342"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 22,
+          "observation_id": "obs-343"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 23,
+          "observation_id": "obs-344"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 24,
+          "observation_id": "obs-345"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 25,
+          "observation_id": "obs-346"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 26,
+          "observation_id": "obs-347"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 27,
+          "observation_id": "obs-348"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 28,
+          "observation_id": "obs-349"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 29,
+          "observation_id": "obs-350"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 30,
+          "observation_id": "obs-351"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 31,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 32,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 33,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 34,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 35,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 36,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 37,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 38,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.847914934158325,
+          1.039143681526184,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.30362339223376866,
+          -8.185451959470486e-12,
+          3.175770619171295e-11,
+          0.9527921261683784
+        ]
+      },
+      "reset_drift_mm": 0.6821019738362681
+    },
+    {
+      "id": "layout07",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule/layout07",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 289,
+      "pre_delta_mm": [
+        -92.00704355130097,
+        -203.84898730404245,
+        145.12610057640075
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 33,
+          "error_mm": [
+            20.69373296078958,
+            11.900827596980427
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 34,
+          "after": 66,
+          "error_mm": [
+            11.298425693247362,
+            1.0197941807277489
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 69,
+          "after": 98,
+          "error_mm": [
+            8.452889097486723,
+            0.8393966762721814
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 102,
+          "after": 132,
+          "error_mm": [
+            49.28732374268287,
+            38.2954408949513
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 133,
+          "after": 163,
+          "error_mm": [
+            21.92392031067401,
+            13.74383218896857
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 164,
+          "after": 194,
+          "error_mm": [
+            15.731493338688278,
+            7.073016315139401
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 195,
+          "after": 223,
+          "error_mm": [
+            8.585711079255057,
+            1.4635593689253301
+          ],
+          "executed_steps": 28,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 226,
+          "after": 256,
+          "error_mm": [
+            54.301442179604116,
+            43.85224588245183
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 257,
+          "after": 287,
+          "error_mm": [
+            41.234778084131165,
+            30.046609458475228
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 288,
+          "after": 318,
+          "error_mm": [
+            29.566357376912553,
+            21.64580860380516
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 319,
+          "after": 349,
+          "error_mm": [
+            24.30770827610261,
+            15.424455351548046
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 350,
+          "after": 350,
+          "error_mm": [
+            18.01898355874328,
+            18.01898355874328
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 351,
+          "after": 351,
+          "error_mm": [
+            22.559087701425277,
+            22.559087701425277
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 352,
+          "after": 352,
+          "error_mm": [
+            26.062975507398576,
+            26.062975507398576
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            28.906409542952,
+            28.906409542952
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            31.968217687211844,
+            31.968217687211844
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            34.64294674685662,
+            34.64294674685662
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            37.66288028321874,
+            37.66288028321874
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            42.177621543871155,
+            42.177621543871155
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            154.52962753146033,
+            154.52962753146033
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            153.87993357197402,
+            153.87993357197402
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-33"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-66"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-98"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-132"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-163"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-194"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-223"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-256"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-287"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-318"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-349"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-350"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-351"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 19,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 20,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 21,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.8515336513519287,
+          1.052919864654541,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.31758995120393496,
+          -1.2732924605081048e-11,
+          -1.532640534216508e-11,
+          0.9482281491783938
+        ]
+      },
+      "reset_drift_mm": 0.9396599562273393
+    },
+    {
+      "id": "layout08",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule/layout08",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 360,
+      "pre_delta_mm": [
+        -111.50359280676847,
+        -158.0914751699669,
+        80.79620817947387
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 33,
+          "error_mm": [
+            106.72061953513443,
+            96.62055458365367
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 34,
+          "after": 66,
+          "error_mm": [
+            217.9247786616684,
+            207.13965674065375
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 67,
+          "after": 99,
+          "error_mm": [
+            82.70743199421662,
+            72.03756983751747
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 100,
+          "after": 132,
+          "error_mm": [
+            71.31622440679473,
+            60.99156607867408
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 133,
+          "after": 165,
+          "error_mm": [
+            60.77125669305424,
+            50.67827811412651
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 166,
+          "after": 197,
+          "error_mm": [
+            181.55253070552456,
+            171.6373188456287
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 198,
+          "after": 229,
+          "error_mm": [
+            171.59506087722988,
+            161.5228599222485
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 230,
+          "after": 260,
+          "error_mm": [
+            162.8260208056047,
+            152.7910975080187
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 261,
+          "after": 291,
+          "error_mm": [
+            153.22016461744425,
+            142.90988322123331
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 292,
+          "after": 322,
+          "error_mm": [
+            143.26199454103454,
+            135.6695682253274
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 323,
+          "after": 352,
+          "error_mm": [
+            136.27818107577616,
+            126.49011329538779
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            127.97065201644195,
+            127.97065201644195
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            127.8364217472572,
+            127.8364217472572
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            128.90903089348672,
+            128.90903089348672
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            129.17209180537415,
+            129.17209180537415
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            128.42635368592605,
+            128.42635368592605
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            127.82342833355904,
+            127.82342833355904
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            127.52058801243052,
+            127.52058801243052
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-33"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-66"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-99"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-132"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-165"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-197"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-229"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-260"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-291"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-322"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.8489580154418945,
+          1.0859829187393188,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.3409985333907801,
+          -4.547473189329928e-12,
+          -2.406608076915699e-11,
+          0.9400638277400833
+        ]
+      },
+      "reset_drift_mm": 0.4732608945303658
+    },
+    {
+      "id": "layout09",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round02-accepted-rule-recovery/layout09",
+      "onset": null,
+      "first_touch": null,
+      "first_closing": null,
+      "pre_step": 360,
+      "pre_delta_mm": [
+        -83.99474355617275,
+        -135.5797091071792,
+        63.36420396614073
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 1,
+          "after": 32,
+          "error_mm": [
+            114.50327271544197,
+            104.15445736745686
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 33,
+          "after": 65,
+          "error_mm": [
+            225.61777918862495,
+            91.49886631741833
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 66,
+          "after": 98,
+          "error_mm": [
+            89.50889041930465,
+            78.60552920122048
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 99,
+          "after": 131,
+          "error_mm": [
+            77.02360809220944,
+            66.43447910886681
+          ],
+          "executed_steps": 32,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 132,
+          "after": 163,
+          "error_mm": [
+            65.03340361970227,
+            54.55360819815831
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 164,
+          "after": 195,
+          "error_mm": [
+            185.1403946571198,
+            174.93365580804897
+          ],
+          "executed_steps": 31,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 196,
+          "after": 226,
+          "error_mm": [
+            173.38790224270286,
+            164.0638991190466
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 227,
+          "after": 257,
+          "error_mm": [
+            163.43280547286017,
+            152.74898685565648
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 258,
+          "after": 288,
+          "error_mm": [
+            150.9162533591341,
+            140.17670101818985
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 289,
+          "after": 318,
+          "error_mm": [
+            138.8854799159561,
+            129.3822212823839
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 319,
+          "after": 348,
+          "error_mm": [
+            128.5872077484744,
+            118.2282499096537
+          ],
+          "executed_steps": 29,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 349,
+          "after": 349,
+          "error_mm": [
+            116.57610615665742,
+            116.57610615665742
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 350,
+          "after": 350,
+          "error_mm": [
+            115.9197325145675,
+            115.9197325145675
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 351,
+          "after": 351,
+          "error_mm": [
+            114.23575410289439,
+            114.23575410289439
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 352,
+          "after": 352,
+          "error_mm": [
+            112.12105735774688,
+            112.12105735774688
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 353,
+          "after": 353,
+          "error_mm": [
+            110.14587056072375,
+            110.14587056072375
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 354,
+          "after": 354,
+          "error_mm": [
+            108.69260007147926,
+            108.69260007147926
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 355,
+          "after": 355,
+          "error_mm": [
+            106.32759848661328,
+            106.32759848661328
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 356,
+          "after": 356,
+          "error_mm": [
+            104.61677154717135,
+            104.61677154717135
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 357,
+          "after": 357,
+          "error_mm": [
+            103.74275109723924,
+            103.74275109723924
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 358,
+          "after": 358,
+          "error_mm": [
+            101.52952758044535,
+            101.52952758044535
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        },
+        {
+          "before": 359,
+          "after": 359,
+          "error_mm": [
+            99.38548870306565,
+            99.38548870306565
+          ],
+          "executed_steps": 0,
+          "status": "rejected",
+          "completion": null,
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-32"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-65"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-98"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-131"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-163"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 6,
+          "observation_id": "obs-195"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 7,
+          "observation_id": "obs-226"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 8,
+          "observation_id": "obs-257"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 9,
+          "observation_id": "obs-288"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 10,
+          "observation_id": "obs-318"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 11,
+          "observation_id": "obs-348"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 12,
+          "observation_id": "obs-349"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 13,
+          "observation_id": "obs-350"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 14,
+          "observation_id": "obs-351"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 15,
+          "observation_id": "obs-352"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 16,
+          "observation_id": "obs-353"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 17,
+          "observation_id": "obs-354"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 18,
+          "observation_id": "obs-355"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 19,
+          "observation_id": "obs-356"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 20,
+          "observation_id": "obs-357"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 21,
+          "observation_id": "obs-358"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 22,
+          "observation_id": "obs-359"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.839184284210205,
+          1.0959546566009521,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.3401613048048158,
+          5.456967861720536e-12,
+          1.1496580729510196e-11,
+          0.9403671021008153
+        ]
+      },
+      "reset_drift_mm": 0.4732608945303658
+    }
+  ]
+}

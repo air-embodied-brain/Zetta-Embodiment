@@ -1,0 +1,152 @@
+{
+  "schema_version": "arx.isaacsim.scene.v2",
+  "stage": "scene.usd",
+  "articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "mapped_dofs": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    "left_joint7",
+    "left_joint8",
+    "right_joint11",
+    "right_joint12",
+    "right_joint13",
+    "right_joint14",
+    "right_joint15",
+    "right_joint16",
+    "right_joint17",
+    "right_joint18"
+  ],
+  "auxiliary_robot_dofs": [
+    "joint_wheel1",
+    "joint_wheel2",
+    "joint_wheel3",
+    "joint_lift",
+    "joint_h_1",
+    "joint_h_2"
+  ],
+  "camera_prims": {
+    "front_rgb": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+    "left_rgb": "/PlacedRobot/Bodies/left_link6/left_rgb",
+    "right_rgb": "/PlacedRobot/Bodies/right_link16/right_rgb"
+  },
+  "target_prims": {
+    "phone": "/PlacedRobot/Bodies/phone"
+  },
+  "contact_target_id": "phone",
+  "finger_prims": {
+    "left_link7": "/PlacedRobot/Bodies/left_link7",
+    "left_link8": "/PlacedRobot/Bodies/left_link8",
+    "right_link17": "/PlacedRobot/Bodies/right_link17",
+    "right_link18": "/PlacedRobot/Bodies/right_link18"
+  },
+  "physics_dt": 0.0033333333333333335,
+  "rendering_dt": 0.016666666666666666,
+  "commands_per_action": 1,
+  "physics_steps_per_command": 15,
+  "policy_step_s": 0.05,
+  "timing_tolerance_s": 1e-08,
+  "initial_joint_positions": {
+    "joint_wheel1": 0,
+    "joint_wheel2": 0,
+    "joint_wheel3": 0,
+    "left_joint1": -0.00286102294921875,
+    "left_joint2": 0.01277923583984375,
+    "left_joint3": 0.02040863037109375,
+    "left_joint4": -0.040627479553222656,
+    "left_joint5": -0.008033700405884425,
+    "left_joint6": -0.00019073486328125,
+    "left_joint7": -0.043590109920501705,
+    "left_joint8": 0.043590109920501705,
+    "right_joint11": 0.06961917877197266,
+    "right_joint12": -0.6405553247565928,
+    "right_joint13": 0.692964850476312,
+    "right_joint14": -0.13282035852074148,
+    "right_joint15": 0.08284652244455937,
+    "right_joint16": -0.053978919982910156,
+    "right_joint17": -0.043590105676650996,
+    "right_joint18": 0.043590105676650996,
+    "joint_h_1": -0.00019073486328125,
+    "joint_h_2": 0.7974748611450195,
+    "joint_lift": 0.44598606105087707
+  },
+  "initial_object_poses": {
+    "phone": {
+      "position_m": [
+        2.315011641135023,
+        -1.0344046522042352,
+        0.8188458193778991
+      ],
+      "quaternion_wxyz": [
+        0.9977190940990596,
+        -6.791754931936396e-21,
+        -4.244846832460248e-22,
+        -0.06750266120792356
+      ]
+    }
+  },
+  "task_joints_not_robot_dofs": true,
+  "reset_method": "scripts/validate_room_tasks.py; explicit native world reset; fluids require full solver restart",
+  "calibrated_policy_output": "Camera.get_rgba then common.warp_maps/cv2.remap; USD camera alone is intermediate pinhole",
+  "measured_replay_physics_dt": "Union of exposure/worker-host events and300Hz grid, rounded0.1us; max3.3334ms, nearest cache exposure error<=217ns",
+  "state_dim": 17,
+  "action_dim": 16,
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "96b76be0c943514cbce99cab5c638af7bdf581c67b24d1be63a4973cf5ba7c65",
+  "calibration_version": 1,
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_per_catch_m": 0.0445,
+  "camera_extrinsics": "Transferred baseline v1, not independently measured for this episode.",
+  "reset_pose_frame": "world",
+  "initial_robot_pose": {
+    "position_m": [
+      2.1513278407590084,
+      -1.5085931887822606,
+      0.06706302336306251
+    ],
+    "quaternion_wxyz": [
+      -0.656437853323526,
+      7.388186962923163e-05,
+      6.776169761951634e-05,
+      0.7543800996008729
+    ]
+  },
+  "side_camera_prim": "/Cameras/placement_review",
+  "lift_adaptation": {
+    "delta_m": 0.28,
+    "source_position_m": 0.165986061050877,
+    "reset_position_m": 0.44598606105087707,
+    "already_applied": true
+  },
+  "table_prim": "/Supports/Table",
+  "static_task_prims": {
+    "wireless_charger": "/PlacedRobot/Bodies/wireless_charger"
+  }
+}

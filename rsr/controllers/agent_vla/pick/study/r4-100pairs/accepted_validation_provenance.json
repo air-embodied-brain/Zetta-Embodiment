@@ -1,0 +1,905 @@
+{
+  "accepted_manifest_sha256": "f6aca705167b2c4c89b4032394cf6a9c99ca37c11298a766febedad542ea38ce",
+  "physical_validation_provenance": [
+    {
+      "id": "layout000",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout000",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "bc48d7abf1a795563f25884b0db4213cceaa4cb2e60121f135e8b6d23265e738"
+      },
+      "geometry_prefix_0_15_sha256": "2d5dea421719c8d5a0ffb351e167001128901899216acfcf32a662333177cdf5"
+    },
+    {
+      "id": "layout001",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout001",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "ac3664a3700dda6e82d5926075209c1b92a0ae8a4964985973ee9f49fb0cfcbb"
+      },
+      "geometry_prefix_0_15_sha256": "53cb9eb2b2129919c09632393b816567820b8b6f6b78d510a5813dc5d88d5abe"
+    },
+    {
+      "id": "layout002",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout002",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "374ed692ae081c302b3ffe681d3e6bd4b2882d8acfc6c7ec30618297996f44f4"
+      },
+      "geometry_prefix_0_15_sha256": "c000c44406be89d8649a9da1f68fd5fb3fcb3de6883ad10e212765d0ce9b4c63"
+    },
+    {
+      "id": "layout003",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout003",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "5d756d3ca892eb95f3187de5674b0ae7cd39f03d76a3fcdb0194970efaa6e600"
+      },
+      "geometry_prefix_0_15_sha256": "4a2085c13ec61032b8d17850db5d5d7e34561852a3ad930cc9a127131c165cfa"
+    },
+    {
+      "id": "layout004",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout004",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "5bc3c11228d0a89e188a2b1e525fee0ef72a69397cec813c7c68dd7f75aca57b"
+      },
+      "geometry_prefix_0_15_sha256": "52442cee0aab8b77838aa75f6e81bb9a7d029c1a57d10d15bb4670d7a34ca713"
+    },
+    {
+      "id": "layout005",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout005",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "86284c90f2c26332c27629ac5ca80877509c0d9c09bb1b4ffcb6ce3dd3f47f78"
+      },
+      "geometry_prefix_0_15_sha256": "dd2c43074e5f904b8063fdcba4f1f1115fc1987403a1aa240eec5ac46804a837"
+    },
+    {
+      "id": "layout006",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout006",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "10d4fc956ed28ac4b44521b257098a562efd76d290e9c258116cb54b7dd0323d"
+      },
+      "geometry_prefix_0_15_sha256": "5abcd082438a768c1ce6b96108673c4ee7450884d95860ff144064eb2f319753"
+    },
+    {
+      "id": "layout007",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout007",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "f4b7ad776a9bdafd41f4fd9b7db42d329a6218af58361e5694053a7a7823d3a3"
+      },
+      "geometry_prefix_0_15_sha256": "f64161856f9250c854f51726af5d23c3e4730a036031750a260f40a43c6c26f1"
+    },
+    {
+      "id": "layout008",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout008",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "1e0be8aff9175dd38ac75b3d8c4e19dfb4e83cf0adcb4c91517fd1376969945b"
+      },
+      "geometry_prefix_0_15_sha256": "e7ab8109157f36d8ff1159c365ab0f28bc22df8534a5ca360ee86ae0bee03e0c"
+    },
+    {
+      "id": "layout009",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout009",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "8c91f36d92c88855f930bd4a367b9b9bcece2da3ba180eccf11634404490d316"
+      },
+      "geometry_prefix_0_15_sha256": "508c11a93caa0555f1b51c72d2cc75093f096ce57de1ee71f3025e07e20a9010"
+    },
+    {
+      "id": "layout010",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout010",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "6559e206c9c65942f61a44772af7e38974ccdf2c9c93b3f35291d9a8d82efe3d"
+      },
+      "geometry_prefix_0_15_sha256": "6e423a858c5974d36f0aa20c91b29416ac164852c7e941352295b11cca76b2db"
+    },
+    {
+      "id": "layout011",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout011",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "637b2556b3af2ef4e50ea4455cd6075ec1ebd6afca8f28ab1245ddd242fb52de"
+      },
+      "geometry_prefix_0_15_sha256": "4bd6789a32c21b27a8cb024bca1da08860d117178c9a5292a5c8705d2e81d7d1"
+    },
+    {
+      "id": "layout012",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout012",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "06312febd4ed6a4f6659a3c1f8aac37a9f483de7e662aec315abf8925768ffad"
+      },
+      "geometry_prefix_0_15_sha256": "f8b5cdb55f6980c9cbab700f8400680f70a4e7bc44b6142a509aae869db2f37e"
+    },
+    {
+      "id": "layout013",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout013",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "c3a1d3f088b47cb5ce370f00e355925fc6ba1df888f23161500b49c6ae336cb7"
+      },
+      "geometry_prefix_0_15_sha256": "c8f70903c2f6ddf6e5c3c1e8636e8d1300c296e9b492855c17e6b7eb7a723357"
+    },
+    {
+      "id": "layout014",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout014",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "18325e0eb9748660e7b4c2939f8a22de520527db7350627a0384d48e476a47da"
+      },
+      "geometry_prefix_0_15_sha256": "cc7a62be2e50d156bc62bcf0e60f38d53802478f8c8e63abd01e4ec74594475b"
+    },
+    {
+      "id": "layout015",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout015",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "51393684efb3767c23ae354349a998860b0235de57a9de0238bd77e0f92f771e"
+      },
+      "geometry_prefix_0_15_sha256": "b293aa8655f8d8bbc5ec75477b20092aa2b3320b364ba5bde859c70c5c686f46"
+    },
+    {
+      "id": "layout016",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout016",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "b9f1ad1d9f7b0601120c5b863e7945fdcbaf2c3e8edd4d2214f984085be71c2e"
+      },
+      "geometry_prefix_0_15_sha256": "2fe922ceb3acf6e40a387bd3e5d9d46c59de832e361e0685f46c9559b3b075ec"
+    },
+    {
+      "id": "layout017",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout017",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "4aafc130778945a2ffbe426995f936af98d7c76a7926a7fedd294b523ca7f9d4"
+      },
+      "geometry_prefix_0_15_sha256": "7c385785c86afd2129b197e8822889023c2c5609bbc85c46529f58e659217d28"
+    },
+    {
+      "id": "layout018",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout018",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "ee0f2c2209f28b2272c2ac7ed119cc153a9cee90b11f67829051f1ffc36acb79"
+      },
+      "geometry_prefix_0_15_sha256": "192282d90d71781fb7e8cdad1a5d1676fe9eb26394ee3525fbac5ae7de82e2c3"
+    },
+    {
+      "id": "layout019",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout019",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "26c61163e3b2a708d49323fd63291663287a94b585c4d0a06ac92a2ec2a69f86"
+      },
+      "geometry_prefix_0_15_sha256": "791fa09a900bf84e15e56d899631b4b478f38ab802a51ae30e6735d49ea22029"
+    },
+    {
+      "id": "layout020",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout020",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "13f974d7db188137eb7e18f1c53ed818fdd63a71f73ac1ddccb3e247746e0315"
+      },
+      "geometry_prefix_0_15_sha256": "0723b0437ae30bcf042b9b35fe74f95be6aa5f102eab28c384e3ed105a5e3431"
+    },
+    {
+      "id": "layout021",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout021",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "ae39ffa694000d1496c6241e62fc2be7563e6756dd582132971ff87cdf0a8272"
+      },
+      "geometry_prefix_0_15_sha256": "ba4a46dadd9e04be7d891733f59c5bc84ce603f58cab1acb1828f26ce6efce1a"
+    },
+    {
+      "id": "layout022",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout022",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "c8ebd8d5494a079e0b47735d4c21e11eb06faf31ffd93df008b38786c1a29aca"
+      },
+      "geometry_prefix_0_15_sha256": "13069df4f3f16cc2d927637a9c37824069fa53f7b4b40f58cc8784d0e8f16d43"
+    },
+    {
+      "id": "layout023",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout023",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "3a71cddbc9687715652e1a15f9a1f166271925c31bfd62bae9b006b665e03ce8"
+      },
+      "geometry_prefix_0_15_sha256": "9ad0a8c5457d4c39b33abf574f41887e7b07cb1fb60c35022222012af526a094"
+    },
+    {
+      "id": "layout024",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout024",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "e28c00abb574e947b366290ce57fd6b372b6eb6083414e4b3a9ccedf4ba3b371"
+      },
+      "geometry_prefix_0_15_sha256": "f13b96c7e74bd4bac86e16ad3fb69e2b104d2511081e34277f330fb2baeed561"
+    },
+    {
+      "id": "layout025",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout025",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "10f162903d888c67f645404812e607b1fea649acbf115bfb5cfe5fb4f406e2a0"
+      },
+      "geometry_prefix_0_15_sha256": "2b50d23076024c3216a92993f8b75fadb404f0d2788135978e2e0ee4cee77920"
+    },
+    {
+      "id": "layout026",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout026",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "34e057aca0f9b7a9d2e8ba25df673cf53d48deca2aff661832fdcaa48d8f1d45"
+      },
+      "geometry_prefix_0_15_sha256": "a054022f7b90038465d15e813256fe16fea7b4d64161baf3875fe0f7e6ea88cc"
+    },
+    {
+      "id": "layout027",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout027",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "5ebcd6605b356d0b444e2b6067f9826f93c35c6ad3849f97f78069ae6bfb1bbf"
+      },
+      "geometry_prefix_0_15_sha256": "214b9655331b1075cc59fb2fe6a63cccc0564ea0d36c69e31f8c20bc7cb55553"
+    },
+    {
+      "id": "layout028",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout028",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "56383c453c008477d96d9c6c6be2e338589bac5d61671a54f2025c7be76cda90"
+      },
+      "geometry_prefix_0_15_sha256": "9afd2466601daa6212010626ba0595faae466b81ae5d0bc9f472858519a8e713"
+    },
+    {
+      "id": "layout029",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout029",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "c09d531f32581c333f3e3f59dec919c168fdb952c5428c1f87f9560e3a31976a"
+      },
+      "geometry_prefix_0_15_sha256": "f3a9275ece75e6921121a5fc336aefa153bd77db6619896a399e2582e29e561c"
+    },
+    {
+      "id": "layout030",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout030",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "8657e724cb81a58bf6c0f482008c1790ee1cdafb95d2eadd090fff888745a284"
+      },
+      "geometry_prefix_0_15_sha256": "862f266469477ce46a20a08df10acc40dbd6483672628b58ffa7aa5ec9128e95"
+    },
+    {
+      "id": "layout031",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout031",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "22c0d422bc2af7a18766de4cf10410e8c239dd9268fa6c353b79c9d59fe0a774"
+      },
+      "geometry_prefix_0_15_sha256": "af0f084b6331f31787b8ce26408f2c3c4404e3f0db15c0e9976a1404c1a389e1"
+    },
+    {
+      "id": "layout032",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout032",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "ca465817ad9c116c76d45d11e919ee1ce8156a1d7c8f3b3cfa721cbc17dc2ebd"
+      },
+      "geometry_prefix_0_15_sha256": "ef535fe3a02aa5abc767f1f1c27f80aaf0c437f9afdbee7c13d62a64158b09c1"
+    },
+    {
+      "id": "layout033",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout033",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "98cd6666648433a0d4c6670f954b777c492d95382f6c7adec88a436036342323"
+      },
+      "geometry_prefix_0_15_sha256": "7253807687214f621e45a40d5c38bbaaa0621ecfdcc23c2d494bf0a391d00bcd"
+    },
+    {
+      "id": "layout034",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout034",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "40dba08d7133831d611fa2105a8e00286028a46cfea6d5c6c72a478b2782d149"
+      },
+      "geometry_prefix_0_15_sha256": "a312046ae09e570f0605d8cfa2975a3f7912d90957ae18618c1c3317fa69f014"
+    },
+    {
+      "id": "layout035",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout035",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "d01e691334aa897d891d87df9916f65bcfca7807ecd0cfe8301fe3fbb80af420"
+      },
+      "geometry_prefix_0_15_sha256": "19d48a803575600717cecc5b2c42a466ba42f1d1ae70bf694bd1f7838c2f760e"
+    },
+    {
+      "id": "layout036",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout036",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "c3a781a7dbae58b6ed8634ceaafbcf15833423a5e2d895939fefd48484c90e6a"
+      },
+      "geometry_prefix_0_15_sha256": "9d6a6f25a6885f1efecf172fcd909a1d68446dc350f26366eb02da24b819f09d"
+    },
+    {
+      "id": "layout037",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout037",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "2a6edd789755d4738a9eed9c3ad9441ea06737a7781f7d0a360edd6110d2e236"
+      },
+      "geometry_prefix_0_15_sha256": "06d770a6bcfe4ae61bc9eca46109ea0e41fa5df71ae74046ae70bf9d8c75eb84"
+    },
+    {
+      "id": "layout038",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout038",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "a81aacead0ab3f9f16611959881dbb9c951002046db79fd8912cb46bb2829e8c"
+      },
+      "geometry_prefix_0_15_sha256": "91f228708b2b6623dbce72813db51ed468b6daa80fde7a60683146d78a03b0d0"
+    },
+    {
+      "id": "layout039",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout039",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "c452f29f5b0a85952b5324aabfb403d348a85d66ac3a695a03ab3733c1d553ea"
+      },
+      "geometry_prefix_0_15_sha256": "bd7b019b6ae12260fbfbf112b83476786facb02ff220135f6ab3849086a7522a"
+    },
+    {
+      "id": "layout040",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout040",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "a3711cbd4337ef4a2c513d81e4198de291f49627705c6284091145ed66738d52"
+      },
+      "geometry_prefix_0_15_sha256": "e2ef2c13d2874350b63067405d8a1a433e8eedf352a19ec4d083c0e135b1abb6"
+    },
+    {
+      "id": "layout041",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout041",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "5c0c4f004692180993985859e89a90752916ec4b14c5c9cd64360ea4f20d8ebe"
+      },
+      "geometry_prefix_0_15_sha256": "182488552eb607d39db3e297c603f28d9657e9941df345f1af5a320f4be3ab4b"
+    },
+    {
+      "id": "layout042",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout042",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "f3702e3c27e94c8da71cea6ce85e71d35cf7ec1b7e78d96a9298197a5ca66108"
+      },
+      "geometry_prefix_0_15_sha256": "51c0672a2f686250f39119c5562e0756c0a2b0110cbc5eeb732a4d5eebe63926"
+    },
+    {
+      "id": "layout043",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout043",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "ea506573c44ca5772f2d04a21a6dc5ce9f35fe3ff721643525470ba7d03bb29a"
+      },
+      "geometry_prefix_0_15_sha256": "edb3597ed75867fab45fac0d06fb68c165d4b7116dda6e606a17d7d3b018e74d"
+    },
+    {
+      "id": "layout044",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout044",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "4a6a9ada5f43a414e9d1cf739b8f7581d5e541a9c69d658ab4c58e20ea4d03cf"
+      },
+      "geometry_prefix_0_15_sha256": "1c8f715ef14b8721cb92244e80a5eb2a986097879f1836c0b3acd608cde4a979"
+    },
+    {
+      "id": "layout045",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout045",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "9b95c0630bd5a908695f7757fe7b9ecfafcc69c44f5a2c8986c0e3c1ca84e785"
+      },
+      "geometry_prefix_0_15_sha256": "636c9cc0b68c3fde97d605b5e6e154a8c8e881f2c134804f9815f4acafa54b5a"
+    },
+    {
+      "id": "layout046",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout046",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "522664a48370f2ed7012b91f2c591b6e2da424b13eee09d3fa38063daa0cdc98"
+      },
+      "geometry_prefix_0_15_sha256": "9cee8760abf3ea24fd7acd6c9b695dc129a69e5f3760f19f1c902c4c6c67f157"
+    },
+    {
+      "id": "layout047",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout047",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "058447aafad1e17d2c2f0b2c22425f312f0ea622724c6d176fc06f1c2b3d1584"
+      },
+      "geometry_prefix_0_15_sha256": "b2f39a1525fd651f556c8a1dd8a58cca2bd244b97c9c3b1908109625b3d782b6"
+    },
+    {
+      "id": "layout048",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout048",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "a7459c90e6f855bcd26cf553f7a9617fd6e9beef6bd8b0f305bcdacae5e2e44a"
+      },
+      "geometry_prefix_0_15_sha256": "e4cae459566daa39d9cd3a5083a8141c36d3decfe4abae395e1e7e1203641090"
+    },
+    {
+      "id": "layout049",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout049",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "447048b42280d56bbd92df9c8d5e374abc00e2d1392d29908594566b2b1b417d"
+      },
+      "geometry_prefix_0_15_sha256": "877aba7a0d3a6ade3352c0f18bbdcefe8c9587f045bbf29e1a9d55e85d3e724a"
+    },
+    {
+      "id": "layout050",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout050",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "0e34ffb355022995d50646b35f206adbc29870e0745afad993ecadb6ebdf4f14"
+      },
+      "geometry_prefix_0_15_sha256": "96199f47e6fa1219da54df17610609ce015892c750d1ea03e2ac929438707d2c"
+    },
+    {
+      "id": "layout051",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout051",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "2d8ab42fcc23d8e380824912bada94fc8f9e52d78f021ab30556e82fb6a9a9d2"
+      },
+      "geometry_prefix_0_15_sha256": "a251917d59e5fdbcdccef237846886beabc4666f5077a4f60fc30d9bb257383e"
+    },
+    {
+      "id": "layout052",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout052",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "550098f91e4b0fab34bdc1e6f5f94c97d7704976784c96d2d8042b4af0e59508"
+      },
+      "geometry_prefix_0_15_sha256": "0ed3eb5793b5717996e7641f11380a63039e95e00bf571dd02f2797bd4eb6191"
+    },
+    {
+      "id": "layout053",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout053",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "725ea378bf532a1196e4365c86b4b54447ce8ea0fc0adb770abb049b36cba417"
+      },
+      "geometry_prefix_0_15_sha256": "5ed7c00eb06d273639563b9df7ba2e7074ba788d8d57a3dda83d23eb17e14c70"
+    },
+    {
+      "id": "layout054",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout054",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "21038d15d070a1c6da8748bff9db661e10fcd8f3dc6355ecb670a1d7bbeae44d"
+      },
+      "geometry_prefix_0_15_sha256": "19c16ee175fd1ba2c9af26fb00ab3a5572b3dda5c1a1db71e5291b9ddaa94c3f"
+    },
+    {
+      "id": "layout055",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout055",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "0d3994553d89a20fa3a930532726688d0f47c7f113cb86af77c0e7298d6678b5"
+      },
+      "geometry_prefix_0_15_sha256": "6ec9548404cd9c04cc3e4d575b12d793ea54f1ef7f3cda49e733f2bf692bddcf"
+    },
+    {
+      "id": "layout056",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout056",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "46e3063480e781c9be0fa716c1bafe6a1257bafe082bc9c80361a2e7194a81bb"
+      },
+      "geometry_prefix_0_15_sha256": "2eb2a0a63427af864508fd28d4860a4c8865bcdf6eb7dbd24bd17aaa98a66c4d"
+    },
+    {
+      "id": "layout057",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout057",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "8879b4de880588956d203ea431bb598cfbd2591488d690c72364f4282ee4b8ef"
+      },
+      "geometry_prefix_0_15_sha256": "4957d16e057292b70e00506c80a4eafa7ef03f8cc90ceeb1f8c094afe9a007f5"
+    },
+    {
+      "id": "layout058",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout058",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "2985772e10dda3d4e6e4ce3fb36177b99b4f87b312f218e122a1b9dc609820ec"
+      },
+      "geometry_prefix_0_15_sha256": "6fcb09b46dd4ef92200d30076cbde0fb5d66802756efcb9cbb4aac765328fec7"
+    },
+    {
+      "id": "layout059",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout059",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "51682fb6e79fa0f00b55cafd1c48d61e13c4771c41eb848463732f4a3d2c8626"
+      },
+      "geometry_prefix_0_15_sha256": "e78e7b294176f0c24c45a57a0322844c58ef671aaa8f8f561aab30b08a655329"
+    },
+    {
+      "id": "layout060",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout060",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "807f2a8466d399a3f1a282f69c318cf9a9dd5602957d66fd3a91326a7f0f09af"
+      },
+      "geometry_prefix_0_15_sha256": "c8879efa679a5871f0128b1d2d9493a20ad51877b7a844ee1775d26ab2ebde30"
+    },
+    {
+      "id": "layout061",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout061",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "efd7ba423a4acf55eb70c0719e4d423eede676bbe005cc25e1e48af054c26177"
+      },
+      "geometry_prefix_0_15_sha256": "4e93ca83d0893c0e9a62c9b0c66384a7901f8187c517557cd788abe48b88a096"
+    },
+    {
+      "id": "layout062",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch3/layout062",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "cbbd486bf8305b48c73237e33407d48358ef069941e148cd02e4ffc603a99a67"
+      },
+      "geometry_prefix_0_15_sha256": "c72d411bbc1ea358ec8402856fd3042d9c89472d7b5d07eff54d67f5a9118b5a"
+    },
+    {
+      "id": "layout063",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout063",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "e2d6310567e5c13452187035b9769ce4a92f233493666cbb3f5f68ed8ba2fd22"
+      },
+      "geometry_prefix_0_15_sha256": "f5269bfc3cfd8f31b306837b171c62217cd39513f2f039c6a6edc84602dfa59e"
+    },
+    {
+      "id": "layout064",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout064",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "3cb104819d353c137293426ed506a097b15a0a2101e7411ff54ad704046b5b2b"
+      },
+      "geometry_prefix_0_15_sha256": "23697c8430ef47f614ff9579646fe0fc6e2adf8f1374435c47f5cd957fc12585"
+    },
+    {
+      "id": "layout065",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout065",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "094d9636a3e5cfdaf122b94328d5555f02a753a942a4b55336c6dbbdbe8496ae"
+      },
+      "geometry_prefix_0_15_sha256": "94b5aff1cd16ae5e811bc6b0a039a91a29669624f56b3766d76510a27e48c135"
+    },
+    {
+      "id": "layout066",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout066",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "a1c0257d651b9f1df3faa57ab326acca82fea9891a81cef0e2cec0c6058b5f0c"
+      },
+      "geometry_prefix_0_15_sha256": "bf69792e1f6b1d3ae44cc339af8032be8aa49ff8b20813a3a3dbefc99df219b3"
+    },
+    {
+      "id": "layout067",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout067",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "6f74d8885386c2e5a800d2662e0e9fef3bb954c27ad7a0e10a74262a34b07931"
+      },
+      "geometry_prefix_0_15_sha256": "74d5843f21ff0afc15266a0e7f34f368c72943892da8f479e96f15e2a7c16c81"
+    },
+    {
+      "id": "layout068",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout068",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "51b1d5bc5d0655a21253cb23c23712d61ff036a8325cdabb7e55ff4141f27d8d"
+      },
+      "geometry_prefix_0_15_sha256": "4be33d438b29910fb3e58501c4133139b298d304f929dfe67acea475bd152939"
+    },
+    {
+      "id": "layout069",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout069",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "05a5c834389b24719f55e9d9771766037ded86955f372890c4d6789d7024831e"
+      },
+      "geometry_prefix_0_15_sha256": "245d9415e733ec6622fa6027c12e63b78f4d833df8a7132bed23e008eeb40288"
+    },
+    {
+      "id": "layout070",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout070",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "54f410adb3832772a29edaa59d35be16c4840ffd1209fd32ae38cdaeb888fb08"
+      },
+      "geometry_prefix_0_15_sha256": "7b41b345e86c8d4a311b28e79b8030c150ae3a47af28127a2e62893ae1618f82"
+    },
+    {
+      "id": "layout071",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout071",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "efacb1d470a3322c39670d1ee2e8961e7916218edb95819021bf8d06c9d68549"
+      },
+      "geometry_prefix_0_15_sha256": "1a43c69080ed16c58e45a7669ab343ce6b2c2e5741b7c0f0430b1489d08021c8"
+    },
+    {
+      "id": "layout072",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout072",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "6f3b599bbdad0360aecdf4bef92c07ce032f2b845ab5c201c70921c77d5c5b2d"
+      },
+      "geometry_prefix_0_15_sha256": "baeb4c232291b90529f687f3e616d6295cdb732516565b7b8d06b5ac04d1c1ac"
+    },
+    {
+      "id": "layout073",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout073",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "0cb19109196cfcc71c9f2d8a44ea4279b37eac4f8e840c45e77ec15bbc9c3f6a"
+      },
+      "geometry_prefix_0_15_sha256": "17001dce1ffb93cb2fea93882879b1a397a878bc572e372104060acd3a58d4ea"
+    },
+    {
+      "id": "layout074",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout074",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "1827af6c7c03d39e71e275a4af74a567afac56a88062894d2b99a918b956a3bb"
+      },
+      "geometry_prefix_0_15_sha256": "2aba0c3bab230d07c9b208e49348e6b57c0cfdb30ef55f4e9a56c55e653dc9a8"
+    },
+    {
+      "id": "layout075",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout075",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "bee0860255e5bdae32a0a2014197997decddab35cdc89eb0ea7122dadf31dc9a"
+      },
+      "geometry_prefix_0_15_sha256": "26352a5c5a0af05a02b94e000c605aae3f9907bf3ac8003cfad919ffe784070b"
+    },
+    {
+      "id": "layout076",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout076",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "1f6ba118b54203e0ebf125c7fb1ec0c4841c9f43c6d4e657dc509e72f19bcbab"
+      },
+      "geometry_prefix_0_15_sha256": "656986b24e652bf909d5749999922ce61e54550e3810b9f6a99627ae15188e02"
+    },
+    {
+      "id": "layout077",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout077",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "96a52ad60533253a2273e4fddd74465942726253388bdbb006c62bdbab7dff29"
+      },
+      "geometry_prefix_0_15_sha256": "e8d3e3672d755a08e572837cff3ffd758397c0585321c697622342ab5b7f1199"
+    },
+    {
+      "id": "layout078",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout078",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "300067ee9d2fc7519cc687f237dd0ea0971370701f2e8b5c368bb9663952a4d6"
+      },
+      "geometry_prefix_0_15_sha256": "c8e23d4886e936be6c8a0d27a1e3d36b1638ae3c5ef211954681723b92a500d9"
+    },
+    {
+      "id": "layout079",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout079",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "5c30888c698e411441cf45000d605b2d921b934b984dc58e568796f1670ea938"
+      },
+      "geometry_prefix_0_15_sha256": "949f12ef8da70a92c4c45dad645da21ee5547fadae2f0090e6083189c115603f"
+    },
+    {
+      "id": "layout080",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout080",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "ecbcc13eb4da60a9a5716b61e23dca450c39de81ef15ff5f4edb819cd2943349"
+      },
+      "geometry_prefix_0_15_sha256": "43a492a1046f481a99d23a98b9f857b09961ab1c6fdef47f11a9d5279eabd595"
+    },
+    {
+      "id": "layout081",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout081",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "c2ea819f7ef977f8c2d699eb74e83dc88868ea67dfef66470c723cdaa2e510eb"
+      },
+      "geometry_prefix_0_15_sha256": "6882e0865c947b4dee588b63852fd1a0fe1bf6562ef899dfe8e8f0f927e726f7"
+    },
+    {
+      "id": "layout082",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout082",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "77bc1d1906e8248fd9cae8549c223dcec381cbff77a722bc7d03878514d1b9fb"
+      },
+      "geometry_prefix_0_15_sha256": "ce7ca06a9270a8697b2df7780ce1e522dd971cb456033dd5cdf3b936d102f45d"
+    },
+    {
+      "id": "layout083",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout083",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "60e24d227875b1a86783b7aa50f90f5c736c5bb909991150fba77df939af26a2"
+      },
+      "geometry_prefix_0_15_sha256": "e1f6875852774d22338ad9fdd30a676259537fce3dc479fcfededd6cacf1212a"
+    },
+    {
+      "id": "layout084",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout084",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "7067cbdc4d65fb974e973633442d0cd6d25e0296ff8d4a8445b42e70abf5a5b8"
+      },
+      "geometry_prefix_0_15_sha256": "0a22638e3f634883826b73952c643e86278f92772656d51f8e5d07ecaff64d29"
+    },
+    {
+      "id": "layout085",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout085",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "beabdb8f70c6e9e1c3c4fdf02cf43ba30e08f2ce9f73b0b45746b59fb24504ed"
+      },
+      "geometry_prefix_0_15_sha256": "1d8c3fde2cee99b794427975a1a492d08db280693e82903f9ada58e2e101ccbd"
+    },
+    {
+      "id": "layout086",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout086",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "54dedee27abbda553c1cbd6384d97fe380af5bb2d41381b8eae5ec4675557dec"
+      },
+      "geometry_prefix_0_15_sha256": "5fbef4307f6ad71844d6e1e2f1054741479e5de9b479a35c79ff22e8632b7135"
+    },
+    {
+      "id": "layout087",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout087",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "fb2207ff57b7f7d7aa3645eb17bd06b65a0786c92060701473774ab74ab1c9a2"
+      },
+      "geometry_prefix_0_15_sha256": "059157bc71243455f6f0fd5492e785a19b0ab2a81dcbc60acfbf16950a749be4"
+    },
+    {
+      "id": "layout088",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout088",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "0298ce1bd5cd23118a89f02473fe5c95ec3457b0bd3e164bec85ccdb426c9cc5"
+      },
+      "geometry_prefix_0_15_sha256": "ab7c721e56ce7c26b5e4c200a3dc55e58695b19a0be8aac7f6683782cc6c7056"
+    },
+    {
+      "id": "layout089",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout089",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "a54eaeb99084cdfd1f31300db160de8c18cc5d403ea30f1b877f363f8aef1ae9"
+      },
+      "geometry_prefix_0_15_sha256": "683d01f7c4ebb623368bbf215e54d39559ef3023cb69c6edef9677245ac77e28"
+    },
+    {
+      "id": "layout090",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch3/layout090",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "5515077805bf2fe227e62df17cf5ab7bcd87b4f9fe23aad21ffd27aa79163fc0"
+      },
+      "geometry_prefix_0_15_sha256": "55176a7013d5fe2851b3d774fb8e59444249379a9c89066649767f5556f2943a"
+    },
+    {
+      "id": "layout091",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout091",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "72efc1bd976b2a4eca2b7a4b0372dc1e1170148f81d98d314f7a4d3c43da6050"
+      },
+      "geometry_prefix_0_15_sha256": "60c7f6f64d91c8e6687a7269710f27f2aadf2646da5e7e7fc9dfdda132ecc93c"
+    },
+    {
+      "id": "layout092",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout092",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "61a35f47dcb6f9d6613d1efb6b0b9b89014a0e25b0dec98aea51103ff0de8705"
+      },
+      "geometry_prefix_0_15_sha256": "032985a6202a897eb426c899b3aeca9a2be0dbd8c3a69d329ea77c5620c175cd"
+    },
+    {
+      "id": "layout093",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout093",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "a077f6386d834b2d6269d6f18ab681d6bfa37f2f9978615cb8ab5d5ba4c2c53c"
+      },
+      "geometry_prefix_0_15_sha256": "c2e21507c5cf730fd8c2248370e0a577a5e55a919df86b61ab66be2bb319c6b9"
+    },
+    {
+      "id": "layout094",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout094",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "24e7eee33da89bdd7b8b5666c52b2f42db299eb49ba36e126aba1a0c7385bac0"
+      },
+      "geometry_prefix_0_15_sha256": "79c57419509ac69a9f2923bfca6938398d4a2e21845f09aab4a929abc22f4c4f"
+    },
+    {
+      "id": "layout095",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout095",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "909f395918f259b674fa1249dd1d73f39aece1b2ea3c6c75481ecce8d9312edf"
+      },
+      "geometry_prefix_0_15_sha256": "64fc7a9db855c4ffb9267880bc278257ef4b81bf68e7dd7beed1f001fd0ee492"
+    },
+    {
+      "id": "layout096",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout096",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "4263b4fd99b2ab90cd032c6aa7dab56e4bd77212b0b4dd946c21eb221cd596ae"
+      },
+      "geometry_prefix_0_15_sha256": "a4211936e1f271d295f602be918ac66ab3c3699913f720fc668af64242ff98b1"
+    },
+    {
+      "id": "layout097",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout097",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "a883ccd20c3b45853aa84eeee712c0dd34ea30846bcc92f69a85cc31675d3c75"
+      },
+      "geometry_prefix_0_15_sha256": "c5d80e0e5c86110b051b6cc5a0860b053bb88ec1b305be49c2cd22a1e394d010"
+    },
+    {
+      "id": "layout098",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch3/layout098",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "04a15a0ebb4c94146561bcb83d8b0721f0b1e63bb52b8fc96ae0b0a519902174"
+      },
+      "geometry_prefix_0_15_sha256": "911536ad35657e7e2a6092c29b09ea20f4c7f4b81edfe37abc2d292fef92263a"
+    },
+    {
+      "id": "layout099",
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout099",
+      "journal_files_sha256": {
+        "journal.sqlite3": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+        "journal.sqlite3-wal": "d0eee50e157b59a4006afb3ad9afefb0368525d07a5cebd237c102ccfbeadf18"
+      },
+      "geometry_prefix_0_15_sha256": "1d9f907a136f94aaf2a48619b210d1d0bcd3760442528b80773ec70ec6a1d265"
+    }
+  ]
+}

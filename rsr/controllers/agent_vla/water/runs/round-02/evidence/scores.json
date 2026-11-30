@@ -1,0 +1,1562 @@
+[
+  {
+    "step": 535,
+    "observation": "obs-535",
+    "sim_s": 26.750000000002554,
+    "capture": 0.46391400784849,
+    "spill": 0.027640334413922538,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-01",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.4640846271967241,
+    "capture_frames": 536,
+    "observation_frames": 536,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05961207237221666,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.46391400784849,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.027640334413922538,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -5.805698144456528e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "536"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "536"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "536"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "536"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "536"
+      }
+    },
+    "journal_sha256": "5008f12253501e0b77535136354185586f66eb9b44efbefb8c32a88afc5895d9"
+  },
+  {
+    "step": 676,
+    "observation": "obs-676",
+    "sim_s": 33.80000000000174,
+    "capture": 0.08667462890291759,
+    "spill": 0.5630438491724962,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "layout-02",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.3077973042142979,
+    "capture_frames": 677,
+    "observation_frames": 677,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": 0.02489402449324718,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": false,
+        "current": false,
+        "fluid_fraction": 0.08667462890291759,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.5630438491724962,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -4.515041518438068e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      }
+    },
+    "journal_sha256": "63ef7561c51663db142ed724a53afa7b6d5056f4022e3f0ee31a2f59723bcadc"
+  },
+  {
+    "step": 477,
+    "observation": "obs-477",
+    "sim_s": 23.8500000000021,
+    "capture": 0.4939430131376898,
+    "spill": 0.0182562702610476,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-03",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.4939430131376898,
+    "capture_frames": 478,
+    "observation_frames": 478,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05753631719147867,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.4939430131376898,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.0182562702610476,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.3181963742781022e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "478"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "478"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "478"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "478"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "478"
+      }
+    },
+    "journal_sha256": "c993f46486f2a1373b15576e63e3f8829de421c3baaf156c8c4bfbceb113a557"
+  },
+  {
+    "step": 617,
+    "observation": "obs-617",
+    "sim_s": 30.850000000003195,
+    "capture": 0.10783142808394472,
+    "spill": 0.4760279815731104,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "layout-04",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.36307797304214295,
+    "capture_frames": 618,
+    "observation_frames": 618,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": 0.023747204180796122,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": false,
+        "current": false,
+        "fluid_fraction": 0.10783142808394472,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.4760279815731104,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.009932830697835e-07,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      }
+    },
+    "journal_sha256": "352830efe8d02408cd130ae22f3fc78f01373714309c98c5480e55c79848f9b1"
+  },
+  {
+    "step": 621,
+    "observation": "obs-621",
+    "sim_s": 31.050000000003227,
+    "capture": 0.18563385087868964,
+    "spill": 0.5251663538645283,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "layout-05",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.48490018768128307,
+    "capture_frames": 622,
+    "observation_frames": 622,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -0.793722022062529,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": true,
+        "current": false,
+        "fluid_fraction": 0.18563385087868964,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.5251663538645283,
+        "stream_outside_kettle": false
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.3097966278241557e-07,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      }
+    },
+    "journal_sha256": "fd516b28313ee3ac083b6da4ba95c92cb3b55da779401df8b993a53629dd7bcf"
+  },
+  {
+    "step": 444,
+    "observation": "obs-444",
+    "sim_s": 22.200000000001843,
+    "capture": 0.6372632656543252,
+    "spill": 0.016720696126940795,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-06",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.6372632656543252,
+    "capture_frames": 445,
+    "observation_frames": 445,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05691057422659729,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.6372632656543252,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.016720696126940795,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -9.786416155233013e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      }
+    },
+    "journal_sha256": "5cce636f58e5cef2ba569b7210b4d206407d48403a0cbffb28d043e72107475b"
+  },
+  {
+    "step": 699,
+    "observation": "obs-699",
+    "sim_s": 34.95000000000069,
+    "capture": 0.490530626173008,
+    "spill": 0.19092305067394644,
+    "progress": 0.3333333333333333,
+    "success": false,
+    "episode": "layout-07",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.490530626173008,
+    "capture_frames": 700,
+    "observation_frames": 700,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": false,
+        "current": false,
+        "lift_m": 0.001626283332869849,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": true,
+        "current": false,
+        "fluid_fraction": 0.490530626173008,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.19092305067394644,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -5.983672402010143e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      }
+    },
+    "journal_sha256": "60ab46781046da284f79a8661f5bb3d1920b0e48dae54e08455863becdce38c8"
+  },
+  {
+    "step": 443,
+    "observation": "obs-443",
+    "sim_s": 22.150000000001835,
+    "capture": 0.7020986179832793,
+    "spill": 0.007677870670534039,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-08",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.7020986179832793,
+    "capture_frames": 444,
+    "observation_frames": 444,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.050500426491946526,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.7020986179832793,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.007677870670534039,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -6.154145415493417e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "444"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "444"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "444"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "444"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "444"
+      }
+    },
+    "journal_sha256": "3246a68aa6db903cc5dbc6dfd8fc76af17a8a3f224f9edf508a4f08cc5cf6211"
+  },
+  {
+    "step": 636,
+    "observation": "obs-636",
+    "sim_s": 31.800000000003344,
+    "capture": 0.6447705169766251,
+    "spill": 0.037536256611499744,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "layout-09",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.6447705169766251,
+    "capture_frames": 637,
+    "observation_frames": 637,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": false,
+        "current": false,
+        "lift_m": -8.269513251946137e-08,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.6447705169766251,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.037536256611499744,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -7.837987892056475e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      }
+    },
+    "journal_sha256": "76adb02210f4ceb1d8824ce460d1964680e5d1124e81ce26200627b4fccd1200"
+  },
+  {
+    "step": 472,
+    "observation": "obs-472",
+    "sim_s": 23.600000000002062,
+    "capture": 0.7241085139054769,
+    "spill": 0.011090257635215834,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-10",
+    "arm": "pure",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.7241085139054769,
+    "capture_frames": 473,
+    "observation_frames": 473,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05419822650108996,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.7241085139054769,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.011090257635215834,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -7.102631638389312e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "473"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "473"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "473"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "473"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "473"
+      }
+    },
+    "journal_sha256": "2afc0aced9a50f2858599ff1ebd00d0567505a34adb46cc497959310a4c2796f"
+  },
+  {
+    "step": 563,
+    "observation": "obs-563",
+    "sim_s": 28.150000000002773,
+    "capture": 0.4674970141614059,
+    "spill": 0.036853779218563386,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-01",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.4674970141614059,
+    "capture_frames": 564,
+    "observation_frames": 564,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.056053606687172186,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.4674970141614059,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.036853779218563386,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": 3.978631313295011e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "564"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "564"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "564"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "564"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "564"
+      }
+    },
+    "journal_sha256": "07eccb87441ca6b54e4fb5c33c0fe475c455c94de01e78cb2027dadf02ebf178"
+  },
+  {
+    "step": 676,
+    "observation": "obs-676",
+    "sim_s": 33.80000000000174,
+    "capture": 0.08701586759938577,
+    "spill": 0.5867599385770347,
+    "progress": 0.3333333333333333,
+    "success": false,
+    "episode": "layout-02",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.585394983791162,
+    "capture_frames": 677,
+    "observation_frames": 677,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": false,
+        "current": false,
+        "lift_m": 0.02537083187612932,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": false,
+        "current": false,
+        "fluid_fraction": 0.08701586759938577,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.5867599385770347,
+        "stream_outside_kettle": false
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -2.1282941409239697e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      }
+    },
+    "journal_sha256": "065d641810f88d3664465eff251398c3c6079e6071ab3d004e21423388204426"
+  },
+  {
+    "step": 484,
+    "observation": "obs-484",
+    "sim_s": 24.200000000002156,
+    "capture": 0.5005971677188193,
+    "spill": 0.028834669851561166,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-03",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.5005971677188193,
+    "capture_frames": 485,
+    "observation_frames": 485,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05492752436127235,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.5005971677188193,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.028834669851561166,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -3.8521530409951765e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      }
+    },
+    "journal_sha256": "9c711a7e913090194cfb04e05328027511ad92b2d2e8d3338a8728a346442324"
+  },
+  {
+    "step": 617,
+    "observation": "obs-617",
+    "sim_s": 30.850000000003195,
+    "capture": 0.346016038218734,
+    "spill": 0.2617300801910937,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "layout-04",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.43832110561337656,
+    "capture_frames": 618,
+    "observation_frames": 618,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": 0.0017603873682486837,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": true,
+        "current": false,
+        "fluid_fraction": 0.346016038218734,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.2617300801910937,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -8.165205966914613e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      }
+    },
+    "journal_sha256": "6ad045c56b128009cb1274ca29f09185e668be3ab4e80cfbbed382a8ae7c7161"
+  },
+  {
+    "step": 621,
+    "observation": "obs-621",
+    "sim_s": 31.050000000003227,
+    "capture": 0.47824603310015357,
+    "spill": 0.186316328271626,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "layout-05",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.5927316157652278,
+    "capture_frames": 622,
+    "observation_frames": 622,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": 0.0012533883574812332,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": true,
+        "current": false,
+        "fluid_fraction": 0.47824603310015357,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.186316328271626,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.7521966488853735e-07,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      }
+    },
+    "journal_sha256": "497e1a64735e3ed73c08d9ccdb32c8dfd88e08bc3c1daea51cc1ae1cf6689bb3"
+  },
+  {
+    "step": 484,
+    "observation": "obs-484",
+    "sim_s": 24.200000000002156,
+    "capture": 0.6241255758403003,
+    "spill": 0.009725302849343115,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-06",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.6242961951885344,
+    "capture_frames": 485,
+    "observation_frames": 485,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.054275315355056475,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.6241255758403003,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.009725302849343115,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -7.367130006041833e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "485"
+      }
+    },
+    "journal_sha256": "076e2c8d6378d31b2807eabfdf8a6719b706b52f8a8d90c1aeb57d23b8da27c7"
+  },
+  {
+    "step": 683,
+    "observation": "obs-683",
+    "sim_s": 34.15000000000142,
+    "capture": 0.6548370585224365,
+    "spill": 0.030540863333902064,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "layout-07",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.6548370585224365,
+    "capture_frames": 684,
+    "observation_frames": 684,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": false,
+        "current": false,
+        "lift_m": -7.509653066062327e-08,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.6548370585224365,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.030540863333902064,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -7.694369097421827e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "684"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "684"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "684"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "684"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "684"
+      }
+    },
+    "journal_sha256": "a3d67cb5f31c10718c022467b42d4934a3572e50a372eb0d9bdb173a7bd28550"
+  },
+  {
+    "step": 499,
+    "observation": "obs-499",
+    "sim_s": 24.950000000002273,
+    "capture": 0.7635215833475516,
+    "spill": 0.004094864357618154,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-08",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.7635215833475516,
+    "capture_frames": 500,
+    "observation_frames": 500,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05473273373443688,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.7635215833475516,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.004094864357618154,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.1545461453543737e-07,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "500"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "500"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "500"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "500"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "500"
+      }
+    },
+    "journal_sha256": "6a100222aa708be551a15e92f4b0a0fd4bfb378f298c029157cdd5aba95ed346"
+  },
+  {
+    "step": 636,
+    "observation": "obs-636",
+    "sim_s": 31.800000000003344,
+    "capture": 0.6135471762497867,
+    "spill": 0.16328271626002389,
+    "progress": 0.3333333333333333,
+    "success": false,
+    "episode": "layout-09",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.6135471762497867,
+    "capture_frames": 637,
+    "observation_frames": 637,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": false,
+        "current": false,
+        "lift_m": -4.22524977228278e-08,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": true,
+        "current": false,
+        "fluid_fraction": 0.6135471762497867,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.16328271626002389,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -0.01659694069119766,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      }
+    },
+    "journal_sha256": "3345f31e1680c04cd32e92483b704a40f7fb5a94c6457df319da10fadca667bc"
+  },
+  {
+    "step": 470,
+    "observation": "obs-470",
+    "sim_s": 23.500000000002046,
+    "capture": 0.7058522436444293,
+    "spill": 0.010749018938747653,
+    "progress": 1.0,
+    "success": true,
+    "episode": "layout-10",
+    "arm": "rules",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.7058522436444293,
+    "capture_frames": 471,
+    "observation_frames": 471,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05357236522107289,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.7058522436444293,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.010749018938747653,
+        "stream_outside_kettle": true
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -6.595084456328948e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "471"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "471"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "471"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "471"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "471"
+      }
+    },
+    "journal_sha256": "1eba47cc70579f77bc3ecd678e9ce8389d0eb4ab48ae59101fb2932585edfbb2"
+  }
+]

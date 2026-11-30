@@ -1,0 +1,146 @@
+[
+  {
+    "layout": "layout-01",
+    "pure_success": true,
+    "rules_success": true,
+    "pure_score": 1.0,
+    "rules_score": 1.0,
+    "score_delta": 0.0,
+    "final_capture_delta": 0.07114826821361542,
+    "final_spill_delta": -0.0027299095717454357,
+    "pour_outcome_capture_delta": 0.07114826821361542,
+    "pour_outcome_spill_delta": 0.00017061934823408968,
+    "rules_executed": []
+  },
+  {
+    "layout": "layout-02",
+    "pure_success": false,
+    "rules_success": false,
+    "pure_score": 0.6666666666666666,
+    "rules_score": 0.3333333333333333,
+    "score_delta": -0.3333333333333333,
+    "final_capture_delta": 0.3542057669339703,
+    "final_spill_delta": -0.3252004777341751,
+    "pour_outcome_capture_delta": 0.055621907524313285,
+    "pour_outcome_spill_delta": -0.04077802422794746,
+    "rules_executed": [
+      "R01",
+      "R01"
+    ]
+  },
+  {
+    "layout": "layout-03",
+    "pure_success": true,
+    "rules_success": true,
+    "pure_score": 1.0,
+    "rules_score": 1.0,
+    "score_delta": 0.0,
+    "final_capture_delta": 0.008360348063470413,
+    "final_spill_delta": -0.0030711482682136138,
+    "pour_outcome_capture_delta": 0.00801910936700223,
+    "pour_outcome_spill_delta": -0.005801057839959052,
+    "rules_executed": []
+  },
+  {
+    "layout": "layout-04",
+    "pure_success": true,
+    "rules_success": true,
+    "pure_score": 1.0,
+    "rules_score": 1.0,
+    "score_delta": 0.0,
+    "final_capture_delta": 0.06961269407950865,
+    "final_spill_delta": -0.01586759938577035,
+    "pour_outcome_capture_delta": 0.06927145538304047,
+    "pour_outcome_spill_delta": -0.016038218734004437,
+    "rules_executed": [
+      "R01",
+      "R01"
+    ]
+  },
+  {
+    "layout": "layout-05",
+    "pure_success": false,
+    "rules_success": true,
+    "pure_score": 0.6666666666666666,
+    "rules_score": 1.0,
+    "score_delta": 0.33333333333333337,
+    "final_capture_delta": 0.31189216857191604,
+    "final_spill_delta": -0.2569527384405392,
+    "pour_outcome_capture_delta": 0.25081044190411195,
+    "pour_outcome_spill_delta": -0.25797645452994367,
+    "rules_executed": [
+      "R01"
+    ]
+  },
+  {
+    "layout": "layout-06",
+    "pure_success": false,
+    "rules_success": true,
+    "pure_score": 0.6666666666666666,
+    "rules_score": 1.0,
+    "score_delta": 0.33333333333333337,
+    "final_capture_delta": -0.05135642381846106,
+    "final_spill_delta": -0.002729909571745435,
+    "pour_outcome_capture_delta": -0.05050332707729055,
+    "pour_outcome_spill_delta": -0.005801057839959051,
+    "rules_executed": [
+      "R01"
+    ]
+  },
+  {
+    "layout": "layout-07",
+    "pure_success": false,
+    "rules_success": false,
+    "pure_score": 0.0,
+    "rules_score": 0.0,
+    "score_delta": 0.0,
+    "final_capture_delta": 0.0,
+    "final_spill_delta": 0.0,
+    "pour_outcome_capture_delta": null,
+    "pour_outcome_spill_delta": null,
+    "rules_executed": []
+  },
+  {
+    "layout": "layout-08",
+    "pure_success": true,
+    "rules_success": true,
+    "pure_score": 1.0,
+    "rules_score": 1.0,
+    "score_delta": 0.0,
+    "final_capture_delta": -0.07643746800887219,
+    "final_spill_delta": 0.007677870670534039,
+    "pour_outcome_capture_delta": -0.07643746800887219,
+    "pour_outcome_spill_delta": 0.006483535232895411,
+    "rules_executed": [
+      "R01"
+    ]
+  },
+  {
+    "layout": "layout-09",
+    "pure_success": false,
+    "rules_success": false,
+    "pure_score": 0.3333333333333333,
+    "rules_score": 0.6666666666666666,
+    "score_delta": 0.3333333333333333,
+    "final_capture_delta": 0.012284593072854455,
+    "final_spill_delta": -0.06688278450776318,
+    "pour_outcome_capture_delta": 0.06671216515952905,
+    "pour_outcome_spill_delta": -0.06551782972189046,
+    "rules_executed": [
+      "R01"
+    ]
+  },
+  {
+    "layout": "layout-10",
+    "pure_success": true,
+    "rules_success": true,
+    "pure_score": 1.0,
+    "rules_score": 1.0,
+    "score_delta": 0.0,
+    "final_capture_delta": -0.024910424842177092,
+    "final_spill_delta": 0.0018768128305749867,
+    "pour_outcome_capture_delta": -0.024910424842177092,
+    "pour_outcome_spill_delta": 0.0015355741341068082,
+    "rules_executed": []
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "seed": 2026112305,
+  "count": 150,
+  "collection_arms": [
+    "active_R4_rule_plus_VLA"
+  ],
+  "active_controller": "study.rules_v04:factory",
+  "controller_sha256": "7d96f902df1e15168f4969d091e4c5f019aa5bc8cd6e98f6e87f9b0c40f2264a",
+  "profile_sha256": "015d54f027504bc60a5cc88cbdef1c3b9c62cd54cf2c26acb82731f21ff7c921",
+  "selected_no_motion_v06_ignored_for_collection": true,
+  "reset_probe": "One sealed VLA chunk with v06 no-motion critic, only for stable support and initial finger-contact qualification; never a full pure-VLA benchmark",
+  "reset_probe_max_tool_attempts": 1,
+  "actual_rollout_max_tool_attempts": 361,
+  "actual_physical_budget": 360,
+  "criterion": "Native Contact lift30mm dwell0.15s",
+  "source_fitting": [
+    "000",
+    "003",
+    "029"
+  ],
+  "heldout_excluded": "069",
+  "prepared_manifest_sha256": "7746a1aae12d00b00c7a7da13febf3f187379d2a368c09638876005d0391a46d",
+  "helpers_sha256": {
+    "collect150.py": "d3c57cf5306401bdd6bda22fe7a26c3b2844b3e66532a5dbae919cec68a886da",
+    "run_arx_heartbeat_rollout.py": "2d40a85c0178691ac76bcdc35dceaad50b13a3302d927d7cbc75e7218714daa1"
+  },
+  "http_transport_min_timeout_s": 20,
+  "native_lease_timeout_s": 30,
+  "preserve_all_new_raw_outcomes": true,
+  "time": 1795441465.6934276
+}

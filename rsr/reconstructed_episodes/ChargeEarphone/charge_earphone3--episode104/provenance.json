@@ -1,0 +1,256 @@
+{
+  "scene": "/opt/zetta-rsr/reconstructed_episodes/ChargeEarphone/charge_earphone3--episode104",
+  "source_input": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode104/input",
+  "source_episode": "charge_earphone3/episode104",
+  "lerobot_episode_index": 140,
+  "task": "ChargeEarphone",
+  "annotations": {
+    "target": [
+      159,
+      132
+    ],
+    "target_axis": [
+      [
+        148,
+        132
+      ],
+      [
+        171,
+        132
+      ]
+    ],
+    "yaw": 0,
+    "dock": {
+      "front": [
+        129,
+        89
+      ],
+      "right": [
+        31,
+        107
+      ]
+    },
+    "release_weight": 0.96
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          0.0,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          0.0,
+          false
+        ],
+        [
+          2.942528925,
+          true
+        ],
+        [
+          6.422898871,
+          false
+        ]
+      ]
+    }
+  },
+  "grasp_time_s": 2.942528925,
+  "release_time_s": 6.422898871,
+  "duration_s": 9.44393721,
+  "grasp_hand_world": [
+    [
+      0.07514048099154734,
+      0.9721405368674844,
+      -0.2220285672956494,
+      2.2942578556055566
+    ],
+    [
+      0.19019088876979384,
+      -0.23254237029509656,
+      -0.953808928374281,
+      -1.0469479607778105
+    ],
+    [
+      -0.9788673730109277,
+      0.029441851105832265,
+      -0.20236561827085933,
+      0.9657321606794944
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "release_hand_world": [
+    [
+      0.1393728113624281,
+      0.9819958462982918,
+      -0.12751226335469218,
+      2.299575230152047
+    ],
+    [
+      0.9146235862334661,
+      -0.17701104544747265,
+      -0.3634979852695583,
+      -0.9950697671332329
+    ],
+    [
+      -0.37952459071629085,
+      -0.06596398746661786,
+      -0.9228270896539269,
+      0.9116016439206956
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "target_world": [
+    [
+      0.9919539595481798,
+      0.12659913955745514,
+      0.0,
+      2.2889486269104506
+    ],
+    [
+      -0.12659913955745514,
+      0.9919539595481798,
+      0.0,
+      -1.0374877670804579
+    ],
+    [
+      0.0,
+      0.0,
+      0.9999999999999999,
+      0.825145819377899
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "charger_world": [
+    [
+      0.9961946980917451,
+      0.08715574274765808,
+      -3.3881317890172014e-21,
+      2.2684159134477335
+    ],
+    [
+      -0.08715574274765814,
+      0.9961946980917458,
+      -2.710505431213761e-20,
+      -0.8643326269244018
+    ],
+    [
+      1.1011428314305904e-20,
+      -2.710505431213761e-20,
+      1.0000000000000002,
+      0.8124458193778991
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "charger_visual_xy": [
+    2.2693808664115886,
+    -0.8450954161256731
+  ],
+  "charger_release_xy": [
+    2.270252965681477,
+    -0.8357077427788782
+  ],
+  "template": "/opt/zetta-rsr/reconstructed_episodes/ChargeEarphone/charge_earphone--episode003",
+  "fit_candidates": 229,
+  "camera_serials": {
+    "front": "218622277430",
+    "left": "315122270885",
+    "right": "230422272728"
+  },
+  "replay": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode104/replay_production1",
+  "video": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/comparisons/production1/charge_earphone3--episode104-camera-v2.mp4",
+  "video_sha256": "c2f045b40783dc71b4fa28b80ce0c58724202f5a5af924afc6d7f1b13e726078",
+  "comparison_frames": 189,
+  "comparison_fps": 20,
+  "max_sync_error_s": 0.03126490199999932,
+  "camera_alignment": {
+    "front": {
+      "count": 216,
+      "end_s": 9.427291351,
+      "max_capture_error_s": 0.008789691
+    },
+    "left": {
+      "count": 217,
+      "end_s": 9.448562252,
+      "max_capture_error_s": 0.0033298693333336793
+    },
+    "right": {
+      "count": 215,
+      "end_s": 9.445477082,
+      "max_capture_error_s": 0.003300857000000157
+    }
+  },
+  "physical_success": false,
+  "task_audit": {
+    "physics_gate": false,
+    "physics_reporting_error": "Physical replay acceptance gates failed; see physics.json",
+    "target": "earphone",
+    "duration_s": 9.450000000000001,
+    "maximum_lift_m": 0.20769816637039218,
+    "final_charger_local_position_m": [
+      0.04916803873953457,
+      -0.08767079235075381,
+      0.012042939662933572
+    ],
+    "final_charger_local_orientation_euler_xyz_deg": [
+      178.0444561764572,
+      3.470199338118927,
+      7.631300970492977
+    ],
+    "final_collider_bottom_above_table_m": -0.0021056113660171683,
+    "last_second_drift_m": 0.0,
+    "contact_pair_samples": {
+      "/PlacedRobot/Bodies/earphone / /Supports/Table": 6644,
+      "/PlacedRobot/Bodies/right_link17 / /PlacedRobot/Bodies/earphone": 3474,
+      "/PlacedRobot/Bodies/right_link18 / /PlacedRobot/Bodies/earphone": 3498,
+      "/PlacedRobot/Bodies/earphone / /PlacedRobot/Bodies/wireless_charger/inset_tray_contact": 1695
+    },
+    "final_supported_on_charger": false
+  },
+  "preloaded_phone": {
+    "first_second_drift_mm": 0.40736025150740557,
+    "final_drift_mm": 0.001415531884405973,
+    "final_center_above_table_mm": 91.76433086395286,
+    "final_tilt_from_vertical_deg": 20.82052793418066,
+    "touched_table": false,
+    "touched_charger": true,
+    "finished_upright_on_charger": true
+  },
+  "charger_refit": {
+    "source_replay": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode104/replay_production1",
+    "release_local_mm": [
+      41.666784984422094,
+      -37.29894911615487,
+      32.60862827301047
+    ],
+    "translation_local_mm": [
+      0.6667849844220891,
+      -28.298949116154873
+    ]
+  }
+}

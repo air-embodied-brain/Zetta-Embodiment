@@ -1,0 +1,35 @@
+{
+  "source_episode": "/opt/external/robo_data/archives/PutPenInBox/pen--episode161",
+  "fingertip_offset_reference_episode": "/opt/external/robo_data/archives/PutPenInBox/pen--episode000",
+  "reference_tool_local_pen_center_m": [
+    0.15062228973225836,
+    -0.015316154877777422,
+    -0.022922785960797682
+  ],
+  "rack_book_reference": "/opt/external/robo_data/simulated/PutPenInBo/pen--episode000/physical_replay",
+  "selected_close_events": [
+    {
+      "close_event_index": 0,
+      "event_time_s": 4.678117034,
+      "nearest_state_delta_ms": 2.051332,
+      "right_joint_sdk_rad": [
+        0.18520641326904297,
+        2.404630661010742,
+        1.901082992553711,
+        -0.8871212005615234,
+        0.11272621154785156,
+        0.6330585479736328
+      ],
+      "right_arm_link6_world_m": [
+        2.4036710654177837,
+        -0.8968844810201603,
+        0.9692132129854657
+      ],
+      "pen_center_before_table_projection_world_m": [
+        2.430285977951127,
+        -0.8494899089512075,
+        0.8260611475100548
+      ]
+    }
+  ]
+}

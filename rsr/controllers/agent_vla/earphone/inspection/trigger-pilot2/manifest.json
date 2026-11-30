@@ -1,0 +1,10 @@
+{
+  "workers": 1,
+  "jobs": [
+    {
+      "id": "contact-adjustment-135",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode135/trial.json",
+      "critic": "runtime.rule_v1:factory"
+    }
+  ]
+}

@@ -1,0 +1,342 @@
+{
+  "schema_version": "arx.scene_adaptation.v1",
+  "source_archive_sha256": "6cbb2017367819ee3eb7ce8d5af80dc6b49ebb20c268a75fa593e61652074f38",
+  "source_scene": "runs/pen-episode000-physical-test/body-filter-lift-lock-tracked-full-no-gripper-pads/artifacts",
+  "T_world_from_execution": [
+    [
+      0.13817867853094112,
+      -0.9904073163566911,
+      -2.2507337693364787e-05,
+      2.3887173984288985
+    ],
+    [
+      0.9904072963312474,
+      0.13817868026470714,
+      -0.0001992338641965548,
+      0.19291645975799235
+    ],
+    [
+      0.0002004327109850245,
+      5.238440600793161e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "lift_change": {
+    "delta_m": 0.3,
+    "source_position_m": 0.17731555938720703,
+    "reset_position_m": 0.47731555938720704,
+    "already_applied": true
+  },
+  "floor_surface_z_m": 0.0171758446842432,
+  "table_surface_z_m": 0.8124458193778992,
+  "placement": "original non-chair side; same heading as close-computer",
+  "lighting_intensity_scale_from_original": 0.5,
+  "yaw_degrees": 82.05753209422488,
+  "removed_chairs": [],
+  "wheel_floor_gaps_m": [
+    -1.3877787807814457e-17,
+    0.0,
+    0.0
+  ],
+  "objects": {
+    "pen": {
+      "world_pose": {
+        "position_m": [
+          2.175051426050641,
+          -0.3835720224554092,
+          0.8168419262483081
+        ],
+        "quaternion_wxyz": [
+          0.5227397604621894,
+          -0.476186844897669,
+          -0.5226176406875466,
+          -0.47629826077839
+        ]
+      },
+      "table_gap_m": 0.0
+    },
+    "book": {
+      "world_pose": {
+        "position_m": [
+          2.3969218521977607,
+          -0.36399631571908675,
+          0.8152752308931271
+        ],
+        "quaternion_wxyz": [
+          0.07940618283686006,
+          8.5416712419473e-09,
+          3.170000076450112e-08,
+          0.9968423436668798
+        ]
+      },
+      "table_gap_m": 0.0
+    },
+    "pen_rack": {
+      "world_pose": {
+        "position_m": [
+          2.3293258890446324,
+          -0.5238284965238891,
+          0.8599989345611115
+        ],
+        "quaternion_wxyz": [
+          0.053344505676859354,
+          -3.5229418442844633e-07,
+          -6.147053095234449e-09,
+          0.9985761682084984
+        ]
+      },
+      "table_gap_m": -1.1102230246251565e-16
+    }
+  },
+  "physics": "source fixed-base robot, original native object dynamics/contact shapes; room desktop/floor static, room background visual-only",
+  "lift_control": {
+    "joint_lift": {
+      "mode": "position_drive_plus_constant_effort",
+      "position_m": 0.47731555938720704,
+      "effort_N": 436.15590230083495,
+      "lifted_mass_kg": 44.46033751964569
+    }
+  },
+  "fluid_moved_with_kettle": false,
+  "source_table_removed": true,
+  "source_table_tilt_removed": true,
+  "support_material": "source task tabletop contact material retained on replacement desktop/floor",
+  "validation_tolerances": {
+    "angular_joint_drift_rad": 0.03,
+    "linear_joint_drift_m": 0.03,
+    "object_root_drift_m": 0.02,
+    "source": "room static hold tolerances"
+  },
+  "lift_arm_visuals": {
+    "asset": "packages/lift_arm_visuals/appearance.usda",
+    "sha256": "14afb419108da72f5aaaf9637ee93e6bde74519b6785393ebc79ae17c65ad183"
+  },
+  "rack_pen_layout": {
+    "pen_rack_1": {
+      "world_pose": {
+        "position_m": [
+          2.131348327360645,
+          -0.7689490068168291,
+          0.9077438281822565
+        ],
+        "quaternion_wxyz": [
+          0.9967136715571024,
+          -0.0032546960302146464,
+          -0.06096078143461126,
+          -0.05324515951514368
+        ]
+      },
+      "rack_local_position_m": [
+        -0.08135931631304223,
+        0.014313398282344021,
+        0.04774443435257394
+      ],
+      "initial_table_clearance_m": 0.02
+    },
+    "pen_rack_2": {
+      "world_pose": {
+        "position_m": [
+          2.1453462781623247,
+          -0.7691885341717825,
+          0.9077438281822566
+        ],
+        "quaternion_wxyz": [
+          0.9967136715571024,
+          -0.0032546960302146464,
+          -0.06096078143461126,
+          -0.05324515951514368
+        ]
+      },
+      "rack_local_position_m": [
+        -0.06741551320273405,
+        0.015566536271761026,
+        0.04774445582193529
+      ],
+      "initial_table_clearance_m": 0.02
+    }
+  },
+  "target_pen_position_source": "recorded gripper close and observed pen axis",
+  "target_pen_fingertip_offset_reference": "/opt/external/robo_data/archives/PutPenInBox/pen--episode000",
+  "table_right_world_axis": [
+    -0.9904073169803661,
+    0.13817867589375515,
+    6.051922733547354e-18
+  ],
+  "table_robotward_world_axis": [
+    0.13817867856594024,
+    0.9904073166075511,
+    1.1956612295535405e-18
+  ],
+  "rack_world_delta_m": [
+    0.1833589791111535,
+    -0.021371444587690806,
+    -1.1213421813444039e-16
+  ],
+  "excluded_objects": [
+    "pen placed on the book in the source episode"
+  ],
+  "source_episode": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/inputs/pen--episode132",
+  "initial_rack_pen_count": 2,
+  "target_pen_close_events": [
+    {
+      "sample_time_s": 4.378823403,
+      "source": "observed jaw feedback threshold and RGB shaft",
+      "tool_center_world_m": [
+        2.3646244790937456,
+        -0.9281449333498974,
+        0.8203679996860838
+      ],
+      "visual_center_xy_m": [
+        2.3514718406789674,
+        -0.9333664702894576
+      ],
+      "visual_pixels": [
+        [
+          419,
+          301
+        ],
+        [
+          489,
+          418
+        ]
+      ],
+      "release_time_s": 7.035027118
+    }
+  ],
+  "target_pen_positions_world_m": [
+    [
+      2.3649936027753578,
+      -0.9321065938937859,
+      0.8168461149399859
+    ]
+  ],
+  "placement_method": "Episode-specific furniture and loose pens, with the accepted rack-pen layout transformed with the rack.",
+  "placement_evidence": {
+    "source_episode": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/inputs/pen--episode132",
+    "pen_rack": {
+      "world_pose": {
+        "position_m": [
+          2.2107196259722106,
+          -0.7918485484642125,
+          0.8599991421750319
+        ],
+        "quaternion_wxyz": [
+          0.9985761663194539,
+          1.9138596572635756e-06,
+          8.366941108960791e-07,
+          -0.0533445409988626
+        ]
+      }
+    },
+    "book": {
+      "world_pose": {
+        "position_m": [
+          2.1431230878908765,
+          -0.9516804213676808,
+          0.8152759051999492
+        ],
+        "quaternion_wxyz": [
+          0.9968423504951959,
+          1.981506069586817e-06,
+          6.588857750997673e-07,
+          -0.0794060970886523
+        ]
+      }
+    },
+    "loose_pens": [
+      {
+        "world_pose": {
+          "position_m": [
+            2.364993602775358,
+            -0.932106593893786,
+            0.8168461149399859
+          ],
+          "quaternion_wxyz": [
+            0.47624164525359924,
+            0.5226798898683622,
+            -0.4762434439213654,
+            0.5226775393828007
+          ]
+        }
+      }
+    ],
+    "book_clearance_m": [
+      -0.005698283359278278,
+      -0.035540348087680806
+    ],
+    "lift_correction_m": 0.0,
+    "rack_landmark_rms_px": 6.713918781019096,
+    "book_landmark_rms_px": 4.937452054274472,
+    "table_depth_offset_m": -0.028,
+    "measured_grasp": {
+      "sample_time_s": 4.378823403,
+      "source": "observed jaw feedback threshold and RGB shaft",
+      "tool_center_world_m": [
+        2.3646244790937456,
+        -0.9281449333498974,
+        0.8203679996860838
+      ],
+      "visual_center_xy_m": [
+        2.3514718406789674,
+        -0.9333664702894576
+      ],
+      "visual_pixels": [
+        [
+          419,
+          301
+        ],
+        [
+          489,
+          418
+        ]
+      ],
+      "release_time_s": 7.035027118
+    },
+    "rack_release_adjust_local_m": [
+      -0.013475098111762071,
+      -0.019,
+      0.0
+    ],
+    "rack_pen_count": 2,
+    "release_point_world_m": [
+      2.2008425804545704,
+      -0.7526242273567384,
+      1.0302072439921814
+    ],
+    "fit_evidence": "head RGB annotations at LeRobot frame 3, accepted table calibration and measured wrist FK; no raw depth for these runs"
+  },
+  "source_placement": "opposite/chair side; yaw +180 degrees relative to close-computer",
+  "T_new_world_from_source_world": [
+    [
+      -0.9999999999999994,
+      -6.076436944065687e-17,
+      5.751091354009997e-18,
+      4.540045239187906
+    ],
+    [
+      5.256137791825372e-17,
+      -0.9999999999999997,
+      -2.050305440365622e-18,
+      -1.3156767290242677
+    ],
+    [
+      5.828653669331665e-18,
+      -2.020438316484315e-18,
+      1.0,
+      -2.7755575615628914e-17
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "task": "ChargeEarphone",
+  "episode": "charge_earphone--episode003",
+  "scene": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode003/scene_charger_v7_phone160_case55",
+  "source_scene": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode003/scene_charger_v7_phone160_case50",
+  "dimensions_mm": {
+    "earphone": {
+      "body_width_without_loop": 54.999999701976776
+    },
+    "spare_earphone": {
+      "body_width_without_loop": 54.999999701976776
+    },
+    "docked_phone": {
+      "body_length": 159.9999964237213
+    }
+  },
+  "pose_refit": {
+    "three_view_checks": {
+      "front": {
+        "frame_index": 0,
+        "status": "cropped_or_outside"
+      },
+      "left": {
+        "frame_index": 0,
+        "status": "behind_view"
+      },
+      "right": {
+        "frame_index": 0,
+        "status": "matched",
+        "center_residual_px": [
+          7.121143022486365,
+          -2.820420160495587
+        ],
+        "iou": 0.7039785937499161
+      }
+    },
+    "grasp_time_s": 6.604266071,
+    "release_time_s": 11.568634427,
+    "original_release_center_charger_mm": [
+      36.84138964102024,
+      -1.1614506881945097,
+      54.501495181408345
+    ],
+    "decision": "retained existing grasp-aligned center",
+    "pose_updates": {}
+  },
+  "preloaded_phone_support": {
+    "translation_charger_yz_mm": [
+      1.0730848000824986,
+      2.7954814781840502
+    ],
+    "gap_before_mm": {
+      "bottom_gap": 0.24999999999990308,
+      "back_gap": 0.20000000000001267,
+      "lip_gap": 0.4999999999999727
+    },
+    "gap_after_mm": {
+      "bottom_gap": 0.2499999999998337,
+      "back_gap": 0.20000000000009246,
+      "lip_gap": 0.5143568550399422
+    }
+  },
+  "scene_sha256": "4e29243f7b37641a5accc296205a85aed2e24ddcc2e0aa799108be2cfc150895",
+  "case_pose_adjustment_mm": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

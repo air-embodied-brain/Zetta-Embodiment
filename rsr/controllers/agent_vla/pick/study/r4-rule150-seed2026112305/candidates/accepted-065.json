@@ -1,0 +1,60 @@
+{
+  "id": 65,
+  "draw": 0,
+  "source": "pick--episode000",
+  "source_path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode000",
+  "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-065-draw-00/trial.json",
+  "sample_weights": [
+    0.7009912537886728,
+    0.2975616011854798,
+    0.0014471450258474032
+  ],
+  "pose": {
+    "position": [
+      2.8023748857417634,
+      1.0655154371359254,
+      0.839063
+    ],
+    "quaternion_wxyz": [
+      -0.3295363933426574,
+      0,
+      0,
+      0.944142873437444
+    ]
+  },
+  "environment_seed": 2026112370,
+  "inference_seed": 2026112370,
+  "dependencies": {
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "resolved_assets": [
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode000/episode_000000/foam_cream.png",
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode000/episode_000000/foam_ochre.png"
+    ],
+    "unresolved": [],
+    "preserved_robot_tray_matrices": true,
+    "stage_metadata_preserved": true
+  },
+  "accepted": true,
+  "accepted_pose": {
+    "position_m": [
+      2.802375078201294,
+      1.0655152797698975,
+      0.8385629653930664
+    ],
+    "quaternion_wxyz": [
+      -0.32953654527484844,
+      -1.0573330009875642e-07,
+      -4.1892044606696775e-08,
+      0.9441428204081759
+    ]
+  },
+  "validation": {
+    "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/probes/reset-065-draw-00-a00",
+    "drift10_15_m": 0.0,
+    "authored_z_difference_m": 0.000500034606933597,
+    "initial_finger_contacts": false,
+    "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc"
+  },
+  "execution_lock_sha256": "1c39e4c79ac1518874ad3bad3dbb9015482ad3398f9efe3427f0104565a5b2f5",
+  "scene_sha256": "0539f26bb344525a24cc70be28dbdd68b9cf3ce37f757a82c62c3a185a08ac4d"
+}

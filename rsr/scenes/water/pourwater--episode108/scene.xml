@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="LIFT_water_episode001_provenance">
+  <compiler angle="radian" />
+  <custom>
+    <text name="authority" data="scene.usd; this MJCF is hierarchy provenance, not a certified alternative simulator" />
+  </custom>
+  <worldbody>
+    <body name="base_link">
+      <body name="wheel_1" pos="-0.182349 0.315838 0.03" euler="0 0 0">
+        <joint name="joint_wheel1" type="hinge" axis="-0.5 0.866025 0.0" />
+      </body>
+      <body name="wheel_2" pos="-0.182349 -0.315838 0.03" euler="0 0 0">
+        <joint name="joint_wheel2" type="hinge" axis="-0.5 -0.866025 0.0" />
+      </body>
+      <body name="wheel_3" pos="0.364699 0.0 0.03" euler="0 0 0">
+        <joint name="joint_wheel3" type="hinge" axis="1.0 0.0 -0.0" />
+      </body>
+      <body name="lift_1" pos="0.022199 0.07 0.233" euler="0 0 0">
+        <joint name="joint_lift" type="slide" axis="0.0 0.0 1.0" limited="true" range="0.0 0.86" />
+        <body name="h_base_link" pos="-0.258786 -0.07000 0.220008" euler="0 3.1415926 0">
+          <body name="h_link1_1" pos="0.0 0.0 -0.046" euler="0 0 0">
+            <joint name="joint_h_1" type="hinge" axis="0.0 -0.0 1.0" />
+            <body name="h_link2_1" pos="0.0 0.025 -0.047" euler="0 0 0">
+              <joint name="joint_h_2" type="hinge" axis="-0.0 -1.0 0.0" />
+            </body>
+          </body>
+        </body>
+        <body name="left_arm_base_link" pos="-0.193501 -0.32000 0.083998" euler="0 3.1415926 0">
+          <body name="left_arm_link1" pos="0.0 0.0 -0.0565" euler="0 0 0.0872664626">
+            <joint name="left_arm_joint1" type="hinge" axis="-0.0 -0.0 1.0" />
+            <body name="left_arm_link2" pos="0.022299 0.025403 -0.047" euler="0 0 0">
+              <joint name="left_arm_joint2" type="hinge" axis="0.087156 0.996195 0.0" />
+              <body name="left_arm_link3" pos="-0.262996 0.023009 0.0" euler="0 0 0">
+                <joint name="left_arm_joint3" type="hinge" axis="0.087156 0.996195 0.0" />
+                <body name="left_arm_link4" pos="0.244067 -0.021403 -0.06" euler="0 0 0">
+                  <joint name="left_arm_joint4" type="hinge" axis="0.087156 0.996195 0.0" />
+                  <body name="left_arm_link5" pos="0.067612 -0.033219 -0.0845" euler="0 0 0">
+                    <joint name="left_arm_joint5" type="hinge" axis="0.0 0.0 -1.0" />
+                    <body name="left_arm_link6" pos="0.02884 -0.002523 0.0845" euler="0 0 0">
+                      <joint name="left_arm_joint6" type="hinge" axis="-0.996195 0.087156 0.0" />
+                      <body name="left_arm_left_catch" pos="0.067534 -0.091232 -0.005" euler="0 0 0">
+                        <joint name="left_catch_joint1" type="slide" axis="0.087156 0.996195 0.0" limited="true" range="-0.0445 0.0" />
+                      </body>
+                      <body name="left_arm_right_catch" pos="0.08235 0.078122 -0.005" euler="0 0 0">
+                        <joint name="left_catch_joint2" type="slide" axis="0.087156 0.996195 0.0" limited="true" range="0.0 0.0445" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="right_arm_base_link" pos="-0.193501 0.18000 0.083998" euler="0 3.1415926 0">
+          <body name="right_arm_link1" pos="0.0 0.0 -0.0565" euler="0 0 0.0872664626">
+            <joint name="right_arm_joint1" type="hinge" axis="-0.0 -0.0 1.0" />
+            <body name="right_arm_link2" pos="0.022299 0.025403 -0.047" euler="0 0 0">
+              <joint name="right_arm_joint2" type="hinge" axis="0.087156 0.996195 0.0" />
+              <body name="right_arm_link3" pos="-0.262996 0.023009 0.0" euler="0 0 0">
+                <joint name="right_arm_joint3" type="hinge" axis="0.087156 0.996195 0.0" />
+                <body name="right_arm_link4" pos="0.244067 -0.021403 -0.06" euler="0 0 0">
+                  <joint name="right_arm_joint4" type="hinge" axis="0.087156 0.996195 0.0" />
+                  <body name="right_arm_link5" pos="0.067612 -0.033219 -0.0845" euler="0 0 0">
+                    <joint name="right_arm_joint5" type="hinge" axis="0.0 0.0 -1.0" />
+                    <body name="right_arm_link6" pos="0.02884 -0.002523 0.0845" euler="0 0 0">
+                      <joint name="right_arm_joint6" type="hinge" axis="-0.996195 0.087156 0.0" />
+                      <body name="right_arm_left_catch" pos="0.067534 -0.091232 -0.005" euler="0 0 0">
+                        <joint name="right_catch_joint1" type="slide" axis="0.087156 0.996195 0.0" limited="true" range="-0.0445 0.0" />
+                      </body>
+                      <body name="right_arm_right_catch" pos="0.08235 0.078122 -0.005" euler="0 0 0">
+                        <joint name="right_catch_joint2" type="slide" axis="0.087156 0.996195 0.0" limited="true" range="0.0 0.0445" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+</mujoco>

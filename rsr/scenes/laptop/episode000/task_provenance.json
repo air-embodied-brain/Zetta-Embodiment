@@ -1,0 +1,113 @@
+{
+  "producer_task_id": 9,
+  "start_state_source": "native source reset with joint_lift increased by +0.40 m; arm-relative state unchanged",
+  "robot_initial_joint_positions": {
+    "left_joint1": 0.01926422119140625,
+    "left_joint2": 0.02460479736328125,
+    "left_joint3": 0.01964569091796875,
+    "left_joint4": -0.02079010009765625,
+    "left_joint5": 0.01125335693359375,
+    "left_joint6": -0.01049041748046875,
+    "left_joint7": -0.00017654418945312498,
+    "left_joint8": 0.00017654418945312498,
+    "right_joint11": 0.037575721740722656,
+    "right_joint12": -0.11768531799316406,
+    "right_joint13": 0.09975624084472656,
+    "right_joint14": -0.21839427947998047,
+    "right_joint15": -0.044442176818847656,
+    "right_joint16": 0.10471534729003906,
+    "right_joint17": -0.042703972673416135,
+    "right_joint18": 0.042703972673416135,
+    "joint_h_1": -0.00324249267578125,
+    "joint_h_2": 0.6219959259033203,
+    "joint_lift": 0.5884303319902542
+  },
+  "state_dim": 17,
+  "action_dim": 16,
+  "action_semantic": "absolute_eef_training_frames",
+  "action_frame_status": "native arm bases/link6 EulerXYZ; learned-policy frame transfer unvalidated",
+  "success_evaluation": {
+    "evaluator": "lid_opening_threshold",
+    "threshold_rad": 0.15,
+    "native_isaac_joint_sign": "opening = -USD lid_hinge qpos",
+    "room_task_success_tested": false
+  },
+  "failure_evaluation": {
+    "nonfinite_state": true,
+    "max_steps": 600
+  },
+  "timing": {
+    "action_hz": 20,
+    "physics_steps_per_action": 15,
+    "physics_dt_s": 0.0033333333333333335,
+    "status": "adapter configuration; not measured replay sampling cadence"
+  },
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "96b76be0c943514cbce99cab5c638af7bdf581c67b24d1be63a4973cf5ba7c65",
+  "calibration_version": 1,
+  "camera_extrinsics": "unmodified transferred baseline v1, not independently measured for episode009",
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_total_opening_m": 0.089,
+  "maximum_per_catch_m": 0.0445,
+  "lift_height_change_m": 0.4,
+  "producer_task_schema_version": "zetta_arx_task_v1",
+  "producer_execution_steps": 200,
+  "producer_max_steps": 600,
+  "producer_start_state": [
+    0.09734826740663122,
+    0.0015500235835071152,
+    -0.1701112503776686,
+    0.01223226240043944,
+    0.022478355129941674,
+    0.0952917614015586,
+    0.00017654418945312498,
+    0.1001615160911512,
+    0.005052798554723126,
+    -0.16687622769487154,
+    -0.13575570886715901,
+    -0.2251475823076865,
+    0.17222148070337986,
+    0.042703972673416135,
+    -0.00324249267578125,
+    0.6219959259033203,
+    0.5884303319902542
+  ],
+  "producer_success_evaluation": {
+    "evaluator": "lid_opening_threshold",
+    "threshold_rad": 0.15,
+    "native_isaac_joint_sign": "opening = -USD lid_hinge qpos",
+    "room_task_success_tested": false
+  },
+  "success_criterion_adaptation": {
+    "status": "adapted",
+    "source_evaluator": "lid_opening_threshold"
+  },
+  "producer_failure_evaluation": {
+    "nonfinite_state": true,
+    "max_steps": 600
+  }
+}

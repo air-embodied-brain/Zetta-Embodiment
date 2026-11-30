@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "stage1_success": true,
+  "task_success": true,
+  "stage_progress": 1,
+  "total_stages": 1,
+  "final_evaluation": {
+    "criteria": {
+      "completed_stages": 1,
+      "objects": {
+        "eraser": {
+          "height_m": 0.882009744644165,
+          "lift_m": 0.05000324603754569,
+          "lifted": true,
+          "max_lift_m": 0.05000324603754569
+        }
+      },
+      "total_stages": 1
+    },
+    "failure": false,
+    "finger_contacts": [
+      true,
+      true
+    ],
+    "hold_steps": 0,
+    "lift": 0.05000324603754569,
+    "progress": 1.0,
+    "reason": "success",
+    "success": true,
+    "target_height": 0.882009744644165
+  },
+  "max_lift_m": 0.05000324603754569,
+  "physical_steps": 297,
+  "requests": 6,
+  "executed_adjustments": 6,
+  "rejected_before_motion": 0,
+  "fresh_begins": 7,
+  "reset_drift_first6_m": 0.0,
+  "initial_geometry": {
+    "position_m": [
+      2.8474833965301514,
+      1.0807850360870361,
+      0.8314642906188965
+    ],
+    "quaternion_wxyz": [
+      -0.3356858488851223,
+      -7.932612393618324e-09,
+      -9.444103694812385e-09,
+      0.9419739969119502
+    ]
+  },
+  "videos_sha256": {
+    "front_rgb.mp4": "5df7f939a577b5bfa29fb226f1a72dd71393371431b5ee47e3a4a7abb7d39ab0",
+    "left_rgb.mp4": "b4f89f18ef7447c7095d7d0537a5c7970eaeab03ad3331de16aa00e65da7a51f",
+    "right_rgb.mp4": "b86cc0ea927aa1771384eab1a91c41d339039b7b0d0621aa9aaf7ab5f6929c04",
+    "three_view.mp4": "1b4fbce4d3f4160cb76c80b1071634e0a30cf89b9106d67474f84132a1d1f423",
+    "external_side_front.mp4": "032aa6efaf78dc9b808febb7835e7784db3970cb2d8e05927c89eee2c5f1c2c7"
+  },
+  "journal_sha256": "cd9da523b115c67b72c8b16831acc2ce4035c92932d74c7a3c285a1ecdf33563",
+  "output": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/rollouts/episode-096-a00",
+  "id": 96,
+  "source": "pick--episode003",
+  "draw": 0,
+  "seed": 2026112401,
+  "accepted_layout": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/accepted-096.json",
+  "controller": "study.rules_v04:factory",
+  "controller_sha256": "7d96f902df1e15168f4969d091e4c5f019aa5bc8cd6e98f6e87f9b0c40f2264a"
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "zetta_arx_task_v1",
+  "task_id": 0,
+  "name": "DumpTrash",
+  "display_name": "DumpTrash",
+  "instruction": "Pick up the rubbish from the table and put it in the trash bin.",
+  "execution_steps": 30,
+  "max_steps": 880,
+  "control": {
+    "lock_left_arm": false,
+    "lock_right_arm": false,
+    "lock_right_gripper": false,
+    "zero_left_model_state": false,
+    "zero_right_model_state": false,
+    "model_left_gripper": null,
+    "model_right_gripper": null,
+    "arm_filter_alpha": 0.35,
+    "gripper_filter_alpha": 0.35,
+    "max_joint_delta": 100.0,
+    "max_gripper_delta": 100.0,
+    "max_gripper_step": 0.16,
+    "gripper_command_offsets": [
+      0,
+      0
+    ]
+  },
+  "starting_scenes": {
+    "selection": "explicit",
+    "default_scene_id": "rubbish_2--episode004",
+    "allowed_scene_ids": [
+      "rubbish_2--episode004"
+    ]
+  },
+  "start_state": [
+    0.034905433654785156,
+    -0.00057220458984375,
+    0.061608314514160156,
+    -0.13485145568847656,
+    0.09060001373291016,
+    -0.2691307067871094,
+    -3.331517486759786,
+    -0.00133514404296875,
+    -0.01506805419921875,
+    0.01239776611328125,
+    -0.052834510803222656,
+    0.00247955322265625,
+    0.00057220458984375,
+    -3.331777068336358
+  ],
+  "success": {
+    "evaluator": "unscored",
+    "parameters": {}
+  },
+  "failure": {
+    "evaluator": "nonfinite_state",
+    "parameters": {}
+  }
+}

@@ -1,0 +1,1257 @@
+{
+  "pure": [
+    {
+      "id": "accepted00",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted00",
+      "onset": 70,
+      "first_touch": 78,
+      "first_closing": 70,
+      "pre_step": 69,
+      "pre_delta_mm": [
+        -64.91828237899134,
+        -34.37402728064587,
+        156.00972989845286
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 48.81555519010905,
+      "last_step": 259,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.797764301300049,
+          1.0571544170379639,
+          0.8222221732139587
+        ],
+        "quaternion_wxyz": [
+          -0.33588495554949793,
+          -3.6379784377749428e-12,
+          5.936583954611258e-12,
+          0.9419030186996493
+        ]
+      },
+      "reset_drift_mm": 0.77331067050424
+    },
+    {
+      "id": "accepted01",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted01",
+      "onset": 87,
+      "first_touch": 87,
+      "first_closing": 95,
+      "pre_step": 86,
+      "pre_delta_mm": [
+        -52.013164477187956,
+        -53.64600014085097,
+        32.035108602523785
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 47.68320086889788,
+      "last_step": 119,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.793868064880371,
+          1.0629521608352661,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.33956464856135904,
+          1.1823429943858955e-11,
+          1.2082778016545765e-11,
+          0.9405827180250553
+        ]
+      },
+      "reset_drift_mm": 0.7732510566711426
+    },
+    {
+      "id": "accepted02",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted02",
+      "onset": 91,
+      "first_touch": 91,
+      "first_closing": 103,
+      "pre_step": 90,
+      "pre_delta_mm": [
+        -58.96330649733006,
+        -54.6253734029647,
+        43.5174367790222
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 51.37859523622268,
+      "last_step": 125,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.801236629486084,
+          1.081491231918335,
+          0.8390362858772278
+        ],
+        "quaternion_wxyz": [
+          -0.33769117157097744,
+          7.275957337634578e-12,
+          5.758948654446119e-12,
+          0.9412569641936365
+        ]
+      },
+      "reset_drift_mm": 0.47326117979179483
+    },
+    {
+      "id": "accepted03",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted03",
+      "onset": 93,
+      "first_touch": 95,
+      "first_closing": 93,
+      "pre_step": 92,
+      "pre_delta_mm": [
+        -56.12790759287067,
+        -50.708682492572876,
+        29.50340131568907
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 52.28648332494335,
+      "last_step": 116,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.804593086242676,
+          1.0667061805725098,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.3328294286933193,
+          9.094946660117705e-13,
+          1.833200186179974e-12,
+          0.942987047310661
+        ]
+      },
+      "reset_drift_mm": 0.7733106980692052
+    },
+    {
+      "id": "accepted04",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted04",
+      "onset": 71,
+      "first_touch": 71,
+      "first_closing": 93,
+      "pre_step": 70,
+      "pre_delta_mm": [
+        -65.05656732394982,
+        -46.41521167235996,
+        80.00620821762084
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 47.130447756681846,
+      "last_step": 116,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.801206588745117,
+          1.0589381456375122,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.3338220359351889,
+          -3.6379785167048565e-12,
+          -1.869793059904069e-11,
+          0.9426361166028414
+        ]
+      },
+      "reset_drift_mm": 0.7732512036956127
+    },
+    {
+      "id": "accepted05",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted05",
+      "onset": 69,
+      "first_touch": 69,
+      "first_closing": 99,
+      "pre_step": 68,
+      "pre_delta_mm": [
+        -66.4209061590837,
+        -36.456727272594414,
+        89.03473237800597
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 55.66621126054861,
+      "last_step": 121,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.8074214458465576,
+          1.0643409490585327,
+          0.8390362858772278
+        ],
+        "quaternion_wxyz": [
+          -0.33047068260403367,
+          -6.366462597415956e-12,
+          6.814104498796766e-12,
+          0.9438162575094923
+        ]
+      },
+      "reset_drift_mm": 0.4732609395716555
+    },
+    {
+      "id": "accepted06",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted06",
+      "onset": 81,
+      "first_touch": 81,
+      "first_closing": 101,
+      "pre_step": 80,
+      "pre_delta_mm": [
+        -54.42345732046405,
+        -40.0356050452968,
+        82.47559884834288
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.31252371711376625,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.791581153869629,
+          1.0661942958831787,
+          0.8216137886047363
+        ],
+        "quaternion_wxyz": [
+          -0.3620285602294536,
+          0.0012213712867941223,
+          -0.003325658215474392,
+          0.9321602704620072
+        ]
+      },
+      "reset_drift_mm": 0.00036256089987148164
+    },
+    {
+      "id": "accepted07",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted07",
+      "onset": 70,
+      "first_touch": 79,
+      "first_closing": 70,
+      "pre_step": 69,
+      "pre_delta_mm": [
+        -57.866694816262054,
+        -46.853220692478104,
+        160.50722817230235
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.005983973620726779,
+      "last_step": 360,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.7972028255462646,
+          1.0593791007995605,
+          0.8214490413665771
+        ],
+        "quaternion_wxyz": [
+          -0.3665438271784912,
+          1.8746549012392133e-06,
+          6.030128525740848e-07,
+          0.9304007860881601
+        ]
+      },
+      "reset_drift_mm": 0.001401659967458826
+    },
+    {
+      "id": "accepted08",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure-recovery/accepted08",
+      "onset": 82,
+      "first_touch": 82,
+      "first_closing": 103,
+      "pre_step": 81,
+      "pre_delta_mm": [
+        -68.6073244097698,
+        -45.49890465416095,
+        86.53854945945739
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 44.169202272908215,
+      "last_step": 126,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.7973737716674805,
+          1.0595682859420776,
+          0.821452260017395
+        ],
+        "quaternion_wxyz": [
+          -0.3552226004061612,
+          2.800492284774617e-05,
+          -7.081387931673999e-05,
+          0.9347817383548973
+        ]
+      },
+      "reset_drift_mm": 0.007618443631777017
+    },
+    {
+      "id": "accepted09",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-pure/accepted09",
+      "onset": 99,
+      "first_touch": 111,
+      "first_closing": 99,
+      "pre_step": 98,
+      "pre_delta_mm": [
+        -63.4641688446278,
+        -49.78883802350609,
+        32.81598905372618
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 45.132948625164815,
+      "last_step": 123,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [],
+      "initial_geometry": {
+        "position_m": [
+          2.8179659843444824,
+          1.0608153343200684,
+          0.8313114643096924
+        ],
+        "quaternion_wxyz": [
+          -0.32246203025444525,
+          -0.0026890072441635073,
+          -0.001136036624749125,
+          0.9465778983818549
+        ]
+      },
+      "reset_drift_mm": 0.4463028517783881
+    }
+  ],
+  "rule": [
+    {
+      "id": "accepted00",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted00",
+      "onset": 103,
+      "first_touch": 107,
+      "first_closing": 103,
+      "pre_step": 102,
+      "pre_delta_mm": [
+        -61.47741428337028,
+        -42.8373176287451,
+        92.04902867126464
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 48.27438275499585,
+      "last_step": 273,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 76,
+          "after": 102,
+          "error_mm": [
+            8.668553134899026,
+            0.46816312190866427
+          ],
+          "executed_steps": 26,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-102"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-132"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-162"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-192"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-222"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-252"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.797764301300049,
+          1.0571544170379639,
+          0.8222221732139587
+        ],
+        "quaternion_wxyz": [
+          -0.33588495554949793,
+          -3.6379784377749428e-12,
+          5.936583954611258e-12,
+          0.9419030186996493
+        ]
+      },
+      "reset_drift_mm": 0.77331067050424
+    },
+    {
+      "id": "accepted01",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted01",
+      "onset": 127,
+      "first_touch": 175,
+      "first_closing": 127,
+      "pre_step": 126,
+      "pre_delta_mm": [
+        -55.43042635438855,
+        -41.48943138186789,
+        43.24620584297178
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 50.116560399505516,
+      "last_step": 211,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 74,
+          "after": 101,
+          "error_mm": [
+            14.381308697150976,
+            4.1884564364677965
+          ],
+          "executed_steps": 27,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 132,
+          "after": 157,
+          "error_mm": [
+            8.128347443232114,
+            0.2955495766948061
+          ],
+          "executed_steps": 25,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        },
+        {
+          "before": 161,
+          "after": 187,
+          "error_mm": [
+            9.70797846692332,
+            2.076820971928716
+          ],
+          "executed_steps": 26,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-101"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-131"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-157"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-187"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.793868064880371,
+          1.0629521608352661,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.33956464856135904,
+          1.1823429943858955e-11,
+          1.2082778016545765e-11,
+          0.9405827180250553
+        ]
+      },
+      "reset_drift_mm": 0.7732510566711426
+    },
+    {
+      "id": "accepted02",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted02",
+      "onset": 152,
+      "first_touch": 173,
+      "first_closing": 152,
+      "pre_step": 151,
+      "pre_delta_mm": [
+        -57.34801539583767,
+        -40.568596542777115,
+        54.30772522735594
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 51.94979233354091,
+      "last_step": 203,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 77,
+          "after": 103,
+          "error_mm": [
+            9.279763755244257,
+            0.353900114672083
+          ],
+          "executed_steps": 26,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 106,
+          "after": 132,
+          "error_mm": [
+            8.968110020221232,
+            0.7248672689021208
+          ],
+          "executed_steps": 26,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 163,
+          "after": 188,
+          "error_mm": [
+            8.488590725445906,
+            4.811809640273793
+          ],
+          "executed_steps": 25,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-103"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-132"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 2,
+          "observation_id": "obs-162"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-188"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.801236629486084,
+          1.081491231918335,
+          0.8390362858772278
+        ],
+        "quaternion_wxyz": [
+          -0.33769117157097744,
+          7.275957337634578e-12,
+          5.758948654446119e-12,
+          0.9412569641936365
+        ]
+      },
+      "reset_drift_mm": 0.47326117979179483
+    },
+    {
+      "id": "accepted03",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted03",
+      "onset": 128,
+      "first_touch": 134,
+      "first_closing": 128,
+      "pre_step": 127,
+      "pre_delta_mm": [
+        -57.8283093326899,
+        -37.66327917998136,
+        39.658304250717144
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 51.70678383709515,
+      "last_step": 152,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 70,
+          "after": 97,
+          "error_mm": [
+            11.201817114866465,
+            1.0261480556092206
+          ],
+          "executed_steps": 27,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-97"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-127"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.804593086242676,
+          1.0667061805725098,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.3328294286933193,
+          9.094946660117705e-13,
+          1.833200186179974e-12,
+          0.942987047310661
+        ]
+      },
+      "reset_drift_mm": 0.7733106980692052
+    },
+    {
+      "id": "accepted04",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted04",
+      "onset": 98,
+      "first_touch": 98,
+      "first_closing": 118,
+      "pre_step": 97,
+      "pre_delta_mm": [
+        -62.85905219215504,
+        -42.17314727884713,
+        84.76596692848204
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 52.248368191932684,
+      "last_step": 264,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 67,
+          "after": 95,
+          "error_mm": [
+            12.4559650937369,
+            2.2225529445631915
+          ],
+          "executed_steps": 28,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-95"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-125"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-155"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-185"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-215"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 1,
+          "observation_id": "obs-245"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.801206588745117,
+          1.0589381456375122,
+          0.8319375514984131
+        ],
+        "quaternion_wxyz": [
+          -0.3338220359351889,
+          -3.6379785167048565e-12,
+          -1.869793059904069e-11,
+          0.9426361166028414
+        ]
+      },
+      "reset_drift_mm": 0.7732512036956127
+    },
+    {
+      "id": "accepted05",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted05",
+      "onset": 69,
+      "first_touch": 69,
+      "first_closing": 98,
+      "pre_step": 68,
+      "pre_delta_mm": [
+        -65.56595315506009,
+        -39.33686996142427,
+        87.65741804885863
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 54.97723696236911,
+      "last_step": 120,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-90"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.8074214458465576,
+          1.0643409490585327,
+          0.8390362858772278
+        ],
+        "quaternion_wxyz": [
+          -0.33047068260403367,
+          -6.366462597415956e-12,
+          6.814104498796766e-12,
+          0.9438162575094923
+        ]
+      },
+      "reset_drift_mm": 0.4732609395716555
+    },
+    {
+      "id": "accepted06",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted06",
+      "onset": 70,
+      "first_touch": 81,
+      "first_closing": 70,
+      "pre_step": 69,
+      "pre_delta_mm": [
+        -55.93442775645041,
+        -53.26295336053555,
+        170.6983111267091
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 44.87419043237539,
+      "last_step": 125,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-90"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-120"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.791581153869629,
+          1.0661942958831787,
+          0.8216137886047363
+        ],
+        "quaternion_wxyz": [
+          -0.3620285602294536,
+          0.0012213712867941223,
+          -0.003325658215474392,
+          0.9321602704620072
+        ]
+      },
+      "reset_drift_mm": 0.00036256089987148164
+    },
+    {
+      "id": "accepted07",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted07",
+      "onset": 69,
+      "first_touch": null,
+      "first_closing": 69,
+      "pre_step": 68,
+      "pre_delta_mm": [
+        -56.131009645682624,
+        -47.50675698049412,
+        160.97882012176524
+      ],
+      "status": "completed",
+      "success": false,
+      "max_lift_mm": 0.0,
+      "last_step": 309,
+      "termination": "runner_budget",
+      "events": [
+        {
+          "before": 76,
+          "after": 102,
+          "error_mm": [
+            9.429866416456692,
+            0.09865280449249544
+          ],
+          "executed_steps": 26,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        },
+        {
+          "before": 106,
+          "after": 132,
+          "error_mm": [
+            9.138639534534853,
+            0.7747904654652815
+          ],
+          "executed_steps": 26,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        },
+        {
+          "before": 186,
+          "after": 216,
+          "error_mm": [
+            203.075778482261,
+            193.36659273359487
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        },
+        {
+          "before": 217,
+          "after": 247,
+          "error_mm": [
+            192.18113341401184,
+            181.55832069666803
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        },
+        {
+          "before": 248,
+          "after": 278,
+          "error_mm": [
+            179.66026305168194,
+            168.71830798010606
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        },
+        {
+          "before": 279,
+          "after": 309,
+          "error_mm": [
+            167.28489943094857,
+            156.53712821260658
+          ],
+          "executed_steps": 30,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": false
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-102"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-132"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 2,
+          "observation_id": "obs-162"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 3,
+          "observation_id": "obs-216"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 4,
+          "observation_id": "obs-247"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 5,
+          "observation_id": "obs-278"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.7972028255462646,
+          1.0593791007995605,
+          0.8214490413665771
+        ],
+        "quaternion_wxyz": [
+          -0.3665438271784912,
+          1.8746549012392133e-06,
+          6.030128525740848e-07,
+          0.9304007860881601
+        ]
+      },
+      "reset_drift_mm": 0.001401659967458826
+    },
+    {
+      "id": "accepted08",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted08",
+      "onset": 82,
+      "first_touch": 82,
+      "first_closing": 102,
+      "pre_step": 81,
+      "pre_delta_mm": [
+        -66.0911727559621,
+        -48.9360051047294,
+        87.84991124916075
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 41.0552690858158,
+      "last_step": 127,
+      "termination": "environment_ended",
+      "events": [],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-90"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-120"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.7973737716674805,
+          1.0595682859420776,
+          0.821452260017395
+        ],
+        "quaternion_wxyz": [
+          -0.3552226004061612,
+          2.800492284774617e-05,
+          -7.081387931673999e-05,
+          0.9347817383548973
+        ]
+      },
+      "reset_drift_mm": 0.007618443631777017
+    },
+    {
+      "id": "accepted09",
+      "path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/round01-accepted-rule/accepted09",
+      "onset": 131,
+      "first_touch": 131,
+      "first_closing": 148,
+      "pre_step": 130,
+      "pre_delta_mm": [
+        -66.4824252667553,
+        -43.56014905905003,
+        84.32715753364562
+      ],
+      "status": "completed",
+      "success": true,
+      "max_lift_mm": 53.76434995783419,
+      "last_step": 302,
+      "termination": "environment_ended",
+      "events": [
+        {
+          "before": 72,
+          "after": 100,
+          "error_mm": [
+            21.689692951407125,
+            11.919670293328005
+          ],
+          "executed_steps": 28,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        },
+        {
+          "before": 101,
+          "after": 129,
+          "error_mm": [
+            12.011277250813317,
+            2.269660786534858
+          ],
+          "executed_steps": 28,
+          "status": "completed",
+          "completion": "plan_exhausted",
+          "before_stage_onset": true
+        }
+      ],
+      "fresh_begins": [
+        {
+          "fresh_inference": true,
+          "generation": 0,
+          "observation_id": "obs-0"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-30"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 0,
+          "observation_id": "obs-60"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 1,
+          "observation_id": "obs-100"
+        },
+        {
+          "fresh_inference": true,
+          "generation": 2,
+          "observation_id": "obs-129"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 2,
+          "observation_id": "obs-159"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 2,
+          "observation_id": "obs-189"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 2,
+          "observation_id": "obs-219"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 2,
+          "observation_id": "obs-249"
+        },
+        {
+          "fresh_inference": false,
+          "generation": 2,
+          "observation_id": "obs-279"
+        }
+      ],
+      "initial_geometry": {
+        "position_m": [
+          2.8179659843444824,
+          1.0608153343200684,
+          0.8313114643096924
+        ],
+        "quaternion_wxyz": [
+          -0.32246203025444525,
+          -0.0026890072441635073,
+          -0.001136036624749125,
+          0.9465778983818549
+        ]
+      },
+      "reset_drift_mm": 0.4463028517783881
+    }
+  ]
+}

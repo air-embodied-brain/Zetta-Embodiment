@@ -1,0 +1,167 @@
+[
+  {
+    "episode": "charge_earphone--episode029",
+    "proposed": [
+      {
+        "step": 62,
+        "role": "contact",
+        "motion": {
+          "delta_xyz_m": [
+            -0.005420581959539971,
+            -0.0021006027298361945,
+            0.00813663071494059
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      }
+    ],
+    "mode": "recorded-prefix shadow only; no action benefit claimed"
+  },
+  {
+    "episode": "charge_earphone--episode053",
+    "proposed": [
+      {
+        "step": 52,
+        "role": "contact",
+        "motion": {
+          "delta_xyz_m": [
+            -0.004474242670255168,
+            -0.002401503049997302,
+            0.008614751048551639
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      }
+    ],
+    "mode": "recorded-prefix shadow only; no action benefit claimed"
+  },
+  {
+    "episode": "charge_earphone--episode074",
+    "proposed": [
+      {
+        "step": 63,
+        "role": "contact",
+        "motion": {
+          "delta_xyz_m": [
+            -0.0022378429874024743,
+            -0.002954500509963061,
+            0.009287786900029607
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      }
+    ],
+    "mode": "recorded-prefix shadow only; no action benefit claimed"
+  },
+  {
+    "episode": "charge_earphone--episode095",
+    "proposed": [
+      {
+        "step": 54,
+        "role": "contact",
+        "motion": {
+          "delta_xyz_m": [
+            0.006209929914209334,
+            -0.00244212018007252,
+            0.007448007752861877
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      }
+    ],
+    "mode": "recorded-prefix shadow only; no action benefit claimed"
+  },
+  {
+    "episode": "charge_earphone--episode115",
+    "proposed": [
+      {
+        "step": 68,
+        "role": "contact",
+        "motion": {
+          "delta_xyz_m": [
+            -0.00439958815143353,
+            -0.002746009320540188,
+            0.008550032567731663
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      }
+    ],
+    "mode": "recorded-prefix shadow only; no action benefit claimed"
+  },
+  {
+    "episode": "charge_earphone--episode135",
+    "proposed": [
+      {
+        "step": 66,
+        "role": "contact",
+        "motion": {
+          "delta_xyz_m": [
+            -0.007162407520936874,
+            -0.0032874498920984134,
+            0.006155695875444873
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      }
+    ],
+    "mode": "recorded-prefix shadow only; no action benefit claimed"
+  },
+  {
+    "episode": "charge_earphone--episode156",
+    "proposed": [
+      {
+        "step": 47,
+        "role": "contact",
+        "motion": {
+          "delta_xyz_m": [
+            -0.00801434931064223,
+            0.0016257578420088466,
+            0.005755616089191076
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      }
+    ],
+    "mode": "recorded-prefix shadow only; no action benefit claimed"
+  },
+  {
+    "episode": "charge_earphone--episode003",
+    "proposed": [
+      {
+        "step": 53,
+        "role": "contact",
+        "motion": {
+          "delta_xyz_m": [
+            0.0024596878775007833,
+            0.0018326322157794514,
+            0.00951795118221159
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      },
+      {
+        "step": 151,
+        "role": "release",
+        "motion": {
+          "delta_xyz_m": [
+            0.003137646300177426,
+            -0.0009470424157032083,
+            0.009447660364229973
+          ],
+          "frame": "world",
+          "speed_m_s": 0.03
+        }
+      }
+    ],
+    "mode": "recorded-prefix shadow only; no action benefit claimed"
+  }
+]

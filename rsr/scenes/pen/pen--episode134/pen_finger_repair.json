@@ -1,0 +1,60 @@
+{
+  "version": "cad-fingers-v1",
+  "asset": "/opt/zetta-rsr/code/Agentic-Embodied/export/assets/robot_fingers_qualified_v1.usdc",
+  "asset_sha256": "8fe993f248832569f4a6d5ec14e650b526e3af878218508396c19ab1422f878a",
+  "disabled_legacy_shapes": [
+    "/PlacedRobot/Bodies/left_link7/left_link7_collision_0",
+    "/PlacedRobot/Bodies/left_link7/left_link7_collision_1",
+    "/PlacedRobot/Bodies/left_link7/left_link7_collision_4",
+    "/PlacedRobot/Bodies/left_link7/left_link7_collision_6",
+    "/PlacedRobot/Bodies/left_link7/left_link7_collision_7",
+    "/PlacedRobot/Bodies/left_link8/left_link8_collision_0",
+    "/PlacedRobot/Bodies/left_link8/left_link8_collision_1",
+    "/PlacedRobot/Bodies/left_link8/left_link8_collision_2",
+    "/PlacedRobot/Bodies/left_link8/left_link8_collision_3",
+    "/PlacedRobot/Bodies/left_link8/left_link8_collision_5",
+    "/PlacedRobot/Bodies/left_link8/left_link8_collision_6",
+    "/PlacedRobot/Bodies/left_link8/left_link8_collision_7",
+    "/PlacedRobot/Bodies/right_link17/right_link17_collision_0",
+    "/PlacedRobot/Bodies/right_link17/right_link17_collision_1",
+    "/PlacedRobot/Bodies/right_link17/right_link17_collision_4",
+    "/PlacedRobot/Bodies/right_link17/right_link17_collision_6",
+    "/PlacedRobot/Bodies/right_link17/right_link17_collision_7",
+    "/PlacedRobot/Bodies/right_link18/right_link18_collision_0",
+    "/PlacedRobot/Bodies/right_link18/right_link18_collision_1",
+    "/PlacedRobot/Bodies/right_link18/right_link18_collision_2",
+    "/PlacedRobot/Bodies/right_link18/right_link18_collision_3",
+    "/PlacedRobot/Bodies/right_link18/right_link18_collision_5",
+    "/PlacedRobot/Bodies/right_link18/right_link18_collision_6",
+    "/PlacedRobot/Bodies/right_link18/right_link18_collision_7"
+  ],
+  "visual_frame_error_m": {
+    "left_link7": 1.099055137953009e-15,
+    "left_link8": 1.1387253969394933e-15,
+    "right_link17": 2.0666520215635012e-16,
+    "right_link18": 4.873129723190292e-16
+  },
+  "enabled_hulls": {
+    "left_link7": 153,
+    "left_link8": 157,
+    "right_link17": 153,
+    "right_link18": 157
+  },
+  "scene": "/opt/zetta-rsr/scenes/pen/pen--episode134",
+  "before_usd_sha256": "f85fd7d07b5901f67489e60d82af926d03a7778a6a8a7565694bb7f8c3df0618",
+  "after_usd_sha256": "accfc744b4617a3d0f32b19cdc99c2f6e46605160e08ac37dcb069c9e3a5d104",
+  "backup": "scene.before_pen_finger_repair.usd",
+  "verified_counts": {
+    "left_link7": 153,
+    "left_link8": 157,
+    "right_link17": 153,
+    "right_link18": 157
+  },
+  "status": "repaired",
+  "materials_preserved": {
+    "left_link7": "/PlacedRobot/Materials/SharedRobotPhysics",
+    "left_link8": "/PlacedRobot/Materials/SharedRobotPhysics",
+    "right_link17": "/PlacedRobot/Materials/HighGripRightGripper",
+    "right_link18": "/PlacedRobot/Materials/HighGripRightGripper"
+  }
+}

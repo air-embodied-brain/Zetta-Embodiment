@@ -1,0 +1,101 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.961813279064112,
+      -0.27370637277453214,
+      0.00019421264146379433,
+      1.9992394060000003
+    ],
+    [
+      0.27370636829030776,
+      -0.9618132986578883,
+      -4.982130857765115e-05,
+      -1.38591717
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "floor_surface_z_m": 0.0171758446842432,
+  "table_surface_z_m": 0.8124458193778992,
+  "source_episode": "/opt/external/robo_data/archives/PushChair/chair-push--episode093",
+  "pose_export": "/opt/external/foundationpose/exports/rgbd20-20261108/tasks/PushChair/PushChair-episode093",
+  "shared_chair": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/upper_link_asset_v1/chair.usdc",
+  "chair_center_world_m": [
+    2.9332790326051335,
+    -1.5076716782774817,
+    0.0181758446842432
+  ],
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          -0.020325666,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "dispatched_gripper_commands",
+      "transitions": [
+        [
+          -0.016231673,
+          false
+        ],
+        [
+          3.424758587,
+          true
+        ],
+        [
+          8.156859646,
+          false
+        ],
+        [
+          12.102118227,
+          true
+        ]
+      ]
+    }
+  },
+  "fit": {
+    "robot_xy_m": [
+      1.9992394060000003,
+      -1.38591717
+    ],
+    "world_rotation_deg": -90.0,
+    "fit_xy_m": [
+      2.1428500130978176,
+      -0.5666896317273489
+    ],
+    "fit_yaw_deg": 66.81581358133741,
+    "asset_variant": "upper_link_asset_v1",
+    "contact_time_s": 3.424758587,
+    "wrist_grasp_proxy_m": [
+      2.5262497929358454,
+      -0.7094099400813204,
+      1.1775326297848183
+    ],
+    "pilot_contact_time_s": 5.822237172,
+    "human_setup_or_initial_visibility_uncertain": false,
+    "fit_method": "Align recorded right jaw center at measured closure to the raised near-side upper-link elbow. Follow-up offset based on realized insertion and jaw asymmetry in the v1 trace.",
+    "chair_local_target_m": [
+      -0.063,
+      -0.416,
+      1.151
+    ],
+    "target_z_mismatch_m": 0.009694880694345986
+  },
+  "caster_physics": "One dynamic rigid chair on ten low rolling-resistance tire hulls; caster bodies are visual only.",
+  "chair_collision_revision": "thin segmented headrest fabric",
+  "shared_visual_sha256": "016173ad36a30733e125c9511e875dd155eab3351c8e2c2b88c935e9735ff640"
+}

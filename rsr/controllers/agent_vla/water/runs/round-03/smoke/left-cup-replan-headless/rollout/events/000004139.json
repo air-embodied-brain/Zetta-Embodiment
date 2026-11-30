@@ -1,0 +1,1 @@
+{"kind":"critic_assessment","payload":{"assessment":{"critic_id":"baseline","events":[],"features":{},"observation_id":"obs-658","schema_version":"arx.critic.assessment.v1","status":"clear","step_index":658},"latency_s":0.00014427676796913147},"sequence":4139}

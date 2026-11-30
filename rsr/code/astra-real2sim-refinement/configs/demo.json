@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/demo",
+  "executor": {"kind": "mock"},
+  "policy": {"max_attempts": 3, "retry_delay_seconds": 0},
+  "acceptance": {"required_files": ["receipt.txt"], "required_checks": ["demonstration"]},
+  "tasks": [
+    {"id": "demo-01", "input_dir": "../examples/demo-input"},
+    {"id": "demo-02", "input_dir": "../examples/demo-input"},
+    {"id": "demo-03", "input_dir": "../examples/demo-input"},
+    {"id": "demo-04", "input_dir": "../examples/demo-input"},
+    {"id": "demo-05", "input_dir": "../examples/demo-input"}
+  ]
+}

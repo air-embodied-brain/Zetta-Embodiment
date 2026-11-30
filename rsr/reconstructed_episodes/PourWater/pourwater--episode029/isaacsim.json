@@ -1,0 +1,145 @@
+{
+  "stage": "scene.usd",
+  "articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_lift": 0.47776187896728517,
+    "joint_h_1": -0.00209808349609375,
+    "joint_h_2": 0.6666288375854492,
+    "left_catch_joint1": -0.04367158336639404,
+    "left_catch_joint2": 0.04367158336639404,
+    "left_arm_joint6": -0.0826796442270279,
+    "left_arm_joint5": 0.06466007232666016,
+    "left_arm_joint4": -0.14629554748535156,
+    "left_arm_joint3": 0.06618595123291016,
+    "left_arm_joint2": -0.00010024315997725353,
+    "left_arm_joint1": 0.00400543212890625,
+    "right_catch_joint1": -0.04366139812469482,
+    "right_catch_joint2": 0.04366139812469482,
+    "right_arm_joint6": -0.04416447505354881,
+    "right_arm_joint5": -0.00476837158203125,
+    "right_arm_joint4": -0.052834510803222656,
+    "right_arm_joint3": 0.01163482666015625,
+    "right_arm_joint2": -0.00743865966796875,
+    "right_arm_joint1": 0.059319496154785156
+  },
+  "target_prims": {
+    "kettle": "/PlacedRobot/Bodies/kettle",
+    "cup_red": "/PlacedRobot/Bodies/cup_red",
+    "cup_blue": "/PlacedRobot/Bodies/cup_blue"
+  },
+  "contact_target_id": "kettle",
+  "initial_object_poses": {
+    "kettle": {
+      "position_m": [
+        2.6844706893943493,
+        -0.5288961396150282,
+        0.8765657362036188
+      ],
+      "quaternion_wxyz": [
+        0.9990482215818577,
+        0.0,
+        0.0,
+        0.04361938736533599
+      ]
+    },
+    "cup_red": {
+      "position_m": [
+        2.8441409764795043,
+        -0.46236526504491166,
+        0.8124458193909379
+      ],
+      "quaternion_wxyz": [
+        0.7543801032193926,
+        -6.736919043645258e-21,
+        1.122819840607543e-21,
+        0.656437856820201
+      ]
+    },
+    "cup_blue": {
+      "position_m": [
+        3.113094630718708,
+        -0.8884825175182902,
+        0.8124458193909376
+      ],
+      "quaternion_wxyz": [
+        0.7543801032193928,
+        8.982558724860344e-21,
+        0.0,
+        0.6564378568202008
+      ]
+    }
+  },
+  "cameras": {
+    "front": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+    "left": "/PlacedRobot/Bodies/left_arm_link6/left_rgb",
+    "right": "/PlacedRobot/Bodies/right_arm_link6/right_rgb"
+  },
+  "particle_fluids": [
+    {
+      "system_prim": "/Fluids/WaterSystem",
+      "particles_prim": "/Fluids/Water",
+      "reset_file": "fluid/water_reset.npz",
+      "pose_frame": "world",
+      "reset_method": "fresh_stage_and_gpu_solver"
+    }
+  ],
+  "auxiliary_joint_constraints": {
+    "joint_lift": {
+      "mode": "fixed_at_reset_height",
+      "position_m": 0.47776187896728517,
+      "source_behavior_preserved": true
+    }
+  },
+  "schema_version": "arx.isaacsim.scene.v2",
+  "physics_dt": 0.0016666666666666668,
+  "rendering_dt": 0.016666666666666666,
+  "reset_pose_frame": "world",
+  "initial_robot_pose": {
+    "position_m": [
+      2.928854862880553,
+      0.14122114732563726,
+      0.06706302336306251
+    ],
+    "quaternion_wxyz": [
+      0.7543800996008729,
+      6.776169761951903e-05,
+      -7.388186962923011e-05,
+      0.6564378533235258
+    ]
+  },
+  "side_camera_prim": "/Cameras/placement_review",
+  "task_joint_positions": {},
+  "reset_method": "scripts/validate_room_tasks.py; explicit native world reset; fluids require full solver restart",
+  "lift_adaptation": {
+    "delta_m": 0.3,
+    "source_position_m": 0.17776187896728518,
+    "reset_position_m": 0.47776187896728517,
+    "already_applied": true
+  },
+  "camera_prims": {
+    "front_rgb": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+    "left_rgb": "/PlacedRobot/Bodies/left_arm_link6/left_rgb",
+    "right_rgb": "/PlacedRobot/Bodies/right_arm_link6/right_rgb"
+  },
+  "mapped_dofs": [
+    "left_arm_joint1",
+    "left_arm_joint2",
+    "left_arm_joint3",
+    "left_arm_joint4",
+    "left_arm_joint5",
+    "left_arm_joint6",
+    "left_catch_joint1",
+    "left_catch_joint2",
+    "right_arm_joint1",
+    "right_arm_joint2",
+    "right_arm_joint3",
+    "right_arm_joint4",
+    "right_arm_joint5",
+    "right_arm_joint6",
+    "right_catch_joint1",
+    "right_catch_joint2"
+  ]
+}

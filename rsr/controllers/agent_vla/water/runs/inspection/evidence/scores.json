@@ -1,0 +1,762 @@
+[
+  {
+    "step": 536,
+    "observation": "obs-536",
+    "sim_s": 26.800000000002562,
+    "capture": 0.44702269237331516,
+    "spill": 0.0071660126258317695,
+    "progress": 1.0,
+    "success": true,
+    "episode": "pourwater--episode004",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.44702269237331516,
+    "capture_frames": 537,
+    "observation_frames": 537,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.050436896213342575,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.44702269237331516,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.0071660126258317695
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.0489595070328761e-07,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "537"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "537"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "537"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "537"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "537"
+      }
+    },
+    "journal_sha256": "26058ec86bb7332992f4e80998421c015fcf7d667ba2ddba737d02d8e6b9de68"
+  },
+  {
+    "step": 676,
+    "observation": "obs-676",
+    "sim_s": 33.80000000000174,
+    "capture": 0.496161064664733,
+    "spill": 0.119774782460331,
+    "progress": 0.3333333333333333,
+    "success": false,
+    "episode": "pourwater--episode005",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.496161064664733,
+    "capture_frames": 677,
+    "observation_frames": 677,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": false,
+        "current": false,
+        "lift_m": 0.0014863659379253935,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": true,
+        "current": false,
+        "fluid_fraction": 0.496161064664733,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.119774782460331
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.5037695366704185e-07,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "677"
+      }
+    },
+    "journal_sha256": "9e2cb604b5b311a40150ac10a26dfb7c2621bca0be44906a292fe9e72873591b"
+  },
+  {
+    "step": 475,
+    "observation": "obs-475",
+    "sim_s": 23.750000000002085,
+    "capture": 0.47005630438491725,
+    "spill": 0.02678723767275209,
+    "progress": 1.0,
+    "success": true,
+    "episode": "pourwater--episode007",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.47005630438491725,
+    "capture_frames": 476,
+    "observation_frames": 476,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05178196057748308,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.47005630438491725,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.02678723767275209
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.791941095508065e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "476"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "476"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "476"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "476"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "476"
+      }
+    },
+    "journal_sha256": "780cf2bfd0e9f51ec5f9b41af0154777c751b69e906bab203414f5fc0ae49781"
+  },
+  {
+    "step": 617,
+    "observation": "obs-617",
+    "sim_s": 30.850000000003195,
+    "capture": 0.030199624637433885,
+    "spill": 0.6155946084285958,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "pourwater--episode012",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.5678211909230507,
+    "capture_frames": 618,
+    "observation_frames": 618,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": 0.033752899329347774,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": false,
+        "current": false,
+        "fluid_fraction": 0.030199624637433885,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.6155946084285958
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -9.390315047763664e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "618"
+      }
+    },
+    "journal_sha256": "d4b25078e0fbee2e7e14ab26f9e66df8f4342b30bd8109e079e05a144f821ae1"
+  },
+  {
+    "step": 621,
+    "observation": "obs-621",
+    "sim_s": 31.050000000003227,
+    "capture": 0.08633339020644941,
+    "spill": 0.6289029175908548,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "pourwater--episode032",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.6300972530284934,
+    "capture_frames": 622,
+    "observation_frames": 622,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -0.7715228017567982,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": false,
+        "current": false,
+        "fluid_fraction": 0.08633339020644941,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.6289029175908548
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -5.7842406753216835e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "622"
+      }
+    },
+    "journal_sha256": "be5caad963ff19a483f300052eb56fe2b43770b3ff1493300f209c321fed3891"
+  },
+  {
+    "step": 444,
+    "observation": "obs-444",
+    "sim_s": 22.200000000001843,
+    "capture": 0.6010919638286982,
+    "spill": 0.039924927486777,
+    "progress": 1.0,
+    "success": true,
+    "episode": "pourwater--episode058",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.6010919638286982,
+    "capture_frames": 445,
+    "observation_frames": 445,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.055454275064688585,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.6010919638286982,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.039924927486777
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -6.488274184590637e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "445"
+      }
+    },
+    "journal_sha256": "a902fb4fd990da7f81a9c2e6335f2129a5a657b154a4edfaa9658a21029342a0"
+  },
+  {
+    "step": 699,
+    "observation": "obs-699",
+    "sim_s": 34.95000000000069,
+    "capture": 0.12352840812148097,
+    "spill": 0.5522948302337485,
+    "progress": 0.6666666666666666,
+    "success": false,
+    "episode": "pourwater--episode082",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.5325029858385941,
+    "capture_frames": 700,
+    "observation_frames": 700,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": 0.02374723035521986,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": false,
+        "current": false,
+        "fluid_fraction": 0.12352840812148097,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.5522948302337485
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.9710043708265346e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "700"
+      }
+    },
+    "journal_sha256": "9abde19a82bf81627d647d0b91cf88f9367b3c6afd42b38fedcd46e48c95d792"
+  },
+  {
+    "step": 460,
+    "observation": "obs-460",
+    "sim_s": 23.000000000001968,
+    "capture": 0.7084115338679406,
+    "spill": 0.017403173519877153,
+    "progress": 1.0,
+    "success": true,
+    "episode": "pourwater--episode108",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.7084115338679406,
+    "capture_frames": 461,
+    "observation_frames": 461,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05184293571212484,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.7084115338679406,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.017403173519877153
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -1.1683872125356487e-07,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      }
+    },
+    "journal_sha256": "bcb8b11429b06f78778681f84322867a99ea73d08ae127f4ee828b53ed5d0325"
+  },
+  {
+    "step": 636,
+    "observation": "obs-636",
+    "sim_s": 31.800000000003344,
+    "capture": 0.6312915884661321,
+    "spill": 0.08565091281351306,
+    "progress": 0.3333333333333333,
+    "success": false,
+    "episode": "pourwater--episode136",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": false
+    },
+    "max_capture": 0.6312915884661321,
+    "capture_frames": 637,
+    "observation_frames": 637,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": false,
+        "current": false,
+        "lift_m": 0.0011647980397712088,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": false,
+        "cup_upright": true,
+        "current": false,
+        "fluid_fraction": 0.6312915884661321,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.08565091281351306
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -7.228795040337133e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "637"
+      }
+    },
+    "journal_sha256": "3d5d1b90b92142d7006dbe97b3f3b4cc808bfe1c503947e6eb1f556f86a67e53"
+  },
+  {
+    "step": 460,
+    "observation": "obs-460",
+    "sim_s": 23.000000000001968,
+    "capture": 0.7188193141102202,
+    "spill": 0.017573792868111244,
+    "progress": 1.0,
+    "success": true,
+    "episode": "pourwater--episode160",
+    "status": "completed",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": true
+    },
+    "max_capture": 0.7188193141102202,
+    "capture_frames": 461,
+    "observation_frames": 461,
+    "terminal_criteria": {
+      "cup_lifted_5cm": {
+        "achieved": true,
+        "current": true,
+        "lift_m": 0.05419699807989675,
+        "required_lift_m": 0.05
+      },
+      "fluid_in_cup_and_cup_upright": {
+        "achieved": true,
+        "cup_upright": true,
+        "current": true,
+        "fluid_fraction": 0.7188193141102202,
+        "max_spilled_fraction": 0.05,
+        "required_fluid_fraction": 0.4,
+        "spilled_fraction": 0.017573792868111244
+      },
+      "kettle_lifted_5cm": {
+        "achieved": true,
+        "current": false,
+        "lift_m": -3.4648060531772273e-08,
+        "required_lift_m": 0.05
+      }
+    },
+    "video": {
+      "front_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      },
+      "left_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      },
+      "right_rgb": {
+        "width": 320,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      },
+      "three_view": {
+        "width": 960,
+        "height": 240,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      },
+      "external_side_front": {
+        "width": 640,
+        "height": 360,
+        "avg_frame_rate": "20/1",
+        "nb_read_frames": "461"
+      }
+    },
+    "journal_sha256": "9b2053b0c1fa8b3b7ec74849679ae88563cf6d8967a1500f03edb1acca4881c1"
+  }
+]

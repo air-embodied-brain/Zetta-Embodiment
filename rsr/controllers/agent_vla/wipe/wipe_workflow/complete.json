@@ -1,0 +1,161 @@
+{
+  "status": "five_exploration_rounds_and_reviews_complete",
+  "inspection_episodes": 8,
+  "exploration_episodes": 100,
+  "rounds": [
+    {
+      "round": 1,
+      "pure": {
+        "completed": 10,
+        "successes": 1,
+        "valid_score_count": 10,
+        "reached_contact": 8,
+        "started_erasing": 7,
+        "median_remaining": 0.7984468037299179,
+        "median_remaining_at_first_contact_plus_2s": 0.8960940235058765,
+        "no_progress_last_5s": 9
+      },
+      "rule": {
+        "completed": 10,
+        "successes": 1,
+        "valid_score_count": 10,
+        "reached_contact": 5,
+        "started_erasing": 5,
+        "median_remaining": 0.9710144927536232,
+        "median_remaining_at_first_contact_plus_2s": 0.7267144319344934,
+        "no_progress_last_5s": 9,
+        "checked": 10,
+        "requested": 7,
+        "finished": 7
+      }
+    },
+    {
+      "round": 2,
+      "pure": {
+        "completed": 10,
+        "successes": 0,
+        "valid_score_count": 10,
+        "reached_contact": 5,
+        "started_erasing": 5,
+        "median_remaining": 0.8362333674513818,
+        "median_remaining_at_first_contact_plus_2s": 0.6178736517719569,
+        "no_progress_last_5s": 9
+      },
+      "rule": {
+        "completed": 10,
+        "successes": 1,
+        "valid_score_count": 10,
+        "reached_contact": 6,
+        "started_erasing": 5,
+        "median_remaining": 0.8398157625383829,
+        "median_remaining_at_first_contact_plus_2s": 0.6413181132140937,
+        "no_progress_last_5s": 9,
+        "checked": 10,
+        "requested": 10,
+        "finished": 10
+      }
+    },
+    {
+      "round": 3,
+      "pure": {
+        "completed": 10,
+        "successes": 1,
+        "valid_score_count": 10,
+        "reached_contact": 5,
+        "started_erasing": 4,
+        "median_remaining": 1.0,
+        "median_remaining_at_first_contact_plus_2s": 0.6724667349027635,
+        "no_progress_last_5s": 9
+      },
+      "rule": {
+        "completed": 10,
+        "successes": 1,
+        "valid_score_count": 10,
+        "reached_contact": 10,
+        "started_erasing": 10,
+        "median_remaining": 0.3352098259979529,
+        "median_remaining_at_first_contact_plus_2s": 0.9188619381347648,
+        "no_progress_last_5s": 1,
+        "checked": 10,
+        "requested": 10,
+        "physically_executed": 10,
+        "successful_stock_calls": 354,
+        "finished": 0
+      }
+    },
+    {
+      "round": 4,
+      "pure": {
+        "completed": 10,
+        "successes": 2,
+        "valid_score_count": 10,
+        "reached_contact": 7,
+        "started_erasing": 7,
+        "median_remaining": 0.6961367490938939,
+        "median_remaining_at_first_contact_plus_2s": 0.6724667349027635,
+        "no_progress_last_5s": 8
+      },
+      "rule": {
+        "completed": 10,
+        "successes": 1,
+        "valid_score_count": 10,
+        "reached_contact": 9,
+        "started_erasing": 9,
+        "median_remaining": 0.5098801465975501,
+        "median_remaining_at_first_contact_plus_2s": 0.909247311827957,
+        "no_progress_last_5s": 4,
+        "checked": 9,
+        "requested": 9,
+        "physically_executed": 9,
+        "successful_stock_calls": 317,
+        "finished": 0
+      }
+    },
+    {
+      "round": 5,
+      "pure": {
+        "completed": 10,
+        "successes": 2,
+        "valid_score_count": 10,
+        "reached_contact": 7,
+        "started_erasing": 6,
+        "median_remaining": 0.6934426697769631,
+        "median_remaining_at_first_contact_plus_2s": 0.6613953488372093,
+        "no_progress_last_5s": 8
+      },
+      "rule": {
+        "completed": 10,
+        "successes": 1,
+        "valid_score_count": 10,
+        "reached_contact": 10,
+        "started_erasing": 10,
+        "median_remaining": 0.49720930232558136,
+        "median_remaining_at_first_contact_plus_2s": 0.8741700349106392,
+        "no_progress_last_5s": 3,
+        "checked": 10,
+        "requested": 10,
+        "physically_executed": 10,
+        "successful_stock_calls": 333,
+        "finished": 1
+      }
+    }
+  ],
+  "selected_snapshot": "wipe_workflow/knowledge/after-round-05",
+  "critic_factory": "wipe_workflow.knowledge.after-round-05.critic:factory",
+  "runtime": "v3",
+  "selected_executable_matches_round5": true,
+  "selected_files_sha256": {
+    "wipe_workflow/knowledge/after-round-05/hypotheses.yaml": "300fae6ded8e1319cc9b918b85bf5e01b84236ca4f7980463afe0f1dd493182a",
+    "wipe_workflow/knowledge/after-round-05/rules.yaml": "9205f7958b3365facc01d608898db2f505f101562908f9df3356e8fd0fb67578",
+    "wipe_workflow/knowledge/after-round-05/critic.py": "643da2d2de9b002a7a498b6cdc5f08dda7e11e11b0ca339261049cfdb3bdf504",
+    "wipe_workflow/knowledge/after-round-05/v3": "de9d9e872a390d6375f94e4e7b1a171f68fee5d378226a46c46bb279173db2e4",
+    "wipe_workflow/adaptive_takeover.py": "823c1bca8328596d5c032fbd14dbda5117a22e1e4ecb7deedb5b3c93d5138edf",
+    "wipe_workflow/align_then_sweep.py": "974f479020fead6bade2b37cd8f2756f04701fdcfa09c7a0f3fc9e249d194a7e",
+    "wipe_workflow/ink_sweep.py": "44fe257bb94f3895df8b85c44d9ecc12cef9ffd8a4389305a2eb276a2a7e9afc",
+    "wipe_workflow/panel_clearance.py": "0e5a1fd7ab7d08af4fe708f054588dc1cbe2f7a2929b05c6b9222f8a165ee6ba",
+    "wipe_workflow/adjustment.py": "f87cc4de18d200a4f6530bfcba4a1acc2b3168b3f564827e53d1aa700dbf0e86",
+    "wipe_workflow/wipe_v3.py": "b25a425b1ed7781bf30ec6b4b8f12f6fb7241c1c30506f3111b546a38586f473"
+  },
+  "deployment_validation_status": "not_run",
+  "limitation": "The selected rule improves contact and ink coverage but has not improved pass robustness."
+}

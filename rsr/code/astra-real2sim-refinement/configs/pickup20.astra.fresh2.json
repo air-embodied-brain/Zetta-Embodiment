@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/pickup20-from-scratch-astra2",
+  "executor": {"kind":"codex","command":["codex"],"model":"gpt-6-astra","reasoning_effort":"high","sandbox":"danger-full-access","timeout_seconds":43200,"heartbeat_seconds":30},
+  "policy": {"max_attempts":3,"retry_delay_seconds":10,"stop_on_failure":true},
+  "acceptance": {"required_files":["scene.blend","readme.md","frame_map.csv","verification.json","real_rgb/front.mp4","real_rgb/left.mp4","real_rgb/right.mp4","sim_rgb/front.mp4","sim_rgb/left.mp4","sim_rgb/right.mp4","portable_scene.zip"],"required_checks":["video_alignment","visual_review","physics","portable_bundle"],"validator_command":[],"validator_timeout_seconds":300},
+  "shared_context": "Clean initialization from episode 0 only. Do not inspect/copy/adapt prior scenes, outputs, observations or reports. Use the supplied synchronized source videos/telemetry and official X5A URDF. The sim_rgb videos MUST be newly rendered from Blender scene state; copying, hard-linking, or re-encoding the real RGB videos is forbidden and must be detected by the validator. The independent check must compare decoded sim and real pixels and report nonzero error where geometry differs. Follow policy gripper convention -3.4=open, 0=closed. Verify the wrist camera is parented to the correct X5A link with connected wrist/jaws visible. Fit rack upright in all views and report residual. Do not claim acceptance unless all checks are independently true.",
+  "tasks":[{"id":"PickUpTestTubeFreshEpisode0","input_dir":"../input_data/pickup20/episodes/episode_000000","episode":0,"instruction":"Build and validate a real editable Blender reconstruction with newly rendered front/left/right comparison videos. Iterate until the repository acceptance checks pass honestly."}]
+}

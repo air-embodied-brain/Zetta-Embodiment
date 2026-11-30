@@ -1,0 +1,13 @@
+{
+  "episode": "charge_phone_3--episode069",
+  "scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode069/scene_charger_v7_phone_pads",
+  "scene_sha256": "3751ae8aa724c28a18ba8903b367b056d12b9ccb1df91838814bc97252135fc4",
+  "stock_v7_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode069/scene_charger_v7",
+  "pad_source": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode069/scene_v3",
+  "pad_prims": [
+    "/PlacedRobot/Bodies/right_link17/charge_rubber_tip",
+    "/PlacedRobot/Bodies/right_link17/charge_rubber_collision",
+    "/PlacedRobot/Bodies/right_link18/charge_rubber_tip",
+    "/PlacedRobot/Bodies/right_link18/charge_rubber_collision"
+  ]
+}

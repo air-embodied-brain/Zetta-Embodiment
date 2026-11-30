@@ -1,0 +1,278 @@
+{
+  "schema_version": "arx.isaacsim.scene.v2",
+  "stage": "scene.usd",
+  "articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "mapped_dofs": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    "left_joint7",
+    "left_joint8",
+    "right_joint11",
+    "right_joint12",
+    "right_joint13",
+    "right_joint14",
+    "right_joint15",
+    "right_joint16",
+    "right_joint17",
+    "right_joint18"
+  ],
+  "auxiliary_robot_dofs": [
+    "joint_wheel1",
+    "joint_wheel2",
+    "joint_wheel3",
+    "joint_lift",
+    "joint_h_1",
+    "joint_h_2"
+  ],
+  "camera_prims": {
+    "front_rgb": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+    "left_rgb": "/PlacedRobot/Bodies/left_link6/left_rgb",
+    "right_rgb": "/PlacedRobot/Bodies/right_link16/right_rgb"
+  },
+  "target_prims": {
+    "paper_01": "/DumpTrash/paper_01",
+    "paper_02": "/DumpTrash/paper_02",
+    "paper_03": "/DumpTrash/paper_03",
+    "paper_04": "/DumpTrash/paper_04",
+    "paper_05": "/DumpTrash/paper_05",
+    "paper_06": "/DumpTrash/paper_06",
+    "paper_07": "/DumpTrash/paper_07",
+    "paper_08": "/DumpTrash/paper_08",
+    "paper_09": "/DumpTrash/paper_09",
+    "paper_10": "/DumpTrash/paper_10"
+  },
+  "contact_target_id": "paper_01",
+  "finger_prims": {
+    "left_link7": "/PlacedRobot/Bodies/left_link7",
+    "left_link8": "/PlacedRobot/Bodies/left_link8",
+    "right_link17": "/PlacedRobot/Bodies/right_link17",
+    "right_link18": "/PlacedRobot/Bodies/right_link18"
+  },
+  "physics_dt": 0.0033333333333333335,
+  "rendering_dt": 0.016666666666666666,
+  "commands_per_action": 1,
+  "physics_steps_per_command": 15,
+  "policy_step_s": 0.05,
+  "timing_tolerance_s": 1e-08,
+  "initial_joint_positions": {
+    "joint_wheel1": 0,
+    "joint_wheel2": 0,
+    "joint_wheel3": 0,
+    "left_joint1": -0.057793617248535156,
+    "left_joint2": -0.00057220458984375,
+    "left_joint3": 0.034905433654785156,
+    "left_joint4": -0.058556556701660156,
+    "left_joint5": 0.13523292541503906,
+    "left_joint6": -0.3816661834716797,
+    "left_joint7": -0.043603685998916626,
+    "left_joint8": 0.043603685998916626,
+    "right_joint11": -0.00171661376953125,
+    "right_joint12": -0.01506805419921875,
+    "right_joint13": 0.01239776611328125,
+    "right_joint14": -0.052834510803222656,
+    "right_joint15": -0.00362396240234375,
+    "right_joint16": 0.00057220458984375,
+    "right_joint17": -0.04360426820342265,
+    "right_joint18": 0.04360426820342265,
+    "joint_h_1": -0.00362396240234375,
+    "joint_h_2": 0.5106048583984375,
+    "joint_lift": 0.4690336634525953
+  },
+  "initial_object_poses": {
+    "paper_01": {
+      "position_m": [
+        1.2764569503892407,
+        -0.6634666145293134,
+        0.8548180201442355
+      ],
+      "quaternion_wxyz": [
+        0.9682699767022314,
+        0.0,
+        0.0,
+        0.24990648694473752
+      ]
+    },
+    "paper_02": {
+      "position_m": [
+        1.4342745642528545,
+        -0.7492248108516824,
+        0.8564005147283812
+      ],
+      "quaternion_wxyz": [
+        0.9854604532608083,
+        0.0,
+        0.0,
+        0.16990495890056373
+      ]
+    },
+    "paper_03": {
+      "position_m": [
+        1.3036991858076021,
+        -0.780391005902295,
+        0.8579458193778992
+      ],
+      "quaternion_wxyz": [
+        0.9822474045039684,
+        0.0,
+        0.0,
+        0.18759007528442834
+      ]
+    },
+    "paper_04": {
+      "position_m": [
+        14.02,
+        12.1,
+        -2.0095
+      ],
+      "quaternion_wxyz": [
+        0.997080328703391,
+        0.0,
+        0.0,
+        0.07635979382330489
+      ]
+    },
+    "paper_05": {
+      "position_m": [
+        14.66,
+        12.1,
+        -2.0041701464537307
+      ],
+      "quaternion_wxyz": [
+        0.9479316573957329,
+        0.0,
+        0.0,
+        0.3184738182441045
+      ]
+    },
+    "paper_06": {
+      "position_m": [
+        15.3,
+        12.1,
+        -2.004831780659961
+      ],
+      "quaternion_wxyz": [
+        0.9572088621794991,
+        0.0,
+        0.0,
+        0.2893979857653275
+      ]
+    },
+    "paper_07": {
+      "position_m": [
+        12.1,
+        12.74,
+        -2.00399167308047
+      ],
+      "quaternion_wxyz": [
+        0.9672622379891498,
+        0.0,
+        0.0,
+        0.25377896477096223
+      ]
+    },
+    "paper_08": {
+      "position_m": [
+        12.74,
+        12.74,
+        -1.9953091236652758
+      ],
+      "quaternion_wxyz": [
+        0.9563939359600967,
+        0.0,
+        0.0,
+        0.29207985082636995
+      ]
+    },
+    "paper_09": {
+      "position_m": [
+        13.379999999999999,
+        12.74,
+        -1.9971054984757266
+      ],
+      "quaternion_wxyz": [
+        0.9726012903415188,
+        0.0,
+        0.0,
+        0.23247952603619268
+      ]
+    },
+    "paper_10": {
+      "position_m": [
+        14.02,
+        12.74,
+        -1.9945736771527185
+      ],
+      "quaternion_wxyz": [
+        0.9495412813153061,
+        0.0,
+        0.0,
+        0.3136420811659156
+      ]
+    }
+  },
+  "task_joints_not_robot_dofs": true,
+  "reset_method": "scripts/validate_room_tasks.py; explicit native world reset; fluids require full solver restart",
+  "calibrated_policy_output": "Camera.get_rgba then common.warp_maps/cv2.remap; USD camera alone is intermediate pinhole",
+  "measured_replay_physics_dt": "Union of exposure/worker-host events and300Hz grid, rounded0.1us; max3.3334ms, nearest cache exposure error<=217ns",
+  "state_dim": 17,
+  "action_dim": 16,
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "96b76be0c943514cbce99cab5c638af7bdf581c67b24d1be63a4973cf5ba7c65",
+  "calibration_version": 1,
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_per_catch_m": 0.0445,
+  "camera_extrinsics": "Transferred baseline v1, not independently measured for this episode.",
+  "reset_pose_frame": "world",
+  "initial_robot_pose": {
+    "position_m": [
+      2.1513278407590084,
+      -1.5085931887822606,
+      0.06706302336306251
+    ],
+    "quaternion_wxyz": [
+      -0.656437853323526,
+      7.388186962923163e-05,
+      6.776169761951634e-05,
+      0.7543800996008729
+    ]
+  },
+  "side_camera_prim": "/Cameras/placement_review",
+  "lift_adaptation": {
+    "delta_m": 0.3,
+    "source_position_m": 0.1690336634525953,
+    "reset_position_m": 0.4690336634525953,
+    "already_applied": true
+  },
+  "table_prim": "/Supports/Table",
+  "static_task_prims": {
+    "floor_bin": "/DumpTrash/FloorBin"
+  }
+}

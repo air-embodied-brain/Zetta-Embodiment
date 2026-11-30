@@ -1,0 +1,57 @@
+{
+  "schema_version": "zetta_arx_task_v1",
+  "task_id": 0,
+  "name": "wipe_whiteboard",
+  "display_name": "Wipe Whiteboard",
+  "instruction": "Wipe the whiteboard with the held eraser",
+  "execution_steps": 30,
+  "max_steps": 700,
+  "control": {
+    "lock_left_arm": false,
+    "lock_right_arm": false,
+    "lock_right_gripper": false,
+    "zero_left_model_state": false,
+    "zero_right_model_state": false,
+    "model_left_gripper": null,
+    "model_right_gripper": null,
+    "arm_filter_alpha": 0.35,
+    "gripper_filter_alpha": 0.35,
+    "max_joint_delta": 100.0,
+    "max_gripper_delta": 100.0,
+    "gripper_command_offsets": [
+      0,
+      0
+    ]
+  },
+  "starting_scenes": {
+    "selection": "explicit",
+    "default_scene_id": "close_computer_room_lift_plus_040m",
+    "allowed_scene_ids": [
+      "close_computer_room_lift_plus_040m"
+    ]
+  },
+  "start_state": [
+    0.033761024475097656,
+    -0.07572269439697266,
+    0.01850128173828125,
+    -0.01888275146484375,
+    -0.08449649810791016,
+    -0.10471534729003906,
+    -3.33411190032959,
+    0.044060707092285156,
+    -0.00667572021484375,
+    0.09174442291259766,
+    -0.2695121765136719,
+    0.010697957128286362,
+    0.09327030181884766,
+    -2.169649124145508
+  ],
+  "success": {
+    "evaluator": "unscored",
+    "parameters": {}
+  },
+  "failure": {
+    "evaluator": "nonfinite_state",
+    "parameters": {}
+  }
+}

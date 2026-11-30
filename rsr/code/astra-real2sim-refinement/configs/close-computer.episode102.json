@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/close-computer-episode102-pipeline",
+  "executor": {
+    "kind": "codex",
+    "command": ["codex"],
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "sandbox": "workspace-write",
+    "timeout_seconds": 43200,
+    "heartbeat_seconds": 30
+  },
+  "policy": {
+    "max_attempts": 2,
+    "retry_delay_seconds": 10,
+    "stop_on_failure": true
+  },
+  "acceptance": {
+    "required_files": [
+      "scene.blend",
+      "readme.md",
+      "frame_map.csv",
+      "verification.json",
+      "robot_bindings.json",
+      "fk_probe.json",
+      "real_rgb/front.mp4",
+      "real_rgb/left.mp4",
+      "real_rgb/right.mp4",
+      "sim_rgb/front.mp4",
+      "sim_rgb/left.mp4",
+      "sim_rgb/right.mp4",
+      "trajectory.npz",
+      "physics.json",
+      "dynamics.npz",
+      "portable_scene.zip"
+    ],
+    "required_checks": [
+      "robot_replay",
+      "video_alignment",
+      "visual_review",
+      "portable_bundle"
+    ],
+    "validator_command": [],
+    "validator_timeout_seconds": 300
+  },
+  "tasks": [
+    {
+      "id": "CloseComputerEpisode102",
+      "input_dir": "../datasets/close-computer/episode102",
+      "episode": 102,
+      "instruction": "Reconstruct the CloseComputer scene from episode102 RGB-D and measured states. Build an editable scene with the actual room/tabletop and laptop task object, bind the LIFT robot, replay all observed states, render real and simulated front/left/right videos at source exposure times, validate, and package. Do not infer success from the manifest or prescribe lid motion; physical object motion must result from contact and forces."
+    }
+  ],
+  "prompt_file": "../modeling_agent/prompts/modeling.md",
+  "shared_context": "Follow docs/real2sim_scene_generation.md and docs/pen_lift_scene_calibration.md. Output only under the task workspace/artifacts. Source is read-only. Run from /opt/zetta-rsr/code/astra-real2sim-refinement. Python=/opt/zetta-rsr/code/astra-real2sim-refinement/.venv/bin/python; Blender=/opt/zetta-rsr/code/astra-real2sim-refinement/.runtime/blender-4.5.3-linux-x64/blender; set BLENDER_BIN and MODELING_ROBOT_ASSETS=/opt/zetta-rsr/code/astra-real2sim-refinement/local_assets/lift. Reuse normalized LIFT robot assets from runs/pen-episode002-lift-j1j2j5j6/artifacts/robot (native LIFT base_link, metre meshes, visual origins already baked); copy them into artifacts/robot and preserve the source URDF. Apply exact calibration in robot/pen_lift_scene_calibration.json: world native LIFT base_link, +Z up; head camera parent h_link2_1 with the exact T_parent_from_optical_camera; wrist optical cameras parent left_link6/right_link16 with exact side-specific matrices; optical axes X right/Y down/Z forward and convert render-camera frame by diag(1,-1,-1,1). Head offset follows measured head FK, not fixed world height. Use source per-device intrinsics and distortion from episode102 manifest for input timing; calibration-file nominal pinhole contract is a transferred camera model, document serial mismatch/transfer uncertainty and estimate/optimize scene-to-camera placement from actual RGB-D, do not claim source extrinsics exist (manifest camera_to_robot_extrinsics is null). Native joint order is left SDK J1..6 -> left_joint1..6, right SDK J1..6 -> right_joint11..16. Right raw SDK signs are [-1,-1,+1,+1,-1,-1], all offsets zero; left unchanged. Apply signs to velocities too. Jaw width is clip(SDK 0..5)*0.044/5, approximate. Lift height SDK*0.01m remains provisional; head yaw/pitch direct. Use all 592 states and 591 observed transitions with original timestamps. Camera records are asynchronous; derive exposure monotonic times from global color_device_ms and host_unix_ns-host_monotonic_ns as the pen pipeline does, not ordinal or host receipt time. Decode RGB and depth tar members. Model table, laptop base, hinged display, and relevant visible background. Build task collision geometry using evidence, but estimate mass/friction rather than invent measurements. Do not use prescribed object trajectories, welds, or grasp parenting. If alignment or contact fails, report it without blocking initialization. Render sim_rgb only from Blender/MuJoCo scene/cache, never copy or re-encode real_rgb as sim. Match each camera's frame count and source exposure mapping, verify decodability/nonblank/motion, inspect start/middle/end pairs, and report visual mismatch honestly. Keep robot visible. Deliver physics/replay diagnostics, source hashes, exact calibration snapshot, editable scene, scripts, and portable zip with relocation/reproduction checks. Maintain checkpoint.md at each stage."
+}

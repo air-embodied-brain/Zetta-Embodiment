@@ -1,0 +1,155 @@
+[
+  {
+    "path": "assets/videos/demo.mp4",
+    "role": "Demo — supplied demo_v2"
+  },
+  {
+    "path": "assets/videos/method.mp4",
+    "role": "Method video — supplied method_v1"
+  },
+  {
+    "path": "assets/videos/reconstruction-pen.mp4",
+    "role": "Candidate reconstruction comparison; needs confirmation"
+  },
+  {
+    "path": "assets/images/entry.jpg",
+    "role": "Simulation interface illustration"
+  },
+  {
+    "path": "assets/images/exit.jpg",
+    "role": "Simulation interface illustration"
+  },
+  {
+    "path": "assets/images/critic.png",
+    "role": "Simulation interface illustration"
+  },
+  {
+    "path": "assets/images/recovery.png",
+    "role": "Simulation interface illustration"
+  },
+  {
+    "path": "assets/images/framework.png",
+    "role": "Framework source-rendered v8"
+  },
+  {
+    "path": "assets/images/results-sequential.png",
+    "role": "Existing result graphic; final export/data needed"
+  },
+  {
+    "path": "assets/images/results-rounds.png",
+    "role": "Existing result graphic; final export/data needed"
+  },
+  {
+    "path": "assets/images/room-preview.jpg",
+    "role": "Preview only; not an interactive room model"
+  },
+  {
+    "path": "assets/videos/real-0.mp4",
+    "role": "real rollout: 01_place_a_pen"
+  },
+  {
+    "path": "assets/videos/real-water-key.mp4",
+    "role": "real rollout: PourWater",
+    "task": "PourWater",
+    "label": "PourWater",
+    "poster": "assets/images/real-water-key-poster.jpg",
+    "source_start_s": 17.5,
+    "duration_s": 7
+  },
+  {
+    "path": "assets/videos/real-2.mp4",
+    "role": "real rollout: 03_charge_earbuds"
+  },
+  {
+    "path": "assets/videos/real-3.mp4",
+    "role": "real rollout: 04_dispose_of_trash"
+  },
+  {
+    "path": "assets/videos/real-4.mp4",
+    "role": "real rollout: 05_pick_up_an_eraser"
+  },
+  {
+    "path": "assets/videos/real-5.mp4",
+    "role": "real rollout: 06_wipe_whiteboard"
+  },
+  {
+    "path": "assets/videos/sim-pen-01.mp4",
+    "role": "sim rollout: PickUpPen",
+    "task": "PickUpPen",
+    "label": "Rollout 1",
+    "poster": "assets/images/sim-pen-01-poster.jpg"
+  },
+  {
+    "path": "assets/videos/sim-pen-02.mp4",
+    "role": "sim rollout: PickUpPen",
+    "task": "PickUpPen",
+    "label": "Rollout 2",
+    "poster": "assets/images/sim-pen-02-poster.jpg"
+  },
+  {
+    "path": "assets/videos/sim-water-01.mp4",
+    "role": "sim rollout: PourWater",
+    "task": "PourWater",
+    "label": "Rollout 1",
+    "poster": "assets/images/sim-water-01-poster.jpg"
+  },
+  {
+    "path": "assets/videos/sim-water-02.mp4",
+    "role": "sim rollout: PourWater",
+    "task": "PourWater",
+    "label": "Rollout 2",
+    "poster": "assets/images/sim-water-02-poster.jpg"
+  },
+  {
+    "path": "assets/videos/sim-trash-01.mp4",
+    "role": "sim rollout: DumpTrash",
+    "task": "DumpTrash",
+    "label": "Rollout 1",
+    "poster": "assets/images/sim-trash-01-poster.jpg"
+  },
+  {
+    "path": "assets/videos/sim-trash-02.mp4",
+    "role": "sim rollout: DumpTrash",
+    "task": "DumpTrash",
+    "label": "Rollout 2",
+    "poster": "assets/images/sim-trash-02-poster.jpg"
+  },
+  {
+    "path": "assets/videos/sim-earphone-01.mp4",
+    "role": "sim rollout: ChargeEarphone",
+    "task": "ChargeEarphone",
+    "label": "Rollout 1",
+    "poster": "assets/images/sim-earphone-01-poster.jpg"
+  },
+  {
+    "path": "assets/videos/sim-earphone-02.mp4",
+    "role": "sim rollout: ChargeEarphone",
+    "task": "ChargeEarphone",
+    "label": "Rollout 2",
+    "poster": "assets/images/sim-earphone-02-poster.jpg"
+  },
+  {
+    "path": "assets/videos/learning-pen.mp4",
+    "role": "Agent-interface learning: PickUpPen",
+    "task": "PickUpPen",
+    "format": "Three views, explicit Agent Intervention / VLA Execution labels, recorded verification and ownership timeline"
+  },
+  {
+    "path": "assets/videos/learning-water.mp4",
+    "role": "Agent-interface learning: PourWater",
+    "task": "PourWater",
+    "format": "Three views, explicit Agent Intervention / VLA Execution labels, recorded verification and ownership timeline"
+  },
+  {
+    "path": "assets/videos/learning-phone.mp4",
+    "role": "Agent-interface learning: ChargePhone",
+    "task": "ChargePhone",
+    "format": "Three views, explicit Agent Intervention / VLA Execution labels, recorded verification and ownership timeline"
+  },
+  {
+    "path": "assets/videos/learning-earphone.mp4",
+    "role": "Agent-interface learning: ChargeEarphone",
+    "task": "ChargeEarphone",
+    "format": "Three views, explicit Agent Intervention / VLA Execution labels, recorded verification and ownership timeline"
+  }
+]

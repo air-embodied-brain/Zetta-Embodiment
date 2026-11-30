@@ -1,0 +1,95 @@
+{
+  "model": "/opt/zetta-rsr/controllers/agent_vla/water/runs/pi05_multitask900_pen_physics_v1/pi05-lift-rtc-v4-sim-pen20-water15-phone7-900",
+  "jobs": [
+    {
+      "id": "pourwater--episode004",
+      "gpu": 0,
+      "vla_port": 38369,
+      "gateway_port": 41503,
+      "task_sha256": "ba3a322f913b7c33e11de535a3745e97358e005429187ce4a2c8dc5b8e083441",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode005",
+      "gpu": 1,
+      "vla_port": 37181,
+      "gateway_port": 57807,
+      "task_sha256": "08c47a0873bef9e9b615d409724c7d6a93fb2f33c391da2d4524799c5a6b3a71",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode007",
+      "gpu": 2,
+      "vla_port": 39279,
+      "gateway_port": 56729,
+      "task_sha256": "e1a4ef46a1f658cd0984f214fd54c31f5d76a40cad294179c50e8ccc64b33db0",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode012",
+      "gpu": 3,
+      "vla_port": 48859,
+      "gateway_port": 35273,
+      "task_sha256": "9ca1549f60a02959754248f91ed117592479752ae92feaef0268dc15da776861",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode032",
+      "gpu": 4,
+      "vla_port": 59127,
+      "gateway_port": 53469,
+      "task_sha256": "544aa711e8e7c34140e06f98ffcca8b44da68d0f0171c4eaf3b62455db243937",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode058",
+      "gpu": 5,
+      "vla_port": 47651,
+      "gateway_port": 34991,
+      "task_sha256": "47ad8bf51a243abb9d422f1d4f97998e0a2510868eec3f0cce2903a1235ef35a",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode082",
+      "gpu": 6,
+      "vla_port": 42687,
+      "gateway_port": 35187,
+      "task_sha256": "6e1f57152710edfecbf545737f87fd39618413cfb4f8ebabdd537b88da5a5dde",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode108",
+      "gpu": 7,
+      "vla_port": 51539,
+      "gateway_port": 40805,
+      "task_sha256": "51e96992c9b14b3167b132bcca83b99a83b0fe18ac4350bb2cc5b47abffe8149",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode136",
+      "gpu": 0,
+      "vla_port": 34851,
+      "gateway_port": 45811,
+      "task_sha256": "603b844e4e9a17bf0a3fd7db926946e8f49fb1205ca5a3435240ad146b7477bb",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode160",
+      "gpu": 1,
+      "vla_port": 55125,
+      "gateway_port": 42253,
+      "task_sha256": "313fa16082bfe770f5377fcd4fd25b875be53bf3d3f8b886aaf7687f2988a631",
+      "reset_seed": 0,
+      "inference_seed": 42
+    }
+  ]
+}

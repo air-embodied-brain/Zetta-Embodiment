@@ -1,0 +1,71 @@
+{
+  "frame": "measured gripper frame; case position relative to jaw reference",
+  "formula": "component median of6 first retained-lift samples per favorable episode, then median across5 fresh fitting episodes",
+  "records": [
+    {
+      "episode": "inspection/retry003/charge_earphone--episode003",
+      "observations": [
+        108,
+        113
+      ],
+      "case_in_gripper_m": [
+        0.05962863600646796,
+        -0.003598654892220546,
+        0.01814445234290246
+      ]
+    },
+    {
+      "episode": "inspection/cohort/charge_earphone--episode095",
+      "observations": [
+        254,
+        259
+      ],
+      "case_in_gripper_m": [
+        0.07030702115663784,
+        -0.005482297869150908,
+        0.02162746433536649
+      ]
+    },
+    {
+      "episode": "rounds/round-01/layout-03-pure",
+      "observations": [
+        113,
+        118
+      ],
+      "case_in_gripper_m": [
+        0.07632637845623431,
+        -0.007108960506875865,
+        -0.003423645042488519
+      ]
+    },
+    {
+      "episode": "rounds/round-01/layout-08-pure",
+      "observations": [
+        100,
+        105
+      ],
+      "case_in_gripper_m": [
+        0.07784314540107524,
+        -0.0065665150011779885,
+        0.010905643345683254
+      ]
+    },
+    {
+      "episode": "rounds/round-01/layout-09-pure",
+      "observations": [
+        106,
+        111
+      ],
+      "case_in_gripper_m": [
+        0.07146122670253566,
+        -0.004972648108094721,
+        0.018883709067532974
+      ]
+    }
+  ],
+  "target_m": [
+    0.07146122670253566,
+    -0.005482297869150908,
+    0.01814445234290246
+  ]
+}

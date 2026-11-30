@@ -1,0 +1,90 @@
+{
+  "status": "completed",
+  "video": "/opt/zetta-rsr/code/Agentic-Embodied/export/laptop_base_x_three_view.mp4",
+  "frames": 170,
+  "side_front_video": "/opt/zetta-rsr/code/Agentic-Embodied/export/laptop_base_x_side_front.mp4",
+  "side_front_frames": 170,
+  "side_front_camera": {
+    "prim": "/World/ExportSideFront",
+    "eye_world_m": [
+      0.9015062587871385,
+      -1.9156330953761183,
+      1.5938564881698412
+    ],
+    "focus_world_m": [
+      2.3752873245528074,
+      0.18914439607139097,
+      0.6586499389323072
+    ],
+    "bounds_world_m": [
+      [
+        1.981829701420973,
+        -0.2513768510799586,
+        0.017160756198509892
+      ],
+      [
+        2.7687449476846417,
+        0.6296656432227405,
+        1.3001391216661045
+      ]
+    ],
+    "resolution": [
+      960,
+      720
+    ],
+    "azimuth_deg": 55,
+    "elevation_deg": 20,
+    "padding": 1.2
+  },
+  "result": {
+    "actions": 159,
+    "last_step": {
+      "processed_action": "[ 1.92642212e-02  2.46047974e-02  1.96456909e-02 -2.07901001e-02\n  1.12533569e-02 -1.04904175e-02 -1.34887695e-02 -8.10261257e-03\n -8.79920006e-01  5.23867965e-01  2.44565576e-01 -2.32560828e-01\n  8.77357900e-01 -5.13316761e-24]",
+      "filter": {
+        "raw_arm_step": 2.47955322265625e-05,
+        "raw_gripper_step": 7.89718081480625e-24,
+        "output_arm_step": 8.702278137207031e-06,
+        "output_gripper_step": 2.764013206296097e-24
+      },
+      "terminated": false,
+      "truncated": false,
+      "evaluation": {
+        "evaluator": "articulation_joint_and_support_v1",
+        "success": false,
+        "progress": 0.0,
+        "joint_angle_rad": -1.434688687324524,
+        "on_support": false
+      }
+    },
+    "evaluation": {
+      "evaluator": "articulation_joint_and_support_v1",
+      "success": false,
+      "progress": 0.0,
+      "joint_angle_rad": -1.434688687324524,
+      "on_support": false
+    },
+    "requested_translation_base_m": [
+      0.1,
+      0,
+      0.1
+    ],
+    "requested_rotation_base_rotvec_rad": [
+      -0.7853981633974483,
+      0,
+      0
+    ],
+    "measured_translation_base_m": [
+      0.10004558290018671,
+      3.2531948901178936e-05,
+      0.09912364008188712
+    ],
+    "measured_rotation_base_rotvec_deg": [
+      -44.95114883887325,
+      0.15628962167005694,
+      0.11020978908506035
+    ],
+    "frame": "base",
+    "speed_m_s": 0.03
+  },
+  "failure": null
+}

@@ -1,0 +1,36 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "stage": "C1 Contact",
+      "failure_stage": "C1 Contact and downstream R1 Release",
+      "risk": "VLA can close with the gripper laterally offset or at an unfavorable height above the case, causing the fingers to miss or acquire a weak hold, resulting in Contact failure or loss before Release.",
+      "status": "suspected",
+      "evidence_for": [
+        "Fitting episodes053,115,074,135,156 close with case-frame lateral offsets about12\u201336mm and never achieve a verified lift.",
+        "Fitting003 and029 establish retained lifts;095 eventually establishes one after retries."
+      ],
+      "evidence_against": [
+        "The first095 approach is close to the favorable position yet fails; pose centering alone may not explain all failures.",
+        "Successful029 has15mm lateral pre-closure offset, so favorable and unfavorable states overlap."
+      ],
+      "falsifier": "A completed correction reaches the target center with open jaw but Contact failures persist across varied layouts."
+    },
+    {
+      "id": "H02",
+      "stage": "R1 Release",
+      "failure_stage": "R1 Release",
+      "risk": "VLA can begin opening while the held case is away from the stand support region, causing the case to settle on the table or remain unsupported, resulting in Release failure.",
+      "status": "untested release-pose mechanism; suspected dependency",
+      "evidence_for": [
+        "Fitting003 provides a favorable held-case stand-relative pose before opening.",
+        "Fitting029 shows loss after Contact, but current evidence cannot resolve weak grasp versus premature opening."
+      ],
+      "evidence_against": [
+        "029 also develops a weak hold, so an upstream Contact defect may explain the misplaced release.",
+        "095 exhausts its budget while still carrying the case, which a release-pose adjustment cannot address."
+      ],
+      "falsifier": "Meaningful pre-release alignment does not improve retention, or displaced cases are already lost before the pre-release check."
+    }
+  ]
+}

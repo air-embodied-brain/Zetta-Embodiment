@@ -1,0 +1,10 @@
+rules:
+  - id: R03
+    stage: Interaction
+    hypotheses: [H02, H03]
+    intervention_type: takeover
+    check_timing: "Before first physical panel contact, check every committed VLA observation while the eraser hull is 12–32 mm from the board and closing."
+    risk_criterion: "This is the entry cue for a stage that pure VLA failed in 19 of 20 sampled layouts across two cohorts. The first two live adjustments changed their intended poses, but failed to improve performance consistently."
+    action: "Take ownership of the wiping stroke. Combine normal contact regulation with motion towards substantial visible-ink patches, use current board-plane contact and remaining ink after each motion, and replan after a measured translation is nearly achieved. Use only stock relative move_eef commands and preserve the held grip."
+    handback: "The existing ink evaluator ends a successful episode. If stock motion or the controller cannot continue, record why and return the last committed state to fresh VLA whenever the episode remains runnable."
+    implementation: wipe_workflow/knowledge/after-round-02/critic.py

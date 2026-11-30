@@ -1,0 +1,359 @@
+{
+  "round": 4,
+  "layouts": [
+    {
+      "id": "layout00",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout00/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.6388651817746857,
+        0.17772955313381586,
+        0.1834052650914986
+      ],
+      "pose": {
+        "position": [
+          2.812732137628765,
+          1.0601596168190868,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3344684678575112,
+          0,
+          0,
+          0.9424069418298281
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout01",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout01/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.4159840966903226,
+        0.4795005123200411,
+        0.10451539098963626
+      ],
+      "pose": {
+        "position": [
+          2.8128114587857755,
+          1.0440570984438993,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.32203093207108147,
+          0,
+          0,
+          0.9467291475334593
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout02",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout02/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.6064404330259938,
+        0.2615312036798728,
+        0.13202836329413356
+      ],
+      "pose": {
+        "position": [
+          2.810721729268353,
+          1.057986716408159,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3310202939085725,
+          0,
+          0,
+          0.943623635259674
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout03",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout03/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.41098136717141376,
+        0.3857253307867495,
+        0.20329330204183677
+      ],
+      "pose": {
+        "position": [
+          2.741793301636091,
+          1.0927430511419227,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.32590197060796433,
+          0,
+          0,
+          0.9454035675592967
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout04",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout04/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.1674221170998214,
+        0.8170098299044266,
+        0.015568052995751867
+      ],
+      "pose": {
+        "position": [
+          2.812850886876638,
+          1.0261033243126878,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.30805439426547343,
+          0,
+          0,
+          0.9513687456363764
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout05",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout05/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.3551741968592049,
+        0.6301261136986489,
+        0.014699689442146316
+      ],
+      "pose": {
+        "position": [
+          2.733257110673197,
+          1.0894292209781753,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3158018511899409,
+          0,
+          0,
+          0.9488251634442493
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout06",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout06/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.023998040624776527,
+        0.9047574766696849,
+        0.0712444827055385
+      ],
+      "pose": {
+        "position": [
+          2.8182959247920873,
+          1.015288648727657,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3044096270420824,
+          0,
+          0,
+          0.9525412216613517
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout07",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout07/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.6721917357132914,
+        0.10485295700262685,
+        0.22295530728408178
+      ],
+      "pose": {
+        "position": [
+          2.8141267188320955,
+          1.0624493272125874,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.33746347642407626,
+          0,
+          0,
+          0.941338622430726
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout08",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout08/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.18356863768889956,
+        0.41635758557556235,
+        0.4000737767355381
+      ],
+      "pose": {
+        "position": [
+          2.832040500481798,
+          1.0256588688897328,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3246380683529634,
+          0,
+          0,
+          0.9458383184117974
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout09",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/layout09/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.0019723113599225957,
+        0.4804654892282587,
+        0.5175621994118186
+      ],
+      "pose": {
+        "position": [
+          2.765200878969701,
+          1.0612410269579442,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.321991069697477,
+          0,
+          0,
+          0.9467427058261788
+        ]
+      },
+      "accepted": false
+    }
+  ],
+  "sampling": "Convex combinations of fitting tray-relative XY/yaw, transformed into sampled source tray; source Z unchanged; matching USD/config transforms;069 excluded",
+  "hypotheses": "knowledge/after-round-03",
+  "code": "study/rules_v04.py",
+  "frozen_sha256": {
+    "hypotheses.yaml": "6d9dc85f85c7371ac3728276164d8f2c1bf34ad8605086ac1d7a54a078bd71c6",
+    "launch.py": "958c172016065b4c5a72b391832f219fe16cb4c22e7eea5aaa9e7c55e2c02a11",
+    "profile.json": "015d54f027504bc60a5cc88cbdef1c3b9c62cd54cf2c26acb82731f21ff7c921",
+    "sitecustomize.py": "d8e09bc8dd7931e78a1bd73c4c8d0d6e94d539ce4e7a01c26b1d8c1c1796ef2d",
+    "prepare_round_v2.py": "e3d0ba08c81e1aa7a6318235b92f6a2eddd6b767a2f3b357fba36caae46c0350",
+    "prefix_audit.json": "7855367d5448befede57c690d504dada06db7c45d64be89f71e9adc7cdcf658b",
+    "rules_v04.py": "7d96f902df1e15168f4969d091e4c5f019aa5bc8cd6e98f6e87f9b0c40f2264a",
+    "resample_v3.py": "c957c3e910a4d955d5c8a53d47179c471c43fb2cbf56432b0ae3aa0a0c21df8b",
+    "rules.yaml": "f21c7f5fd16519149e482079d17312ffcc9ed29abdb85c9e7383b28310d7af0b"
+  },
+  "max_tool_attempts_both_arms": 361,
+  "merged_replay": false,
+  "reset_replacements": {
+    "layout01": {
+      "id": "layout01",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/resampled03/layout01/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.20195356821592014,
+        0.11796835894022092,
+        0.6800780728438589
+      ],
+      "pose": {
+        "position": [
+          2.8458935170645403,
+          1.0258239460383145,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3369247238212477,
+          0,
+          0,
+          0.9415315876156126
+        ]
+      },
+      "accepted": false
+    },
+    "layout04": {
+      "id": "layout04",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/resampled01/layout04/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.021922502520077495,
+        0.8248855783975024,
+        0.15319191908241991
+      ],
+      "pose": {
+        "position": [
+          2.8517455427297844,
+          1.040053168034366,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3077274435830276,
+          0,
+          0,
+          0.9514745506138641
+        ]
+      },
+      "accepted": false
+    },
+    "layout06": {
+      "id": "layout06",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/resampled01/layout06/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.30919739665823803,
+        0.010637764535368615,
+        0.6801648388063932
+      ],
+      "pose": {
+        "position": [
+          2.8439361350868397,
+          1.0337330772574052,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.34133037547681183,
+          0,
+          0,
+          0.939943389134079
+        ]
+      },
+      "accepted": false
+    },
+    "layout08": {
+      "id": "layout08",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round04/resampled02/layout08/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.5603395048619261,
+        0.1696628444430134,
+        0.26999765069506043
+      ],
+      "pose": {
+        "position": [
+          2.8185566868571343,
+          1.053999874848566,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3348001522917168,
+          0,
+          0,
+          0.9422891583932415
+        ]
+      },
+      "accepted": false
+    }
+  }
+}

@@ -1,0 +1,355 @@
+{
+  "status": "observed",
+  "histories": [
+    {
+      "trigger": {
+        "generation": 1,
+        "observation_id": "obs-131",
+        "role": "interaction",
+        "rule_id": "R01",
+        "step_index": 131
+      },
+      "directives": [
+        {
+          "arguments": {
+            "arm": "right",
+            "delta_rotvec_rad": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "delta_xyz_m": [
+              -0.0004246624724927033,
+              -0.009990979020271422,
+              3.0865248352330295e-08
+            ],
+            "frame": "world",
+            "generation": 1,
+            "observation_id": "obs-131",
+            "speed_m_s": 0.03
+          },
+          "evidence": {
+            "capture": 0.0,
+            "cup_lift_m": -1.192332587107714e-07,
+            "dry": true,
+            "kettle_tilt_deg": 51.05857476775141,
+            "left_cup_xyz_m": [
+              0.37184354662895197,
+              -0.11385717988014205,
+              0.20124340057373039
+            ],
+            "left_wrist": {
+              "position_m": [
+                3.131550543915967,
+                -0.14877595808508845,
+                1.031404397039866
+              ],
+              "quaternion_wxyz": [
+                0.1988059733623149,
+                -0.5586999339161671,
+                0.805183451227007,
+                -0.0031904024353593217
+              ]
+            },
+            "observation": "obs-131",
+            "outlet_cup_xyz_m": [
+              -0.001196100441367593,
+              0.028141951364211163,
+              0.14583862488229707
+            ],
+            "outlet_radial_m": 0.0281673584642129,
+            "simulation_s": 6.549999999999784,
+            "spill": 0.0
+          },
+          "generation": 1,
+          "observation_id": "obs-131",
+          "phase": "action",
+          "reason": "dry pour outlet outside adjustment radius",
+          "role": "interaction",
+          "rule_id": "R01",
+          "step_index": 131,
+          "tool": "arx.move_eef"
+        }
+      ],
+      "stock": [
+        {
+          "tool": "arx.move_eef",
+          "arm": "right",
+          "request": {
+            "arguments": {
+              "arm": "right",
+              "delta_rotvec_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "delta_xyz_m": [
+                -0.0004246624724927033,
+                -0.009990979020271422,
+                3.0865248352330295e-08
+              ],
+              "frame": "world",
+              "generation": 1,
+              "observation_id": "obs-131",
+              "speed_m_s": 0.03
+            },
+            "control_epoch": 0,
+            "decision_ref": "decision-71bfd645887a4e329740795876bd5ffe",
+            "evidence_ids": [],
+            "observation_id": "obs-131",
+            "reason": "Automatic bounded nominal continuation",
+            "request_id": "71bfd645887a4e329740795876bd5ffe",
+            "schema_version": "arx.tool.request.v1",
+            "tool": "arx.move_eef"
+          },
+          "receipt": {
+            "budget_remaining": {
+              "decisions": 94,
+              "recoveries": 1,
+              "steps": 458
+            },
+            "control_epoch": 0,
+            "critic_event_ids": [],
+            "error": null,
+            "event_sequence": 980,
+            "executed_steps": 26,
+            "observation_id_after": "obs-157",
+            "observation_id_before": "obs-131",
+            "operation_id": "71bfd645887a4e329740795876bd5ffe",
+            "planned_steps": 34,
+            "recovery_context": null,
+            "request_id": "71bfd645887a4e329740795876bd5ffe",
+            "result": {
+              "command_target_reached": true,
+              "completion": "plan_exhausted",
+              "intervention": {
+                "arguments": null,
+                "evidence": {
+                  "capture": 0.0,
+                  "cup_lift_m": -5.96286151566261e-08,
+                  "dry": true,
+                  "kettle_tilt_deg": 51.45229102090053,
+                  "left_cup_xyz_m": [
+                    0.3717643469572066,
+                    -0.11377518624067294,
+                    0.20126736164093037
+                  ],
+                  "left_wrist": {
+                    "position_m": [
+                      3.1314189344897008,
+                      -0.14883111171788474,
+                      1.0314198802971697
+                    ],
+                    "quaternion_wxyz": [
+                      0.19881421110615985,
+                      -0.5587045698709031,
+                      0.8051782477983308,
+                      -0.0031784178476834068
+                    ]
+                  },
+                  "observation": "obs-157",
+                  "outlet_cup_xyz_m": [
+                    -0.0013231270501907985,
+                    0.01798738752132127,
+                    0.14556107138548174
+                  ],
+                  "outlet_radial_m": 0.01803598555757713,
+                  "progress_m": 0.01013137290663577,
+                  "right_shift_m": [
+                    0.010772109031677246,
+                    -0.0012889206409454346,
+                    0.0007050037384033203
+                  ],
+                  "simulation_s": 7.849999999999641,
+                  "spill": 0.0
+                },
+                "generation": 1,
+                "observation_id": "obs-157",
+                "phase": "complete",
+                "reason": "measured inward motion",
+                "role": "interaction",
+                "rule_id": "R01",
+                "step_index": 157,
+                "tool": null
+              },
+              "last_committed_step": 157,
+              "physical_arrival_verified": false
+            },
+            "schema_version": "arx.tool.result.v1",
+            "status": "completed",
+            "tool": "arx.move_eef",
+            "write_certainty": "completed"
+          }
+        }
+      ],
+      "handback": [
+        979,
+        "v3_intervention_handback",
+        {
+          "arguments": null,
+          "evidence": {
+            "capture": 0.0,
+            "cup_lift_m": -5.96286151566261e-08,
+            "dry": true,
+            "kettle_tilt_deg": 51.45229102090053,
+            "left_cup_xyz_m": [
+              0.3717643469572066,
+              -0.11377518624067294,
+              0.20126736164093037
+            ],
+            "left_wrist": {
+              "position_m": [
+                3.1314189344897008,
+                -0.14883111171788474,
+                1.0314198802971697
+              ],
+              "quaternion_wxyz": [
+                0.19881421110615985,
+                -0.5587045698709031,
+                0.8051782477983308,
+                -0.0031784178476834068
+              ]
+            },
+            "observation": "obs-157",
+            "outlet_cup_xyz_m": [
+              -0.0013231270501907985,
+              0.01798738752132127,
+              0.14556107138548174
+            ],
+            "outlet_radial_m": 0.01803598555757713,
+            "progress_m": 0.01013137290663577,
+            "right_shift_m": [
+              0.010772109031677246,
+              -0.0012889206409454346,
+              0.0007050037384033203
+            ],
+            "simulation_s": 7.849999999999641,
+            "spill": 0.0
+          },
+          "generation": 1,
+          "observation_id": "obs-157",
+          "phase": "complete",
+          "reason": "measured inward motion",
+          "role": "interaction",
+          "rule_id": "R01",
+          "step_index": 157,
+          "tool": null
+        }
+      ],
+      "fresh_rtc": {
+        "fresh_inference": true,
+        "generation": 1,
+        "observation_id": "obs-157"
+      },
+      "fresh_vla_receipt": {
+        "budget_remaining": {
+          "decisions": 93,
+          "recoveries": 1,
+          "steps": 428
+        },
+        "control_epoch": 0,
+        "critic_event_ids": [],
+        "error": null,
+        "event_sequence": 1165,
+        "executed_steps": 30,
+        "observation_id_after": "obs-187",
+        "observation_id_before": "obs-157",
+        "operation_id": "9cb785ba49874c5fae8e2f7f0d54e4aa",
+        "planned_steps": null,
+        "recovery_context": null,
+        "request_id": "9cb785ba49874c5fae8e2f7f0d54e4aa",
+        "result": {
+          "command_target_reached": null,
+          "completion": "plan_exhausted",
+          "last_committed_step": 187,
+          "physical_arrival_verified": false
+        },
+        "schema_version": "arx.tool.result.v1",
+        "status": "completed",
+        "tool": "arx.zeva",
+        "write_certainty": "completed"
+      }
+    }
+  ],
+  "live_check_events": [
+    {
+      "capture": 0.0,
+      "cup_lift_m": -1.192332587107714e-07,
+      "decision": "adjustment",
+      "dry": true,
+      "kettle_tilt_deg": 51.05857476775141,
+      "left_cup_xyz_m": [
+        0.37184354662895197,
+        -0.11385717988014205,
+        0.20124340057373039
+      ],
+      "left_wrist": {
+        "position_m": [
+          3.131550543915967,
+          -0.14877595808508845,
+          1.031404397039866
+        ],
+        "quaternion_wxyz": [
+          0.1988059733623149,
+          -0.5586999339161671,
+          0.805183451227007,
+          -0.0031904024353593217
+        ]
+      },
+      "observation": "obs-131",
+      "outlet_cup_xyz_m": [
+        -0.001196100441367593,
+        0.028141951364211163,
+        0.14583862488229707
+      ],
+      "outlet_radial_m": 0.0281673584642129,
+      "rule_id": "R01",
+      "simulation_s": 6.549999999999784,
+      "spill": 0.0
+    },
+    {
+      "capture": 0.6241255758403003,
+      "cup_lift_m": 0.0008071654523766902,
+      "decision": "attempt_window_open",
+      "dry": false,
+      "kettle_tilt_deg": 4.771976076576182e-05,
+      "left_cup_xyz_m": [
+        0.052568453699875645,
+        -0.017863350722408803,
+        0.09009295035282418
+      ],
+      "left_wrist": {
+        "position_m": [
+          3.008803363822155,
+          -0.45393033941718186,
+          0.9122605297467419
+        ],
+        "quaternion_wxyz": [
+          0.12295506826696304,
+          -0.47352882966833415,
+          0.8717780508217919,
+          -0.025603295994100023
+        ]
+      },
+      "observation": "obs-458",
+      "outlet_cup_xyz_m": [
+        -0.15181935753676123,
+        0.4267331420583284,
+        0.13748134543581209
+      ],
+      "outlet_radial_m": 0.4529351960864252,
+      "rule_id": "R02",
+      "simulation_s": 22.900000000001953,
+      "spill": 0.009725302849343115
+    }
+  ],
+  "live_checks": {
+    "R01 adjustment": 1,
+    "R02 attempt_window_open": 1
+  },
+  "nominal_operations": {
+    "arx.zeva": 16,
+    "arx.move_eef": 1
+  },
+  "committed": 484
+}

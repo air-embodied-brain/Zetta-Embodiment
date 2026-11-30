@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "Contact",
+      "hypotheses": [
+        "H01",
+        "H02"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "open-jaw Contact preparation after full gripper-object distance first reaches fitting pre-stage range 0.20927262154363327m; stop permanently at intended closure/touch or verified prepared-state handback",
+      "risk_criterion": "object-relative XY error >8mm from fixed favorable fitting candidate within nearby open-jaw stage window",
+      "action": "native move_eef toward fixed target up to10mm per request; measured8mm handback ends preparation ownership; no count/time caps",
+      "handback": "native completed move then fresh VLA; controller failure yields to VLA",
+      "implementation": "study/rules_v04.py"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"schema_version":"arx.scene_parameterization.v1","objects":{"phone":{"prim_paths":["/PlacedRobot/Bodies/phone"],"translate_axes":["x","y"],"rotate_axes":["z"],"attached_objects":[]},"wireless_charger":{"prim_paths":["/PlacedRobot/Bodies/wireless_charger"],"translate_axes":["x","y"],"rotate_axes":["z"],"attached_objects":[]}},"task_relevant_objects":["phone","wireless_charger"]}

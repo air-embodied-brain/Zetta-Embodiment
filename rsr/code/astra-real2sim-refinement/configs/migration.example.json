@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "blender": "blender",
+  "robot_assets": "../data/X5A",
+  "tasks": [
+    {
+      "id": "PlaceBeaker",
+      "source_artifacts": "../runs/arx-example/tasks/PlaceBeaker/workspace/artifacts",
+      "replay_dir": "../artifacts/PlaceBeaker/mujoco",
+      "physics_dir": "../artifacts/PlaceBeaker/mujoco_physics",
+      "source_status": "unknown"
+    }
+  ]
+}

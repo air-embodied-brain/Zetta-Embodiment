@@ -1,0 +1,104 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.13817867853094112,
+      0.9904073163566914,
+      2.2507337693370534e-05,
+      2.1513278407590084
+    ],
+    [
+      -0.9904072963312477,
+      -0.13817868026470714,
+      0.0001992338641965528,
+      -1.5085931887822606
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "placement": "opposite/chair side; yaw +180 degrees relative to close-computer",
+  "table_surface_z_m": 0.8124458193778992,
+  "source_episode": "/opt/external/robo_data/archives/ChargePhone/charge_phone_3--episode059",
+  "object_fit": {
+    "phone": [
+      2.3899642513243493,
+      -1.0694192717995532,
+      63.866243328002554
+    ],
+    "charger": [
+      2.4011123003344363,
+      -0.8330491161821685,
+      -10.660710756284374
+    ],
+    "spare": [
+      2.3484712213602577,
+      -0.9555507448892282,
+      9.0
+    ],
+    "pad_depth_m": -0.004,
+    "phone_friction": 1.28
+  },
+  "lift_change": {
+    "delta_m": 0.28,
+    "source_position_m": 0.16598656227222264,
+    "reset_position_m": 0.4459865622722227,
+    "already_applied": true
+  },
+  "room_source": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickuppens-room-v2/artifacts/scene.usd",
+  "chair_side": true,
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 5.29661974,
+    "last_grasp_dispatch_s": 5.29661974,
+    "release_dispatch_s": 12.786068821,
+    "target_xy_adjustment_mm": [
+      2.347205508991907,
+      6.695841936551037
+    ],
+    "estimated_release_before_charger_mm": [
+      -51.5605076254183,
+      2.3513719658518895,
+      94.54347751569259
+    ],
+    "estimated_release_after_charger_mm": [
+      -44.510699353303956,
+      3.0099135607222216,
+      95.0019524168293
+    ],
+    "stock_grasp_point_above_table_mm": 11.6305824418943,
+    "right_hand_origin_above_table_before_mm": 199.93162180936298,
+    "right_hand_origin_above_table_after_mm": 189.9316220103664
+  },
+  "stock_cad_fit": {
+    "two_finger_fit_found": true,
+    "approx_first_contact_per_finger_mm": [
+      39.17519551077447,
+      37.83477911472994
+    ],
+    "cost": 2.298354601053384,
+    "source_pose_xy_adjustment_mm": [
+      3,
+      9
+    ],
+    "source_pose_yaw_adjustment_deg": 0.0,
+    "estimated_release_charger_mm": [
+      -42.14701525809666,
+      3.2529842578552515,
+      95.3006147062232
+    ]
+  },
+  "lift28_verification": {
+    "right_hand_origin_above_table_before_mm": 189.9316220103664,
+    "right_hand_origin_above_table_after_mm": 179.93162221137015,
+    "object_placement_change": null
+  }
+}

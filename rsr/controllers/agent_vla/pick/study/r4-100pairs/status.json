@@ -1,0 +1,14 @@
+{
+  "phase": "complete",
+  "valid_completed": 200,
+  "pure": {
+    "n": 100,
+    "success": 71
+  },
+  "rule": {
+    "n": 100,
+    "success": 48
+  },
+  "paired_complete": 100,
+  "updated_unix": 1795199248.6486824
+}

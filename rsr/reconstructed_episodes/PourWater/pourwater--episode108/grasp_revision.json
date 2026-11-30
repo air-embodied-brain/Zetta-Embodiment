@@ -1,0 +1,35 @@
+{
+  "source_resized_scene": "/opt/external/robo_data/simulated/PourWater/kettle-21x11-camera-v2/pourwater--episode108/scene",
+  "world_translation_m": [
+    -0.0012,
+    -0.0136,
+    0.0
+  ],
+  "yaw_offset_deg": -10.0,
+  "pose_before": {
+    "position_m": [
+      2.700661159117103,
+      -0.3662524960720064,
+      0.8765657362036187
+    ],
+    "quaternion_wxyz": [
+      0.9999619230641713,
+      -6.776521607212783e-21,
+      -8.470652009015978e-22,
+      0.008726535498373942
+    ]
+  },
+  "pose_after": {
+    "position_m": [
+      2.699461159117103,
+      -0.3798524960720064,
+      0.8765657362036187
+    ],
+    "quaternion_wxyz": [
+      0.996917333733128,
+      -6.693952128521174e-21,
+      3.306722265804376e-22,
+      -0.07845909572784493
+    ]
+  }
+}

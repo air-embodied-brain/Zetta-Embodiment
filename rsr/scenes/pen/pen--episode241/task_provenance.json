@@ -1,0 +1,184 @@
+{
+  "producer_task_id": "PenEpisode000CroppedFoundationPose",
+  "start_state_source": "Independent measured worker-clock interpolation at crop host time0; native FK.",
+  "robot_initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_lift": 0.5742523002624512,
+    "joint_h_1": -0.00324249267578125,
+    "left_joint1": 0.01316070556640625,
+    "right_joint11": -0.23174667358398438,
+    "joint_h_2": 0.6666288375854492,
+    "left_joint2": 0.01163482666015625,
+    "right_joint12": -1.500152587890625,
+    "left_joint3": 0.01964569091796875,
+    "right_joint13": 1.2716484069824219,
+    "left_joint4": -0.02193450927734375,
+    "right_joint14": -0.3824291229248047,
+    "left_joint5": 0.01125335693359375,
+    "right_joint15": 0.18825817108154297,
+    "left_joint6": -0.06809329986572266,
+    "right_joint16": 0.21572399139404297,
+    "left_joint7": -0.035876368045806885,
+    "left_joint8": 0.035876368045806885,
+    "right_joint17": -0.04285675978660583,
+    "right_joint18": 0.04285675978660583
+  },
+  "state_dim": 17,
+  "action_dim": 16,
+  "action_semantic": "absolute_eef_training_frames",
+  "action_frame_status": "native arm-base/link6 frames; training transfer unvalidated",
+  "success_evaluation": {
+    "evaluator": "both_pens_supported_inside_hollow_rack_after_correctly_timed_contact_lift",
+    "implementation": "evidence/additional_stage3_physics/physics_metrics.json; axial endpoint containment and final speed check, with source grasp brackets"
+  },
+  "failure_evaluation": {
+    "nonfinite_state": true,
+    "max_steps": 600
+  },
+  "timing": {
+    "action_hz": 20,
+    "physics_dt_s": 0.0033333333333333335,
+    "physics_steps_per_action": 15,
+    "status": "Adapter configuration, separate from source exposure/worker clocks."
+  },
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "96b76be0c943514cbce99cab5c638af7bdf581c67b24d1be63a4973cf5ba7c65",
+  "calibration_version": 1,
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_per_catch_m": 0.0445,
+  "camera_extrinsics": "Transferred baseline v1, not independently measured for this episode.",
+  "scene": "scene.usd",
+  "initial_robot_pose": {
+    "position_m": [
+      2.3887173984288985,
+      0.19291645975799235,
+      0.06706302336306251
+    ],
+    "quaternion_wxyz": [
+      0.7543800996008729,
+      6.776169761951903e-05,
+      -7.388186962923011e-05,
+      0.6564378533235258
+    ]
+  },
+  "initial_object_poses": {
+    "pen": {
+      "position_m": [
+        2.2161930379223325,
+        -0.3632330367956821,
+        0.8168461149399859
+      ],
+      "quaternion_wxyz": [
+        -0.5666032488739966,
+        0.4230366342977669,
+        0.5666057634660131,
+        0.42303507326762657
+      ]
+    },
+    "pen_secondary": {
+      "position_m": [
+        2.1417763551857947,
+        -0.24657927717294106,
+        0.8168459883734099
+      ],
+      "quaternion_wxyz": [
+        -0.7017066984771501,
+        0.08721794670362377,
+        0.7017080746390071,
+        0.08721534882989201
+      ]
+    },
+    "book": {
+      "position_m": [
+        2.4021562808482075,
+        -0.3578298359379428,
+        0.8152759051999493
+      ],
+      "quaternion_wxyz": [
+        0.012368924730424944,
+        -7.903020555458263e-07,
+        1.9328526662522034e-06,
+        0.9999235019223485
+      ]
+    },
+    "pen_rack": {
+      "position_m": [
+        2.145966634104543,
+        -0.5024567359723646,
+        0.8599991878336752
+      ],
+      "quaternion_wxyz": [
+        0.044799908191947325,
+        -8.530362975230567e-07,
+        1.9066318202572607e-06,
+        0.9989959800828181
+      ]
+    }
+  },
+  "lift_height_change_m": 0.4,
+  "producer_task_schema_version": "arx.portable_scene.v2",
+  "producer_execution_steps": 387,
+  "producer_max_steps": 600,
+  "producer_start_state": [
+    0.09821438136202443,
+    0.0009671302119841352,
+    -0.16898880192746724,
+    0.06854283461820403,
+    0.003388976600404492,
+    0.0889716970002956,
+    0.035876368045806885,
+    0.32424440671609495,
+    -0.08208386173236848,
+    -0.31317308021366685,
+    -0.14395185692818727,
+    -0.5886166379011513,
+    -0.35566988865233473,
+    0.04285675978660583,
+    -0.00324249267578125,
+    0.6666288375854492,
+    0.5742523002624512
+  ],
+  "producer_success_evaluation": {
+    "evaluator": "both_pens_supported_inside_hollow_rack_after_correctly_timed_contact_lift",
+    "implementation": "evidence/additional_stage3_physics/physics_metrics.json; axial endpoint containment and final speed check, with source grasp brackets"
+  },
+  "success_criterion_adaptation": {
+    "status": "unsupported_unscored",
+    "reason": "unsupported_evaluator",
+    "source_evaluator": "both_pens_supported_inside_hollow_rack_after_correctly_timed_contact_lift",
+    "source_criterion": {
+      "evaluator": "both_pens_supported_inside_hollow_rack_after_correctly_timed_contact_lift",
+      "implementation": "evidence/additional_stage3_physics/physics_metrics.json; axial endpoint containment and final speed check, with source grasp brackets"
+    }
+  },
+  "producer_failure_evaluation": {
+    "nonfinite_state": true,
+    "max_steps": 600
+  }
+}

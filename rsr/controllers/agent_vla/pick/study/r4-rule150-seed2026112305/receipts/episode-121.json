@@ -1,0 +1,16 @@
+{
+  "result_sha256": "d6ad7beab1504f9b52d1277086ef78cc03b981f89843ae5bf8e4921d110e6739",
+  "score_sha256": "431ee9b602ac44ae160e71021d642a4ec5570d49ca26a891844d4fa8d5b7fea2",
+  "journal_sha256": "5641ab1ff0edbbeb34f03a5fab0911f81f6ecf482853adfa50eeec633ce59640",
+  "media_sha256": {
+    "front_rgb.mp4": "7fb03a0e99b9f4bb3b7fa16dc7cbf040f780a77411cac675e0da96c6f5e074be",
+    "left_rgb.mp4": "81c5ee87afe41f83836c1634e52ed9fd53a93ad0a72f56db617fdfe0065f09ac",
+    "right_rgb.mp4": "029ee5fde6c4f629b51c305118e010933ea9a6adda806f32e19c6ebffeaeadb7",
+    "three_view.mp4": "1fa653b042d47d318a1668d643b523f92021c4efc03a420b3f33681df5f93e87",
+    "external_side_front.mp4": "5a82582b12ce0e60f243bc9507967383dc14bfa9736cfa3ffabc230cf6677d50"
+  },
+  "accepted_layout_sha256": "de43933e51ad72843964c46c0791b50b5fc2c91f00d1de1f08c74080b28ad118",
+  "owned_policy_pid": 3201442,
+  "owned_policy_port": 51387,
+  "valid_completed": true
+}

@@ -1,0 +1,43 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "Contact",
+      "hypotheses": [
+        "H01"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "Open, contact-free descent. Check lateral offset at 84\u2013108 mm normal height, and an axial-only offset at 78\u201394 mm.",
+      "risk_criterion": "Phone-local short-axis offset over 14 mm or long-axis offset over 25 mm.",
+      "action": "Translate toward the phone centroid on the violated planar axes. Preserve jaw and orientation and resume VLA.",
+      "handback": "Fresh VLA inference from the final committed pose after bound arx.move_eef completes.",
+      "implementation": "rules_round_03.py"
+    },
+    {
+      "id": "R02",
+      "stage": "Release",
+      "hypotheses": [
+        "H02"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "Check a stable held approach descending through 55\u201378 mm lower-edge height or poised before opening.",
+      "risk_criterion": "Lower edge beyond charger Y (-27.0, 8.0) mm or more than 29 mm from phone-pad X center.",
+      "action": "Translate the phone toward the charger pad in the tray plane without changing jaw, orientation or height, then resume VLA.",
+      "handback": "Fresh VLA inference from the final committed pose after bound arx.move_eef completes.",
+      "implementation": "rules_round_03.py"
+    },
+    {
+      "id": "R03",
+      "stage": "Release",
+      "hypotheses": [
+        "H03"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "Check while the phone is steadily held before opening, using the same Release window.",
+      "risk_criterion": "Phone long-axis tilt exceeds 35 degrees from charger vertical.",
+      "action": "Rotate toward vertical by at most 0.099 rad, with any concurrently necessary tray-plane shift. Preserve jaw and resume VLA.",
+      "handback": "Fresh VLA inference from the final committed pose after bound arx.move_eef completes.",
+      "implementation": "rules_round_03.py"
+    }
+  ]
+}

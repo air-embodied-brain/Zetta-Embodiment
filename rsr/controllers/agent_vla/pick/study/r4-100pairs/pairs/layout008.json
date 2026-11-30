@@ -1,0 +1,130 @@
+{
+  "pure": {
+    "status": "completed",
+    "stage1_success": true,
+    "task_success": true,
+    "stage_progress": 1,
+    "total_stages": 1,
+    "final_evaluation": {
+      "criteria": {
+        "completed_stages": 1,
+        "objects": {
+          "eraser": {
+            "height_m": 0.8794976472854614,
+            "lift_m": 0.047669035175040175,
+            "lifted": true,
+            "max_lift_m": 0.047669035175040175
+          }
+        },
+        "total_stages": 1
+      },
+      "failure": false,
+      "finger_contacts": [
+        true,
+        true
+      ],
+      "hold_steps": 0,
+      "lift": 0.047669035175040175,
+      "progress": 1.0,
+      "reason": "success",
+      "success": true,
+      "target_height": 0.8794976472854614
+    },
+    "max_lift_m": 0.047669035175040175,
+    "physical_steps": 263,
+    "requests": 0,
+    "executed_adjustments": 0,
+    "rejected_before_motion": 0,
+    "fresh_begins": 1,
+    "reset_drift_first6_m": 4.330530745008454e-05,
+    "initial_geometry": {
+      "position_m": [
+        2.8363542556762695,
+        1.0709959268569946,
+        0.8314279913902283
+      ],
+      "quaternion_wxyz": [
+        -0.3188999126030646,
+        -0.004776907165408865,
+        -0.001847395497940419,
+        0.9477745586528291
+      ]
+    },
+    "videos_sha256": {
+      "front_rgb.mp4": "5cd2936ffaa2dd51fbc7c23dfbf1554e413fdc849abd59bd014e9d78b201f0a6",
+      "left_rgb.mp4": "29148e5a1ae6d6802da7445f25929680c6b14250508c572c788a08f5fad1c05c",
+      "right_rgb.mp4": "9c8f71113adce44f4790555266c7b765096b0ff931fbd57395c51809bc1cb4cd",
+      "three_view.mp4": "c9379bc27c70dcdb07c89ad919427c5d7112d2f95782ce6009f08487e3a49466",
+      "external_side_front.mp4": "00cb5b7b553b99f4ec44086b8ee4905fe997f4cb60545da403593d7840027482"
+    },
+    "journal_sha256": "60e508fc434238a7faabeb4f1ebfa88105ad127a90343761e88b9ddc023bb407",
+    "output": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-layout008-pure-a00/layout008",
+    "id": "layout008",
+    "arm": "pure",
+    "attempt": 0
+  },
+  "rule": {
+    "status": "completed",
+    "stage1_success": false,
+    "task_success": false,
+    "stage_progress": 0,
+    "total_stages": 1,
+    "final_evaluation": {
+      "criteria": {
+        "completed_stages": 0,
+        "objects": {
+          "eraser": {
+            "height_m": 0.8364146947860718,
+            "lift_m": 7.026514265984218e-07,
+            "lifted": false,
+            "max_lift_m": 0.00041109099209735156
+          }
+        },
+        "total_stages": 1
+      },
+      "failure": false,
+      "finger_contacts": [
+        false,
+        false
+      ],
+      "hold_steps": 0,
+      "lift": 7.026514265984218e-07,
+      "progress": 0.0,
+      "reason": null,
+      "success": false,
+      "target_height": 0.8364146947860718
+    },
+    "max_lift_m": 0.00041109099209735156,
+    "physical_steps": 360,
+    "requests": 6,
+    "executed_adjustments": 6,
+    "rejected_before_motion": 0,
+    "fresh_begins": 7,
+    "reset_drift_first6_m": 4.330530745008454e-05,
+    "initial_geometry": {
+      "position_m": [
+        2.8363542556762695,
+        1.0709959268569946,
+        0.8314279913902283
+      ],
+      "quaternion_wxyz": [
+        -0.3188999126030646,
+        -0.004776907165408865,
+        -0.001847395497940419,
+        0.9477745586528291
+      ]
+    },
+    "videos_sha256": {
+      "front_rgb.mp4": "6517251fea048949f1cc283ee8033855a820585ae28616b8a9158056c9e67461",
+      "left_rgb.mp4": "3c6108df9879e96b2a7dfdf09b29d85fb03577582054781424a66edce82933c4",
+      "right_rgb.mp4": "5d9f64a230d271860f5776ec8ebc968bf53969f0a4e54ab2fb9bca33e8fb05d9",
+      "three_view.mp4": "11ba19431a2cb398e658b1e8fbfc86bc9be0d145001a3b189b7657aa6c8ff947",
+      "external_side_front.mp4": "25a17f613330cb12bda3e088314c17f49c50fb9fde728e8d34439d655284485f"
+    },
+    "journal_sha256": "a5eeae830af84a2a0a715ab12941770a3ff5ac1acf8474e2943cf202eb43af7d",
+    "output": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-layout008-rule-a00/layout008",
+    "id": "layout008",
+    "arm": "rule",
+    "attempt": 0
+  }
+}

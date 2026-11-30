@@ -1,0 +1,231 @@
+{
+  "source": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/rollouts/episode-118-a00",
+  "task_success": false,
+  "score": {
+    "id": 118,
+    "source": "pick--episode003",
+    "draw": 0,
+    "seed": 2026112423,
+    "task_success": false,
+    "max_lift_m": 0.0007020462362297142,
+    "physical_steps": 360,
+    "output": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/rollouts/episode-118-a00",
+    "score_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/scores/episode-118.json",
+    "score_sha256": "57b7377ea44fdf34ee6c3c94662a3ea7be1180987eb3a3b703b50582b8614d6c",
+    "receipt_sha256": "6eb13b8cf12c5a23fd0f2ad8645a97dd04680274577034f7f08fedd984f78c3b",
+    "journal_sha256": "a555cbe93c64e82dca73edde18e3a7ad3db2f7a07a7bab14a299c78a24f5dd51",
+    "journal_counts": {
+      "ObservationPublished": 361,
+      "artifact_finalization": 1,
+      "baseline_initialized": 1,
+      "critic_assessment": 360,
+      "critic_lifecycle": 1,
+      "dispatch_intent": 16,
+      "effective_arguments": 16,
+      "exposure": 16,
+      "heartbeat_eligible": 3,
+      "heartbeat_vla_begin": 13,
+      "prestage_adjust_requested": 3,
+      "private_evaluation": 360,
+      "rollout_geometry": 361,
+      "step_commit": 360,
+      "step_intent": 360,
+      "tool_result": 16
+    },
+    "accepted_layout": {
+      "id": 118,
+      "draw": 0,
+      "source": "pick--episode003",
+      "source_path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode003",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-118-draw-00/trial.json",
+      "sample_weights": [
+        0.06667357555546469,
+        0.38952188673884286,
+        0.5438045377056924
+      ],
+      "pose": {
+        "position": [
+          2.870721371191594,
+          1.0416923972013221,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.32574535435982405,
+          0,
+          0,
+          0.945457542205356
+        ]
+      },
+      "environment_seed": 2026112423,
+      "inference_seed": 2026112423,
+      "dependencies": {
+        "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+        "resolved_assets": [
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode003/episode_000000/foam_cream.png",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode003/episode_000000/foam_ochre.png"
+        ],
+        "unresolved": [],
+        "preserved_robot_tray_matrices": true,
+        "stage_metadata_preserved": true
+      },
+      "accepted": true,
+      "accepted_pose": {
+        "position_m": [
+          2.8710873126983643,
+          1.0412229299545288,
+          0.8314353227615356
+        ],
+        "quaternion_wxyz": [
+          -0.32571895851687543,
+          0.001945072666564283,
+          -0.0056414172342985,
+          0.9454478045701901
+        ]
+      },
+      "validation": {
+        "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/probes/reset-118-draw-00-a00",
+        "drift10_15_m": 1.1920928955078125e-06,
+        "authored_z_difference_m": 0.0005289538654507098,
+        "initial_finger_contacts": false,
+        "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc"
+      },
+      "execution_lock_sha256": "592b26fb169c7fd618b9b3d72a7ddb7a5720029c9272ed1e63bcd0e436df4335",
+      "scene_sha256": "e7753e8601e255a0eb3a8fde90112e3fe0216a2657177135f96f08ec2a50127e"
+    },
+    "media": [
+      {
+        "path": "rollouts/episode-118-a00/rollout_video/front_rgb.mp4",
+        "bytes": 292836,
+        "sha256": "f7de1af7830d5077d1d921a5ffc1864a9fa5ff13d306917eac4dbb6df18e12ee",
+        "frames": 361,
+        "resolution": [
+          320,
+          240
+        ]
+      },
+      {
+        "path": "rollouts/episode-118-a00/rollout_video/left_rgb.mp4",
+        "bytes": 298969,
+        "sha256": "45bc9bac2c32f608a42a33534709a12195271093834080de7fce3790aea112c1",
+        "frames": 361,
+        "resolution": [
+          320,
+          240
+        ]
+      },
+      {
+        "path": "rollouts/episode-118-a00/rollout_video/right_rgb.mp4",
+        "bytes": 596973,
+        "sha256": "5683424969c9f5f67a3447c99e296fc8df3b592c7d628889ee1a2c8b2adf4eeb",
+        "frames": 361,
+        "resolution": [
+          320,
+          240
+        ]
+      },
+      {
+        "path": "rollouts/episode-118-a00/rollout_video/three_view.mp4",
+        "bytes": 1170299,
+        "sha256": "6ecdd7b7f3e1fba989fcfb8d1e867fd77dafb233bbd368578c56a747440ac34a",
+        "frames": 361,
+        "resolution": [
+          960,
+          240
+        ]
+      },
+      {
+        "path": "rollouts/episode-118-a00/rollout_video/external_side_front.mp4",
+        "bytes": 1830691,
+        "sha256": "911f79e2015d6d49d6e64612cf4204602f91aaabf611290c229640391a45c68b",
+        "frames": 361,
+        "resolution": [
+          1280,
+          720
+        ]
+      }
+    ],
+    "executed_adjustments": 3,
+    "fresh_begins": 4
+  },
+  "h100_episode": null,
+  "verification": {
+    "status": "verified_on_H100",
+    "episodes": 1281,
+    "frames": 542500,
+    "tasks": [
+      {
+        "task": "PutPenInBox-Agent-Sim",
+        "episodes": 247,
+        "frames": 81519,
+        "duration_s": 4075.95,
+        "videos": 741,
+        "reader_samples": 494,
+        "file_hashes": 2226,
+        "manifest_sha256": "cfa965521a44cd3c7e19d3256ffe6b451f4db18c41fd859d37f4971a40b63e04"
+      },
+      {
+        "task": "ChargePhone-Agent-Sim",
+        "episodes": 183,
+        "frames": 65083,
+        "duration_s": 3254.15,
+        "videos": 549,
+        "reader_samples": 366,
+        "file_hashes": 1529,
+        "manifest_sha256": "49a61542dc86ccd5cbfc1a1eeffc649eb42f96ed347641f78b055a3527f449ad"
+      },
+      {
+        "task": "ChargeEarphone-Agent-Sim",
+        "episodes": 180,
+        "frames": 53170,
+        "duration_s": 2658.5,
+        "videos": 540,
+        "reader_samples": 360,
+        "file_hashes": 1661,
+        "manifest_sha256": "b8b4e4d9a252a08f5864caf351b8df3fc6d55f46a8f4aad46c36979e8c979a6b"
+      },
+      {
+        "task": "PickEraser-Agent-Sim",
+        "episodes": 198,
+        "frames": 42493,
+        "duration_s": 2124.65,
+        "videos": 594,
+        "reader_samples": 396,
+        "file_hashes": 1600,
+        "manifest_sha256": "37174bd1c2e30591905d4410e37b43fe2fc4ffc21c32da001e97be34cb8a18fa"
+      },
+      {
+        "task": "PourWater-Agent-Sim",
+        "episodes": 200,
+        "frames": 102780,
+        "duration_s": 5139.0,
+        "videos": 600,
+        "reader_samples": 400,
+        "file_hashes": 1783,
+        "manifest_sha256": "c51ef1c9a7ea4fd5d0d2552faded90236ec1c25ecadfe7a4c4556aff98d4f0cf"
+      },
+      {
+        "task": "WipeWhiteboard-Agent-Sim",
+        "episodes": 80,
+        "frames": 49491,
+        "duration_s": 2474.55,
+        "videos": 240,
+        "reader_samples": 160,
+        "file_hashes": 819,
+        "manifest_sha256": "b2a63128a7fc7078ceb542751a2035263b985676965baaa514139aa9e581efc3"
+      },
+      {
+        "task": "DumpTrash-Agent-Sim",
+        "episodes": 193,
+        "frames": 147964,
+        "duration_s": 7398.2,
+        "videos": 579,
+        "reader_samples": 386,
+        "file_hashes": 1675,
+        "manifest_sha256": "d5d6d9b8199e06d3a3fce707f97aef4b515f4a883771ef2bd1118401862324fd"
+      }
+    ],
+    "reader": "LeRobot 0.4.4",
+    "all_train": true,
+    "verified_unix": 1795452695.6814923
+  }
+}

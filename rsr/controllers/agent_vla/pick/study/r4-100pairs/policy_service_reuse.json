@@ -1,0 +1,9 @@
+{
+  "scope": "Policy service lifecycle only; two launcher substitutions: choose dedicated shared policy port and borrow its context. Native rollout/critic/motion code unchanged.",
+  "stateless_proof": "robots/arx/pi05/policy.py predict passes jax.random.key(seed) on every request and accepts explicit RTC action_prefix; no episode state held in policy service.",
+  "controller_sha256": "7d96f902df1e15168f4969d091e4c5f019aa5bc8cd6e98f6e87f9b0c40f2264a",
+  "launcher_wrapper_sha256": "b720ab6ee94815f64b3cef31007ea61add5816e3d9a14b7d446f5319abd0604f",
+  "stock_launcher_sha256": "958c172016065b4c5a72b391832f219fe16cb4c22e7eea5aaa9e7c55e2c02a11",
+  "automatic_server_restart": true,
+  "additional_log_pointer": "Each result server_log points to its GPU dedicated policy log."
+}

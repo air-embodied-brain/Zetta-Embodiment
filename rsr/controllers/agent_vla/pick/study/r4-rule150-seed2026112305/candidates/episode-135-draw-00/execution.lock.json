@@ -1,0 +1,29 @@
+{
+  "files": {
+    "episode_000000/SHA256SUMS": "4bcd81cd89a5cd3b98c95bdcdca8c13298be378128078071312b1399d7417211",
+    "episode_000000/SOURCE.json": "f21875b313d617cb30872cdd49ced140d8a2867d56e6833629e7817033d110b6",
+    "episode_000000/calibration.json": "5bef3e5cff21c820f4a4ab5b551cf31d8607400120e374b476b07940eb7ab353",
+    "episode_000000/calibration_evidence/README.txt": "b912aa34dc6528add2539f8c4468b9ef1c086302320650bde9049c2f667fbb67",
+    "episode_000000/calibration_evidence/X5liteaa0.urdf": "77a3cd0ae94e0920dcbd4475409b22c1786dd0e2fdabee5d9915a9ee90948df6",
+    "episode_000000/calibration_evidence/body_constants_sdk.json": "dafae5650f325557460c2be6b651d2864488aa850da88d5e23e924e20309ed8d",
+    "episode_000000/calibration_evidence/fk_validation.json": "fb86e10f5ea01671ed42f928c79f101cc2b06e5c6b6ecad978bb7eb72d0c82d2",
+    "episode_000000/calibration_evidence/joint_eef_pairs.json": "4e96622de50edc3dbffab69d86204ba7f5d2d6e0773528258238420643d42d78",
+    "episode_000000/foam_cream.png": "afa915d3b62154b93b6de051411bf6943d3c898d67baf93fa7626db841190097",
+    "episode_000000/foam_ochre.png": "1459b335ed5d602a01fc60a1338c708dbe07016ae5b932a4133a25419e331a31",
+    "episode_000000/isaacsim.json": "b573aa01713c24eae1f5b5f0850d54af7d0962e1d6f5aa367231d27bb6a2b621",
+    "episode_000000/lift_calibration.json": "737904eb06365cff7aeb38b454a752a8c4c968788f0767ff4fd08319a3502b78",
+    "episode_000000/mapping.json": "e4a64addcf2d7a03923178426a1772c9440925e8768ded51d2506ab4f9fb14d0",
+    "episode_000000/metadata.json": "c17fa3a864c553748459e2953da8a176bfe4b5f8ced8f4e0164685855b96fe91",
+    "episode_000000/pi05_backend.json": "84add99f72d00fd225a81fff23af568507776e6899e64ebb0c283049ea13ea45",
+    "episode_000000/pi05_execution.json": "6021255b731855c7f9fffbf256b80015e40a21695869344616b50dc13f79ea30",
+    "episode_000000/robot_config.json": "1fb77aca1da791d3d30dbc1ba2d33796877e994e7bb363202852cb65a1bd1f75",
+    "episode_000000/robot_profile.json": "a45dc0743aaa1ddfe31b9e9803ad5b88dfafbc401510c4c8961f9cb74a459520",
+    "episode_000000/scene.usd": "806bd590870df0d9759c8e49eae2b81c6c02a9bc08ccdc1fd20eaea2e805ba8e",
+    "episode_000000/scene.xml": "d28da1fba9a87f46b93a72ede8ae2c6c594fae4d0f90ba33f1054d4279e21601",
+    "episode_000000/task.yaml": "3f2e9cb5b99cddd9295cab6bb8ffbbeb1ee7a693ee7766c929fcd610cf393787",
+    "model_profile.json": "6059dab014571780ac28a2b015453924ecb18c6f36da4da2abb8e100af6bdd03",
+    "provenance.json": "7d9d999d98fbcc7ed88a98f83ab9ef03c8b04839fa3fc9820f02015ccc5c317e",
+    "runtime_limits.json": "0c3624be2b418f7f64fe54b90a1ab6b1270d2537ffbe002e0d202f745568b539",
+    "trial.json": "602fbae5b350831cf6cee6fda176ad8755cf20188d087315739f94f28e422bf8"
+  }
+}

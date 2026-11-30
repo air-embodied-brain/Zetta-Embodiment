@@ -1,0 +1,154 @@
+{
+  "right_trigger": {
+    "capture": 0.0,
+    "cup_lift_m": -1.1922256093477301e-07,
+    "decision": "adjustment",
+    "dry": true,
+    "kettle_tilt_deg": 51.49653950819844,
+    "left_cup_xyz_m": [
+      0.3368217200040817,
+      -0.16978203877806686,
+      0.20539030432701114
+    ],
+    "left_wrist": {
+      "position_m": [
+        3.1279575854054085,
+        -0.14706690617145166,
+        1.0329830473029809
+      ],
+      "quaternion_wxyz": [
+        0.1687588914447597,
+        -0.575629606087569,
+        0.8000605341266681,
+        0.00861016183105056
+      ]
+    },
+    "observation": "obs-129",
+    "outlet_cup_xyz_m": [
+      -0.04445882349972763,
+      -0.006644894159740268,
+      0.13724414196096854
+    ],
+    "outlet_radial_m": 0.04495265960289874,
+    "rule_id": "R01",
+    "simulation_s": 6.449999999999795,
+    "spill": 0.0
+  },
+  "right_handback": {
+    "arguments": null,
+    "evidence": {
+      "capture": 0.0,
+      "cup_lift_m": -1.1922127296504215e-07,
+      "dry": true,
+      "kettle_tilt_deg": 51.991306605218384,
+      "left_cup_xyz_m": [
+        0.3367900103330611,
+        -0.16976625099778134,
+        0.20546540617942818
+      ],
+      "left_wrist": {
+        "position_m": [
+          3.127942081138878,
+          -0.14709888304301347,
+          1.0330661294596324
+        ],
+        "quaternion_wxyz": [
+          0.16877040577944805,
+          -0.5756456827373307,
+          0.8000459622391327,
+          0.008663508744910326
+        ]
+      },
+      "observation": "obs-158",
+      "outlet_cup_xyz_m": [
+        -0.03437214882787128,
+        -0.005504590683248015,
+        0.1367181867036658
+      ],
+      "outlet_radial_m": 0.03481012975608441,
+      "progress_m": 0.010142529846814324,
+      "right_shift_m": [
+        0.001013636589050293,
+        0.010156124830246083,
+        0.0006718933582305908
+      ],
+      "simulation_s": 7.899999999999635,
+      "spill": 0.0
+    },
+    "generation": 1,
+    "observation_id": "obs-158",
+    "phase": "complete",
+    "reason": "measured inward motion",
+    "role": "interaction",
+    "rule_id": "R01",
+    "step_index": 158,
+    "tool": null
+  },
+  "left_qualified_route": {
+    "observation": "obs-58",
+    "rejected_alternatives": [],
+    "route": "elevated",
+    "segments": 8,
+    "target_wrist": {
+      "position_m": [
+        3.0601685088703072,
+        -0.33854114501852484,
+        0.9673465531555766
+      ],
+      "quaternion_wxyz": [
+        0.16035977248964955,
+        -0.5111531373108313,
+        0.8443620080042863,
+        0.007746807299265675
+      ]
+    }
+  },
+  "left_handbacks": [
+    {
+      "arguments": null,
+      "evidence": {
+        "capture": 0.4507763180344651,
+        "cup_lift_m": -2.397149145849653e-11,
+        "dry": false,
+        "kettle_tilt_deg": 1.9052738927482492e-05,
+        "left_cup_xyz_m": [
+          0.1900302618741988,
+          -0.04468380287289586,
+          0.139724224805832
+        ],
+        "left_wrist": {
+          "position_m": [
+            3.0601718432784257,
+            -0.3385118540988671,
+            0.9673655729484341
+          ],
+          "quaternion_wxyz": [
+            0.16036380080820795,
+            -0.5111526091606698,
+            0.8443615420366428,
+            0.007749055948187549
+          ]
+        },
+        "observation": "obs-299",
+        "outlet_cup_xyz_m": [
+          -0.09764136317615009,
+          0.2159948555758841,
+          0.123825237703897
+        ],
+        "outlet_radial_m": 0.237039265604127,
+        "simulation_s": 38.64999999999733,
+        "spill": 0.009213444804640846,
+        "wrist_orientation_error_rad": 9.333775403127983e-06,
+        "wrist_position_error_m": 3.508316935851522e-05
+      },
+      "generation": 1,
+      "observation_id": "obs-299",
+      "phase": "complete",
+      "reason": "open left gripper at clear observed pregrasp",
+      "role": "contact",
+      "rule_id": "R02",
+      "step_index": 299,
+      "tool": null
+    }
+  ]
+}

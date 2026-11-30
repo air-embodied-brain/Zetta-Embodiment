@@ -1,0 +1,10 @@
+{
+  "workers": 1,
+  "jobs": [
+    {
+      "id": "prewrite-contact",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/rounds/round-02/layouts/layout-02-draw-01/trial.json",
+      "critic": "runtime.rule_v3:factory"
+    }
+  ]
+}

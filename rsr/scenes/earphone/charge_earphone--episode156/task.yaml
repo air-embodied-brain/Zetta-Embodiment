@@ -1,0 +1,59 @@
+{
+  "schema_version": "zetta_arx_task_v1",
+  "task_id": 0,
+  "name": "ChargeEarphone",
+  "display_name": "ChargeEarphone",
+  "instruction": "Place the earphone case on the wireless charging stand.",
+  "execution_steps": 30,
+  "max_steps": 345,
+  "control": {
+    "arm_filter_alpha": 0.35,
+    "gripper_command_offsets": [
+      0,
+      0
+    ],
+    "gripper_filter_alpha": 0.35,
+    "lock_left_arm": false,
+    "lock_right_arm": false,
+    "lock_right_gripper": false,
+    "max_gripper_delta": 100.0,
+    "max_gripper_step": 0.32,
+    "max_joint_delta": 100.0,
+    "max_joint_step": 0.0,
+    "model_left_gripper": null,
+    "model_right_gripper": null,
+    "zero_left_model_state": false,
+    "zero_right_model_state": false
+  },
+  "starting_scenes": {
+    "selection": "explicit",
+    "default_scene_id": "charge_earphone--episode156",
+    "allowed_scene_ids": [
+      "charge_earphone--episode156"
+    ]
+  },
+  "start_state": [
+    -0.00095367431640625,
+    0.01850128173828125,
+    0.02269744873046875,
+    -0.036812782287597656,
+    -0.01583099365234375,
+    -0.02307891845703125,
+    -3.3297018388683877,
+    -0.02574920654296875,
+    -0.00591278076171875,
+    0.01201629638671875,
+    -0.053583379834890366,
+    -0.01544952392578125,
+    -0.07343387603759766,
+    -3.3351490671715043
+  ],
+  "success": {
+    "evaluator": "unscored",
+    "parameters": {}
+  },
+  "failure": {
+    "evaluator": "nonfinite_state",
+    "parameters": {}
+  }
+}

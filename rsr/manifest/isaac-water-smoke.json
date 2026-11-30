@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "error": "ValueError('Robot ownership omits qualified finger: /PlacedRobot/Bodies/left_link7')",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/smoke_zetta_water.py\", line 7, in <module>\n    s.start()\n  File \"/opt/zetta-rsr/code/Agentic-Embodied/export/session.py\", line 81, in start\n    self._build_stage()\n  File \"/opt/zetta-rsr/code/Agentic-Embodied/export/session.py\", line 139, in _build_stage\n    self.collision_manifest = configure(self)\n                              ^^^^^^^^^^^^^^^\n  File \"/opt/zetta-rsr/code/Agentic-Embodied/export/robot_collision.py\", line 56, in configure\n    qualified_fingers=qualify(stage,bodies)\n                      ^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/zetta-rsr/code/Agentic-Embodied/export/finger_collision.py\", line 37, in qualify\n    if path not in bodies:raise ValueError('Robot ownership omits qualified finger: '+path)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: Robot ownership omits qualified finger: /PlacedRobot/Bodies/left_link7\n"
+}

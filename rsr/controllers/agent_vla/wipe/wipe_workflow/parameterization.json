@@ -1,0 +1,12 @@
+{
+  "schema_version": "arx.scene_parameterization.v1",
+  "objects": {
+    "whiteboard": {
+      "prim_paths": ["/Task/Whiteboard"],
+      "translate_axes": ["x", "y"],
+      "rotate_axes": [],
+      "attached_objects": []
+    }
+  },
+  "task_relevant_objects": ["whiteboard"]
+}

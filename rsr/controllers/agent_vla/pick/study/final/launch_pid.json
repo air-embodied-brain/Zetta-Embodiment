@@ -1,0 +1,20 @@
+{
+  "pid": 3363493,
+  "cmd": [
+    "/opt/zetta-rsr/controllers/agent_vla/pick/.pi05-venv/bin/python",
+    "study/launch.py",
+    "--gpus",
+    "0,1,2,3",
+    "--task",
+    "pick",
+    "--checkpoint",
+    "/opt/zetta-rsr/controllers/agent_vla/pick/model",
+    "--openpi-source",
+    "/opt/zetta-rsr/controllers/agent_vla/pick/openpi",
+    "--tokenizer",
+    "/home/user/.cache/openpi/big_vision/paligemma_tokenizer.model",
+    "--tag",
+    "final-selected-v06",
+    "--full-scene-budget"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "environment": {
+    "mapping": "/opt/zetta-rsr/scenes/phone/charge_phone_3--episode059/mapping.json",
+    "model_contract": "/opt/zetta-rsr/scenes/phone/charge_phone_3--episode059/pi05_backend.json",
+    "scene": "/opt/zetta-rsr/scenes/phone/charge_phone_3--episode059",
+    "seed": 0,
+    "task": "/opt/zetta-rsr/scenes/phone/charge_phone_3--episode059/task.yaml"
+  },
+  "evaluation": "none",
+  "gateway": {
+    "host": "127.0.0.1",
+    "port": 18465,
+    "python": "/home/user/miniconda3/envs/zetta-isaacsim/bin/python",
+    "runtime_limits": "/opt/zetta-rsr/code/Agentic-Embodied/runs/pi05_multitask_v10_replay7_step1800/phone/charge_phone_3--episode059/runtime_limits.json"
+  },
+  "mode": "baseline",
+  "runner_limits": {
+    "episode_timeout_s": 7200,
+    "heartbeat_interval_s": 1,
+    "max_agent_calls": 1,
+    "max_contract_retries": 0,
+    "max_recovery_agent_calls": 1,
+    "max_tool_attempts": 14,
+    "reconciliation_timeout_s": 250,
+    "shutdown_timeout_s": 30,
+    "startup_timeout_s": 600
+  },
+  "schema_version": "arx.rollout.trial.v1",
+  "trial_id": "phone-charge_phone_3--episode059-v10-replay7-1800",
+  "vla": {
+    "host": "127.0.0.1",
+    "inference_seed": 42,
+    "port": 15595
+  }
+}

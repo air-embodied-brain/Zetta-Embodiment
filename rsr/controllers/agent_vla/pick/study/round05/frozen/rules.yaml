@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "Contact",
+      "hypotheses": [
+        "H01",
+        "H02"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "open-jaw Contact preparation after full gripper-object distance first reaches fitting pre-stage range 0.20927262154363327m; stop permanently at intended closure/touch or verified prepared-state handback",
+      "risk_criterion": "gripper-frame eraser XY error >8mm from median successful fitting held offsets [0.0662868,-0.00356222]m",
+      "action": "solve current gripper orientation 2x2 horizontal Jacobian for XY translation toward the learned finger plane; native10mm per call; preserve world Z, wrist orientation and jaw; measured contact-plane band closes preparation",
+      "handback": "native completed move then fresh VLA; controller failure yields to VLA",
+      "implementation": "study/rules_v05.py"
+    }
+  ]
+}

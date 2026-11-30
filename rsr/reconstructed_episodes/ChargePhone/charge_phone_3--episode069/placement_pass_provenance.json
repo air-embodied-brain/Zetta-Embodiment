@@ -1,0 +1,153 @@
+{
+  "task": "ChargePhone",
+  "episode": "charge_phone_3--episode069",
+  "scene": "/opt/zetta-rsr/reconstructed_episodes/ChargePhone/charge_phone_3--episode069",
+  "source_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode069/scene_charger_v7_phone160_case55_stock_lift28_fullclose",
+  "dimensions_mm": {
+    "phone": {
+      "body_length": 159.9999964237213
+    },
+    "spare_earphone": {
+      "body_width_without_loop": 50.00000074505806
+    }
+  },
+  "pose_refit": {
+    "three_view_checks": {
+      "front": {
+        "frame_index": 0,
+        "status": "manual_silhouette_center",
+        "center_residual_px": [
+          4.325089229315381,
+          -20.393925433485947
+        ],
+        "iou": 0.46
+      },
+      "left": {
+        "frame_index": 0,
+        "status": "behind_view"
+      },
+      "right": {
+        "frame_index": 0,
+        "status": "occluded_or_no_reliable_contour"
+      }
+    },
+    "grasp_time_s": 8.040926216,
+    "release_time_s": 14.630100266,
+    "original_release_center_charger_mm": [
+      -22.98469589298735,
+      10.147281242139595,
+      130.64697824052163
+    ],
+    "decision": "retained existing grasp-aligned center",
+    "pose_updates": {}
+  },
+  "scene_sha256": "e13c16a4bf8c9dad5af5bef9622e97c6e67ff191893d3ba8ce1eaab64c4e9ec6",
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 8.042016845,
+    "last_grasp_dispatch_s": 8.042016845,
+    "release_dispatch_s": 14.631003127,
+    "target_xy_adjustment_mm": [
+      -3.7808367092238124,
+      -0.021886578722375566
+    ],
+    "estimated_release_before_charger_mm": [
+      -22.065103323765545,
+      0.5406179041844705,
+      123.2912133305305
+    ],
+    "estimated_release_after_charger_mm": [
+      -25.824802817612014,
+      0.2563361541513265,
+      123.57236959795593
+    ],
+    "stock_grasp_point_above_table_mm": 16.790333270752967,
+    "right_hand_origin_above_table_before_mm": 199.97703977169624,
+    "right_hand_origin_above_table_after_mm": 189.97703997269988
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          -0.010994029,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "dispatched_gripper_commands",
+      "transitions": [
+        [
+          -0.011021694,
+          false
+        ],
+        [
+          8.042016845,
+          true
+        ],
+        [
+          14.631003127,
+          false
+        ]
+      ]
+    }
+  },
+  "stock_cad_fit": {
+    "two_finger_fit_found": false,
+    "approx_first_contact_per_finger_mm": [
+      13.39767242864627,
+      28.24031816554251
+    ],
+    "reason": "asymmetric stock finger contact"
+  },
+  "tested_cad_candidate_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode069/scene_charger_v7_phone160_case55_stock_lift29_fullclose_phonefit",
+  "lift28_verification": {
+    "right_hand_origin_above_table_before_mm": 189.97703997269988,
+    "right_hand_origin_above_table_after_mm": 179.97704017370353,
+    "object_placement_change": null
+  },
+  "placement_pass": {
+    "label": "centered",
+    "evidence": {
+      "native_contact_time_s": 8.1,
+      "approach_clearance_mm": 0.4153087162979338,
+      "catch_first_contact_opening_mm": [
+        33.1008209882813,
+        43.20101423649893
+      ],
+      "target_yaw_change_deg": 0.0,
+      "estimated_release_old_charger_mm": [
+        -22.969010409193377,
+        -7.358090992104875,
+        89.95343919428555
+      ],
+      "score": 16.90791255374892,
+      "final_center_before_correction_charger_mm": [
+        -63.22,
+        20.64,
+        92.19
+      ],
+      "additional_charger_xy_mm": [
+        -11.0,
+        -3.0
+      ],
+      "reason": "centering the supported phone using its measured release and final drift"
+    },
+    "phone_or_case_shift_world_mm": [
+      0.0,
+      -15.000000000000014,
+      -1.1102230246251565e-13
+    ],
+    "charger_shift_world_mm": [
+      1.5197735226530895,
+      -16.799954638954674,
+      -1.1102230246251565e-13
+    ],
+    "charger_shift_local_mm": [
+      4.036568016453028,
+      -16.37847081017152,
+      -1.1102230246251565e-13
+    ]
+  }
+}

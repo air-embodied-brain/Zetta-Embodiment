@@ -1,0 +1,18 @@
+{
+  "contact_end_load": {
+    "stage":"Contact",
+    "statement":"VLA can approach with the jaw midpoint far along the phone's long axis, causing an end-loaded grasp that can slide during transport, resulting in loss of the phone before Release or a poorly aligned release.",
+    "evidence":"In inspection 036 the requested close followed a positive long-axis offset near 26 mm; the hand later slid about 80 mm along the phone frame before release behind the charger. 014 used a large offset and retained the phone, so the link is probabilistic. 002 lost a phone held much nearer to center; this check cannot explain every loss.",
+    "check_timing":"On the last descending approach while the jaw is still open and the phone has no finger contact.",
+    "criterion":"Gripper midpoint outside the lengthwise alignment band while descending over the phone.",
+    "adjustment":"Shift the grasp toward the phone midpoint along the phone's long axis within one stock relative motion, preserve height and jaw, then resume VLA."
+  },
+  "release_edge_outside_tray": {
+    "stage":"Release",
+    "statement":"VLA can approach release with the phone's bottom edge off the charge pad's seating corridor, causing the edge to miss the retaining tray, resulting in an unretained phone.",
+    "evidence":"In inspection 036 the lower edge was around 52 mm behind the stand origin before opening, then the phone fell back to the table. Retained cases 014, 026, 047 and 059 were near the pad; the lower edge was between about -27 and +2 mm in charger-local Y just before opening. 002 lost the phone before opening and needs an upstream explanation.",
+    "check_timing":"Check the last aligned, held approach over the charger before the jaw opens.",
+    "criterion":"The held phone's near-upright lower edge lies outside the charger-local seating corridor.",
+    "adjustment":"Translate the phone toward the charger pad in the tray plane without changing jaw, orientation or height, then resume VLA."
+  }
+}

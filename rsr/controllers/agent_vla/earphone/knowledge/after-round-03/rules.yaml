@@ -1,0 +1,48 @@
+{
+  "version": 4,
+  "parameters": {
+    "case_gripper_target_m": [
+      0.07146122670253566,
+      -0.005482297869150908,
+      0.01814445234290246
+    ],
+    "completion_error_m": 0.004,
+    "step_m": 0.01,
+    "closing_lead": 0.12,
+    "open_jaw_max": -3.05,
+    "close_opening": 0.6176470588235294,
+    "gripper_tool_max_steps": 30,
+    "lift_goal_m": 0.045
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "hypotheses": [
+        "H03"
+      ],
+      "stage": "C1 Contact",
+      "intervention_type": "takeover",
+      "eligibility_evidence": "Pure Contact failures17/30 across rounds1\u20133 (56.7%); prior adjustments fail to help consistently, including round3 9/9 reached pose targets yet6/10 Contact failures.",
+      "check_timing": "ONLINE prewrite: first impending close lead>0.12 while measured jaw<-3.05, case within140mm and case lift<15mm; pause before policy contact-rich closure.",
+      "risk_criterion": "A new Contact attempt has no retained case hold; broad stage-level criterion after repeated cross-layout VLA failures. All such entries are eligible, including favorable positions.",
+      "controller": "Measured align to intrinsic fitting median with stock10mm translations preserving wrist/open jaw; set_gripper opening=2.1/3.4 (observed favorable hardware jaw-2.1); lift in sim-world vertical10mm increments, reobserve after every tool; require unchanged scoring lift>=35mm, gripper distance<=135mm and6 committed stable relative samples ptp<=12mm. Target lift45mm provides clearance, not a changed threshold.",
+      "known_recovery": "If first lift does not make case follow (case rise<3mm while gripper rises>6mm), record controller failure; open safely only while case lift<15mm and return to fresh VLA. Tool rejection or interruption releases to fresh VLA; original episode budgets remain authoritative.",
+      "stage_completion": "Retained case grasp/lift proof from measured committed geometry; fresh VLA resumes only on completion or explicit controller-failure fallback.",
+      "implementation": "runtime/rule_v4.py"
+    }
+  ],
+  "stage_checks": [
+    {
+      "id": "S_R1",
+      "stage": "R1 Release",
+      "check_timing": "Retained case approaches stand before opening.",
+      "decision": "Observe only; VLA owns Release. Prior release translation remains retired."
+    }
+  ],
+  "removed_rules": [
+    {
+      "id": "R02",
+      "reason": "No general support for risky held-case translations near the phone."
+    }
+  ]
+}

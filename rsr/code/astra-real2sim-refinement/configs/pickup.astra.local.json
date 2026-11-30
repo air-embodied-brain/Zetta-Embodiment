@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/pickup-astra-episode0",
+  "executor": {
+    "kind": "codex",
+    "command": ["codex"],
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "sandbox": "danger-full-access",
+    "timeout_seconds": 43200,
+    "heartbeat_seconds": 30
+  },
+  "policy": {
+    "max_attempts": 3,
+    "retry_delay_seconds": 10,
+    "stop_on_failure": true
+  },
+  "acceptance": {
+    "required_files": [
+      "scene.blend",
+      "readme.md",
+      "frame_map.csv",
+      "verification.json",
+      "real_rgb/front.mp4",
+      "real_rgb/left.mp4",
+      "real_rgb/right.mp4",
+      "sim_rgb/front.mp4",
+      "sim_rgb/left.mp4",
+      "sim_rgb/right.mp4",
+      "portable_scene.zip"
+    ],
+    "required_checks": ["video_alignment", "visual_review", "physics", "portable_bundle"],
+    "validator_command": [],
+    "validator_timeout_seconds": 300
+  },
+  "shared_context": "Use the complete requested episode from the original 50-episode PickUpTestTube LeRobot v3 bundle. Read its actual routing metadata, three synchronized RGB videos, timestamps, and 14-channel state/action rows. Do not use, copy, inspect, or adapt any existing generated scenes, deliverables, refinement seeds, observations, reports, or run outputs. Build the scene from the source videos and telemetry. Blender 4.5.3 is available through BLENDER_BIN. MODELING_ROBOT_ASSETS points to a normalized X5A package containing urdf/X5A.urdf and meshes/*.STL derived from the separately supplied official X5A files. Estimate missing camera calibration and object dimensions from the videos and label them as estimates. In addition to the standard artifacts, create artifacts/portable_scene.zip containing scene.blend, all external assets packed or included with relative paths, reproduction scripts, parameter/cache files needed to replay, the verification report, frame map, and rendered comparison videos. Validate the ZIP by extracting it into a fresh directory under the workspace, opening the included scene headlessly with Blender, and checking archive integrity and relative dependencies. Do not claim this Blender ZIP is a standalone MuJoCo bundle unless an actual MuJoCo model and loader are generated and tested.",
+  "tasks": [
+    {
+      "id": "PickUpTestTubeEpisode0",
+      "input_dir": "../data/PickUpTestTube",
+      "episode": 0,
+      "instruction": "Reconstruct the complete episode 0 from all three full-length videos: pick up the test tube with the pink label. Import the supplied official X5A URDF and meshes, replay measured robot state, build editable Blender assets and contact-driven rigid-body motion, render every source timestamp from the same verified cache, and deliver the standard artifacts plus a tested self-contained portable_scene.zip. Never initialize from or inspect an existing generated scene."
+    }
+  ]
+}

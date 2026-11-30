@@ -1,0 +1,535 @@
+{
+  "schema_version": "pen_lift_scene_calibration_camera_variants_v1",
+  "adopted_update": {
+    "source": "LIFT-camera-parameters-20261019.zip, lift_20261019/camera_parameters.json",
+    "scope": "ZIP-derived robot camera mounts and per-device RGB processing",
+    "task_reset_states_excluded": true,
+    "arm_joint_correction_excluded": true,
+    "render_visibility": "Occluding camera housing meshes are omitted from camera rendering only; links, transforms and collision geometry remain preserved.",
+    "rgb_processing": "Use each device's factory 640x480 RGB intrinsics/distortion and its own 640x360-reference-to-640x480 mapping A; recorded rays use inverse(A) followed by device inverse-Brown deprojection. A_times_K is not a rectified K."
+  },
+  "conventions": {
+    "length": "metres",
+    "joint_angles": "radians",
+    "world": "native LIFT base_link; +Z up; table-facing direction -X at zero head angles",
+    "transform": "column vectors; p_parent = T_parent_from_optical_camera @ p_optical",
+    "optical_axes": "+X right, +Y down, +Z forward",
+    "mujoco_blender_camera_conversion": "T_parent_from_render_camera = T_parent_from_optical_camera @ diag(1,-1,-1,1)"
+  },
+  "robot": {
+    "source_archive": "/opt/external/ARX_Model/LIFT/lift_urdf.zip",
+    "source_urdf": "local_assets/lift/lift.urdf",
+    "normalized_urdf": "runs/pen-episode002-lift/artifacts/robot/urdf/acone.urdf",
+    "mesh_preparation": "Native STL scale 0.001 plus visual origin baked into link-local metre meshes; normalized visuals use identity origin and scale 1. Do not scale twice.",
+    "root": "base_link",
+    "placement": "Native whole-robot URDF placements; no independent arm-base overrides",
+    "arm_joint_order_native": [
+      "left_arm_joint1",
+      "left_arm_joint2",
+      "left_arm_joint3",
+      "left_arm_joint4",
+      "left_arm_joint5",
+      "left_arm_joint6",
+      "right_arm_joint1",
+      "right_arm_joint2",
+      "right_arm_joint3",
+      "right_arm_joint4",
+      "right_arm_joint5",
+      "right_arm_joint6"
+    ],
+    "arm_joint_order_normalized": [
+      "left_joint1",
+      "left_joint2",
+      "left_joint3",
+      "left_joint4",
+      "left_joint5",
+      "left_joint6",
+      "right_joint11",
+      "right_joint12",
+      "right_joint13",
+      "right_joint14",
+      "right_joint15",
+      "right_joint16"
+    ],
+    "head_joints": [
+      "joint_h_1",
+      "joint_h_2"
+    ],
+    "lift_joint": "joint_lift",
+    "body_conventions": {
+      "head_yaw": "SDK radians -> joint_h_1, direct",
+      "head_pitch": "SDK web-positive radians -> joint_h_2, direct replay convention",
+      "lift": "SDK height * 0.01 -> metres, provisional; dataset explicitly says NOT calibrated metres"
+    },
+    "gripper": {
+      "jaw_width_m": "clip(sdk_position,0,5) * 0.089 / 5",
+      "native_catch_qpos": "first catch = -width/2, second catch = +width/2 on both arms",
+      "maximum_total_opening_m": 0.089,
+      "maximum_per_catch_travel_m": 0.0445,
+      "open_state": "SDK position 5 (or a larger value after clipping) is the 8.9 cm total-opening state, with 4.45 cm travel per catch, and is expected for initially open grippers",
+      "native_limit_note": "Matches the source LIFT URDF limits: first catch [-0.0445, 0] m and second catch [0, 0.0445] m. Do not halve this total width again.",
+      "status": "User-corrected 2026-10-21: 8.9 cm total opening (4.45 cm per catch). The earlier conversion treated 4.4 cm total opening as though it were per-catch travel, producing an incorrect 2.2 cm per catch. This remains a linear approximation, not a hardware jaw calibration."
+    },
+    "fk": "Normalize URDF axes; retain native origins and fixed joints. Historical independent FK vs MuJoCo agreement establishes implementation consistency only, not physical SDK joint-direction correctness.",
+    "motion_conversion": {
+      "updated_utc": "2026-10-19",
+      "status": "User confirmed: right J1, J2, J5 and J6 must be negated; supersedes prior episode-anchored J1/J2/J6 trial",
+      "input": "Raw recorded SDK arm angles in radians, native J1..J6 order; do not apply again to an already converted cache",
+      "equation": "q_sim[j](t) = sign[j] * q_sdk[j](t) + offset_rad[j]",
+      "right_signs": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "right_offset_rad_episode002": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_initial_sdk_j1_rad": 0.041008949279785156,
+      "right_j1": {
+        "normalized_joint": "right_joint11",
+        "formula": "q_sim_J1(t) = -q_sdk_J1(t)",
+        "meaning": "Direct angle negation, including initial angle; no episode anchoring offset",
+        "scope": "User-confirmed SDK-to-URDF direction convention; zero offsets"
+      },
+      "right_j2": {
+        "normalized_joint": "right_joint12",
+        "formula": "q_sim_J2(t) = -q_sdk_J2(t)",
+        "evidence": "Earlier SDK end-effector pose comparison favors this sign inversion"
+      },
+      "right_j6": {
+        "normalized_joint": "right_joint16",
+        "formula": "q_sim_J6(t) = -q_sdk_J6(t)",
+        "initial_sdk_rad": -0.3496227264404297,
+        "initial_sim_rad": 0.3496227264404297,
+        "initial_sim_deg": 20.031906646893557,
+        "meaning": "Negate full trajectory, no leveling offset"
+      },
+      "initial_frame": "t=0 denotes first recorded state, not zero joint angles or horizontal grippers; URDF geometry is posed with recorded angles after conversion",
+      "rejected_trial": "Constant +19.46115365 degree J6 leveling offset was explicitly reverted; do not combine with J6 sign inversion; earlier J1 initial-angle-preserving offset 0.08201789855957031 rad is superseded by direct J1 negation",
+      "integration_rules": [
+        "Apply order, units, signs and zero offsets exactly once before FK; preserve raw source states",
+        "qvel_sim = sign * qvel_sdk; qacc_sim = sign * qacc_sdk; no position offsets on derivatives",
+        "Transform the attached right-wrist camera through corrected link FK; retain its local extrinsic unless separately calibrated",
+        "Do not infer left-arm sign changes from right-arm findings",
+        "SDK end-effector pose conventions are separate from joint conversion; verify quaternion order, handedness, frame and TCP interpretation independently",
+        "Use direct negation on raw SDK J1/J2/J5/J6 with zero offsets; do not retain the former J1 episode anchor"
+      ],
+      "validation_limits": {
+        "diagnostics": "Prior trials were diagnostic kinematic renders; the new run regenerates object dynamics and the full delivery",
+        "j1_only_original_residuals": {
+          "position_distance_rms_m": 0.0010896633666553164,
+          "relative_rotation_angle_rms_rad": 4.260905360085501e-06
+        },
+        "j1_only_reversed_residuals": {
+          "position_distance_rms_m": 0.002948726051793077,
+          "relative_rotation_angle_rms_rad": 0.11455430156642578
+        },
+        "comparison_scope": "Historical residuals apply to earlier J2-only / anchored J1+J2 trials, not the confirmed J1/J2/J5/J6 convention",
+        "interpretation": "Visual motion favors reversal but SDK orientation-angle agreement degrades in J1-only test. Cause unresolved; do not claim SDK pose convention error proven. Pairwise rotation-angle agreement is weaker than full orientation agreement; position-distance comparison can depend on TCP offset."
+      },
+      "right_j5": {
+        "normalized_joint": "right_joint15",
+        "formula": "q_sim_J5(t) = -q_sdk_J5(t)",
+        "evidence": "User confirmed along with J1/J2/J6"
+      },
+      "historical_evidence": {
+        "latest_directory": "runs/pen-episode002-lift/artifacts/diagnosis_j1_j6_reversed",
+        "videos": [
+          "side_front.mp4",
+          "right_wrist.mp4"
+        ],
+        "reproduce": ".venv/bin/python runs/pen-episode002-lift/artifacts/scripts/render_j1_j6_trial.py",
+        "render": "968 frames/view, 30 fps; side_front 960x720, right_wrist 640x480; nearest-cache sampling",
+        "original_j2_check": "runs/pen-episode002-lift/artifacts/right_arm_mapping_check.json",
+        "j1_only_comparison": "runs/pen-episode002-lift/artifacts/external_diagnosis_base_reversed/sdk_invariant_comparison.json"
+      },
+      "evidence": {
+        "run_directory": "runs/pen-episode002-lift-j1j2j5j6",
+        "status": "full pipeline rerun requested; see run verification for completion",
+        "reproduce": "bash runs/pen-episode002-lift-j1j2j5j6/artifacts/scripts/run_lift.sh"
+      },
+      "left_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "left_offset_rad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_offset_rad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "cameras": {
+    "front": {
+      "parent_link_native": "h_link2_1",
+      "parent_link_normalized": "h_link2_1",
+      "T_parent_from_optical_camera": [
+        [
+          -0.01280179595937625,
+          0.027698928944133172,
+          0.9995343332534219,
+          0.059459082855510784
+        ],
+        [
+          0.9998934167082102,
+          0.007371703103799199,
+          0.012602111605800381,
+          -0.03230265292919589
+        ],
+        [
+          -0.007019205352992941,
+          0.9995891292565204,
+          -0.027790347738395837,
+          -0.0776449800845691
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            434.273681640625,
+            0.0,
+            319.66424560546875
+          ],
+          [
+            0.0,
+            433.6851806640625,
+            240.3541717529297
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "inverse_brown_conrady",
+        "distortion_coefficients": [
+          -0.0547342374920845,
+          0.06146132946014404,
+          -0.00036403583362698555,
+          5.318536750564817e-06,
+          -0.020353103056550026
+        ]
+      },
+      "status": "Original extrinsic orientation retained; parent-local translation delta specified by camera_variant; shared RGB model from ZIP.",
+      "attachment": "Rigid head-link mount; base-axis specification applies at zero head yaw/pitch, then follows native head FK",
+      "serial": "218622277430",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "reference_intrinsics": "shared_reference_rgb_intrinsics",
+        "recorded_pixel_from_reference_pixel": [
+          [
+            1.2076051693455736,
+            -0.0005847015945406556,
+            -65.84334659066826
+          ],
+          [
+            -0.00013609400583373065,
+            1.2076941699987664,
+            22.08355918942013
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "ray_formula": "recorded pixel -> inverse(A) -> inverse-Brown deprojection using shared reference K/D",
+        "derived_matrix_is_rectified_K": false
+      }
+    },
+    "left": {
+      "parent_link_native": "left_arm_link6",
+      "parent_link_normalized": "left_link6",
+      "T_parent_from_optical_camera": [
+        [
+          0.09265382340005437,
+          -0.5236026487433642,
+          0.8469094020249649,
+          0.0841376285309198
+        ],
+        [
+          0.9944946271272421,
+          0.09047619647885402,
+          -0.052862978404245246,
+          -0.02057241468790537
+        ],
+        [
+          -0.04894594594447278,
+          0.8471448070428346,
+          0.5291029864553295,
+          -0.06415340693691693
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            434.273681640625,
+            0.0,
+            319.66424560546875
+          ],
+          [
+            0.0,
+            433.6851806640625,
+            240.3541717529297
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "inverse_brown_conrady",
+        "distortion_coefficients": [
+          -0.0547342374920845,
+          0.06146132946014404,
+          -0.00036403583362698555,
+          5.318536750564817e-06,
+          -0.020353103056550026
+        ]
+      },
+      "status": "Original extrinsic orientation retained; parent-local translation delta specified by camera_variant; shared RGB model from ZIP.",
+      "serial": "315122270885",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "reference_intrinsics": "shared_reference_rgb_intrinsics",
+        "recorded_pixel_from_reference_pixel": [
+          [
+            1.2076753334612944,
+            0.0003149851719777051,
+            -65.9395715837753
+          ],
+          [
+            -0.00028033277192535827,
+            1.2067268873760042,
+            22.309617166698274
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "ray_formula": "recorded pixel -> inverse(A) -> inverse-Brown deprojection using shared reference K/D",
+        "derived_matrix_is_rectified_K": false
+      }
+    },
+    "right": {
+      "parent_link_native": "right_arm_link6",
+      "parent_link_normalized": "right_link16",
+      "T_parent_from_optical_camera": [
+        [
+          0.10808368671519028,
+          -0.4914030690082157,
+          0.8641995952529482,
+          0.06938426606202144
+        ],
+        [
+          0.9934206451537324,
+          0.08649173906412151,
+          -0.07506397841837524,
+          -0.01712412169353933
+        ],
+        [
+          -0.037859456525166875,
+          0.8666269109847433,
+          0.497518299873125,
+          -0.07185128542620477
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            434.273681640625,
+            0.0,
+            319.66424560546875
+          ],
+          [
+            0.0,
+            433.6851806640625,
+            240.3541717529297
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "inverse_brown_conrady",
+        "distortion_coefficients": [
+          -0.0547342374920845,
+          0.06146132946014404,
+          -0.00036403583362698555,
+          5.318536750564817e-06,
+          -0.020353103056550026
+        ]
+      },
+      "status": "Original extrinsic orientation retained; parent-local translation delta specified by camera_variant; shared RGB model from ZIP.",
+      "serial": "230422272728",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "reference_intrinsics": "shared_reference_rgb_intrinsics",
+        "recorded_pixel_from_reference_pixel": [
+          [
+            1.207232759452875,
+            0.00048722274775312146,
+            -65.79299505019063
+          ],
+          [
+            -0.0003293549223478344,
+            1.2077045899476921,
+            22.171983915093108
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "ray_formula": "recorded pixel -> inverse(A) -> inverse-Brown deprojection using shared reference K/D",
+        "derived_matrix_is_rectified_K": false
+      }
+    }
+  },
+  "wrist_mount_provenance": {
+    "basis_conversion": "Rz(-5 degrees) @ Rx(180 degrees), from old physical-wrist frame to native LIFT link frame",
+    "position": "Geometric center of camera housing front face from native LIFT meshes, same local XYZ for both wrists",
+    "orientation": "Retains prior side-specific contract rotations after frame conversion; user approved external visualizations",
+    "intrinsics_source": "New ZIP head factory/reference RGB profile, shared by user instruction.",
+    "frozen_source": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pen-episode002-lift/artifacts/provenance/arx_camera_contract.json"
+  },
+  "validation": {
+    "status": "variant_configuration_only",
+    "checks": "Original rotations retained, specified independent translation offsets, shared RGB intrinsics copied from archive; no render/reprojection or hardware accuracy acceptance implied."
+  },
+  "camera_variant": {
+    "version": 1,
+    "status": "final_baseline",
+    "description": "Final baseline: original extrinsics, new shared RGB intrinsics",
+    "extrinsics_source": "pen_lift_scene_calibration.json",
+    "extrinsics_source_sha256": "3728b7ba3636e3a1d5c16a3fa1042723a58d2a69549c93001c8249b5634fb965",
+    "baseline": "lift_camera_baseline_v1.json",
+    "translation_delta_parent_local_m": [
+      0,
+      0,
+      0
+    ],
+    "translation_rule": "t_variant = t_original + delta in each camera parent-link coordinates; R_variant = R_original. Independent variants, not cumulative. Local means parent link, not optical camera or global frame.",
+    "intrinsics_source": "../LIFT-camera-parameters-20261019.zip!lift_20261019/camera_parameters.json",
+    "shared_intrinsics_assumption": "All three cameras use head factory RGB K/D and head reference K/D; per-camera recorded pixel mapping A retained.",
+    "validation_scope": "Configuration variant, not a new physical calibration or reprojection validation."
+  },
+  "shared_rgb_intrinsics": {
+    "width": 640,
+    "height": 480,
+    "K": [
+      [
+        434.273681640625,
+        0.0,
+        319.66424560546875
+      ],
+      [
+        0.0,
+        433.6851806640625,
+        240.3541717529297
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion_model": "inverse_brown_conrady",
+    "distortion_coefficients": [
+      -0.0547342374920845,
+      0.06146132946014404,
+      -0.00036403583362698555,
+      5.318536750564817e-06,
+      -0.020353103056550026
+    ]
+  },
+  "shared_reference_rgb_intrinsics": {
+    "width": 640,
+    "height": 360,
+    "K": [
+      [
+        325.70526123046875,
+        0.0,
+        319.7481994628906
+      ],
+      [
+        0.0,
+        325.2638854980469,
+        180.265625
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion_model": "inverse_brown_conrady",
+    "distortion_coefficients": [
+      -0.0547342374920845,
+      0.06146132946014404,
+      -0.00036403583362698555,
+      5.318536750564817e-06,
+      -0.020353103056550026
+    ]
+  }
+}

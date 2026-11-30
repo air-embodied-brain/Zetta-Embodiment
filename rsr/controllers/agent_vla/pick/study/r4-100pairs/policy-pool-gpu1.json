@@ -1,0 +1,7 @@
+{
+  "pid": 3779268,
+  "port": 39711,
+  "gpu": 1,
+  "dedicated": true,
+  "stateless_seed_per_prediction": true
+}

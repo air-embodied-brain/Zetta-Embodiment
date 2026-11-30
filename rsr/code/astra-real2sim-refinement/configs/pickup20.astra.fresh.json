@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/pickup20-from-scratch-astra",
+  "executor": {
+    "kind": "codex",
+    "command": ["codex"],
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "sandbox": "danger-full-access",
+    "timeout_seconds": 43200,
+    "heartbeat_seconds": 30
+  },
+  "policy": {
+    "max_attempts": 3,
+    "retry_delay_seconds": 10,
+    "stop_on_failure": true
+  },
+  "acceptance": {
+    "required_files": [
+      "scene.blend", "readme.md", "frame_map.csv", "verification.json",
+      "real_rgb/front.mp4", "real_rgb/left.mp4", "real_rgb/right.mp4",
+      "sim_rgb/front.mp4", "sim_rgb/left.mp4", "sim_rgb/right.mp4",
+      "portable_scene.zip"
+    ],
+    "required_checks": ["video_alignment", "visual_review", "physics", "portable_bundle"],
+    "validator_command": [],
+    "validator_timeout_seconds": 300
+  },
+  "shared_context": "This is a clean initialization. Do not inspect, copy, or adapt any existing generated scene, run output, refinement seed, observation cache, report, or deliverable. Use only the supplied episode-0 videos/telemetry and MODELING_ROBOT_ASSETS. Follow the repository modeling contract exactly. Blender 4.5.3 is available through BLENDER_BIN. Import the official X5A URDF and meshes. The right camera is wrist-mounted: verify its parent/local transform and require all three views to show the correct connected robot geometry. Use the repository gripper convention: policy -3.4 is open and 0 is closed; verify closure timing against the real video. Fit the rack as an upright rigid object from all three views and report residual tilt. Build editable assets and contact-driven motion. Render every source frame. All four required checks must genuinely pass; do not mark visual review or alignment passed when defects remain. Produce and freshly validate a self-contained portable_scene.zip.",
+  "tasks": [
+    {
+      "id": "PickUpTestTubeFreshEpisode0",
+      "input_dir": "../input_data/pickup20/episodes/episode_000000",
+      "episode": 0,
+      "instruction": "Reconstruct episode 0 from its complete synchronized front, left, and right videos and telemetry. The target task is pickup of the pink-labelled test tube. Continue iterating until the repository-required video alignment, visual review, contact physics, and portable bundle checks all pass."
+    }
+  ]
+}

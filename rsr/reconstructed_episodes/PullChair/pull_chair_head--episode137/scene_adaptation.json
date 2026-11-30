@@ -1,0 +1,111 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.13817867853094112,
+      0.9904073163566914,
+      2.2507337693370534e-05,
+      1.8273982579999999
+    ],
+    [
+      -0.9904072963312477,
+      -0.13817868026470714,
+      0.0001992338641965528,
+      0.7951198020000001
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "floor_surface_z_m": 0.0171758446842432,
+  "table_surface_z_m": 0.8124458193778992,
+  "source_episode": "/opt/external/robo_data/archives/PullChair/pull_chair_head--episode137",
+  "pose_export": "/opt/external/foundationpose/exports/rgbd20-20261108/tasks/PullChair/PullChair-episode137",
+  "shared_chair": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/upper_link_asset_v1/chair.usdc",
+  "chair_center_world_m": [
+    1.4150026092088122,
+    1.6186039130114986,
+    0.0181758446842432
+  ],
+  "gripper_phases": {
+    "left": {
+      "source": "dispatched_gripper_commands",
+      "transitions": [
+        [
+          -0.019205633,
+          false
+        ],
+        [
+          3.804382652,
+          true
+        ],
+        [
+          9.362778518,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          -0.015011178,
+          true
+        ]
+      ]
+    }
+  },
+  "fit": {
+    "robot_xy_m": [
+      1.8273982579999999,
+      0.7951198020000001
+    ],
+    "world_rotation_deg": 7.9424692535586034,
+    "fit_xy_m": [
+      1.7389321919678207,
+      -0.6851090777707621
+    ],
+    "fit_yaw_deg": 87.79308078632862,
+    "asset_variant": "upper_link_asset_v1",
+    "contact_time_s": 3.804382652,
+    "wrist_grasp_proxy_m": [
+      2.0171389295294038,
+      -0.8640570133201946,
+      1.1809006058758942
+    ],
+    "pilot_contact_time_s": 3.25813995,
+    "human_setup_or_initial_visibility_uncertain": false,
+    "fit_method": "Opposite table side with robot facing outward. Fit recorded left jaw center to its local negative-X rim feature with yaw near the negative table axis.",
+    "extended_floor": true,
+    "caster_resistance": 0.06,
+    "chair_linear_damping": 0.65,
+    "grasp_evidence": "/opt/external/robo_data/simulated/Chair/shared_mesh_v1/grasp_audit_v1/pull_chair_head--episode137_real_fit.json",
+    "near_rim_signed_x": -1,
+    "depth_anchor_shift_m": 0.006862443301782446,
+    "source_depth_yaw_deg": 87.79308078632862,
+    "chair_local_target_m": [
+      -0.15807731449604034,
+      -0.2910492718219757,
+      1.1760814189910889
+    ],
+    "desired_initial_heading_world_xy": [
+      -0.9904073,
+      0.1381787
+    ],
+    "desired_final_heading_world_xy": [
+      -0.1381787,
+      -0.9904073
+    ]
+  },
+  "caster_physics": "One dynamic rigid chair on ten low rolling-resistance tire hulls; caster bodies are visual only.",
+  "chair_collision_revision": "thin segmented headrest fabric",
+  "shared_visual_sha256": "016173ad36a30733e125c9511e875dd155eab3351c8e2c2b88c935e9735ff640"
+}

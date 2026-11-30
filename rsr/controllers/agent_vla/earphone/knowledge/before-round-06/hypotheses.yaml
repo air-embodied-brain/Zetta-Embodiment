@@ -1,0 +1,51 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "stage": "C1 Contact",
+      "risk": "VLA can close with the case outside a favorable aperture relation in the gripper frame, causing edge contact or weak capture, resulting in Contact failure before Release.",
+      "status": "limited possible mechanism; no generalized corrective robustness established",
+      "evidence_for": [
+        "Tested v2 corrected subgroup has2/5 lifts and1/5 placements versus0/5 and0/5 matched pure.",
+        "Round2 corrected02 reaches7.8mm lateral goal within0.2mm, then fresh VLA lifts/places."
+      ],
+      "evidence_against": [
+        "Round3 all9 pose goals converge but6/10 Contact attempts fail.",
+        "Round5 corrected subgroup0/6 placements versus1/6 pure; all4 rule placements have no physical adjustment.",
+        "Pure Round5 successful retry04 pre216 lateral-16.8mm lies outside fitted band, so the band is not necessary."
+      ],
+      "falsifier": "Broader validation fails to retain the limited v2 benefit or repeatedly damages successful baseline placements."
+    },
+    {
+      "id": "H04",
+      "stage": "R1 Release",
+      "failure_stage": "R1 Release",
+      "risk": "VLA can enter the low pre-Release approach with the held case outside a favorable support relation or the gripper too close to the loaded phone, causing unsupported settling or phone contact during disengagement, resulting in Release failure.",
+      "status": "active revised adjustment hypothesis",
+      "evidence_for": [
+        "Own100 successful opening median stand position[42.7,-12.6,49.0]mm; phone-failing005/013 have gripper/phone stand-x clearance56\u201357mm.",
+        "Synchronized013225/226/233/335 shows loaded phone knocked off while teal target fails stand retention."
+      ],
+      "evidence_against": [
+        "Successful004 has51.6mm phone clearance, so overlap and false positives are expected.",
+        "Many failures share favorable positions, so support/clearance alone is not sufficient."
+      ],
+      "falsifier": "Completed multi-layout correction reaches favorable pose/clearance yet Release/phone failures persist."
+    },
+    {
+      "id": "H05",
+      "stage": "R1 Release",
+      "failure_stage": "R1 Release",
+      "risk": "VLA can reach pre-Release with commanded TCP ahead of measured TCP, causing an unintended catch-up when a held-object correction begins, resulting in hold loss and Release failure.",
+      "status": "suspected contributing mechanism; not necessary",
+      "evidence_for": [
+        "Old R02 failed07 has23.7mm commanded/measured TCP lag and case falls almost30mm on the first correction step."
+      ],
+      "evidence_against": [
+        "Old failed10 has only1.6mm lag, so other mechanisms also matter."
+      ],
+      "falsifier": "Lead-compensated corrections still cause comparable immediate hold loss with stable initial grasp."
+    }
+  ],
+  "retired_previous_release_action": "v1 fixed early XYZ reference was not achieved; this test changes timing, criterion, state-aware action and hold-loss response rather than treating its failure as proof Release cannot be helped."
+}

@@ -1,0 +1,26 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "stage": "Contact",
+      "failure_stage": "Contact",
+      "risk": "VLA can arrive with eraser off the finger capture plane, causing asymmetric finger engagement, resulting in failed sustained Contact.",
+      "status": "unsupported causal mechanism: achieving target fails4/5; motion rule retired",
+      "evidence": "study/round05/REVIEW.md"
+    },
+    {
+      "id": "H02",
+      "stage": "Contact",
+      "failure_stage": "Contact",
+      "risk": "VLA can begin closure before preparation completes, causing contact ownership to overlap correction, resulting in disrupted Contact.",
+      "status": "timing protected in v03-v05; preserve ownership"
+    },
+    {
+      "id": "H03",
+      "stage": "Contact",
+      "failure_stage": "Contact",
+      "risk": "VLA can approach after repeated geometric preparation consumes the episode budget, causing insufficient remaining grasp-and-lift time, resulting in failed Contact.",
+      "status": "suspected; budget versus target effect not causally isolated"
+    }
+  ]
+}

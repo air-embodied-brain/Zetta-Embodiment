@@ -1,0 +1,8 @@
+{
+  "schema_version": "arx.camera_calibration_provenance.v1",
+  "source": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/camera_calibration_review_v1/calibration.v2.json",
+  "selected_sha256": "5bef3e5cff21c820f4a4ab5b551cf31d8607400120e374b476b07940eb7ab353",
+  "archive_member": "calibration/lift_camera_baseline_v1.json",
+  "archive_sha256": "96b76be0c943514cbce99cab5c638af7bdf581c67b24d1be63a4973cf5ba7c65",
+  "archive_replaced": true
+}

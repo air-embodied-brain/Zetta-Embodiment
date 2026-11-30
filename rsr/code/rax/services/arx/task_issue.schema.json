@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:rax:task-issue:v1",
+  "title": "Rax task issuer stdin envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "task_markdown": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 100000
+    },
+    "parameterization": {
+      "$ref": "#/$defs/parameterization"
+    }
+  },
+  "required": [
+    "task_markdown",
+    "parameterization"
+  ],
+  "$defs": {
+    "parameterization": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "schema_version": {
+          "const": "rax.task_issue.v1"
+        },
+        "source_episode": {
+          "type": "string",
+          "pattern": "^/",
+          "minLength": 2
+        },
+        "object_contract": {
+          "type": "string",
+          "pattern": "^/",
+          "minLength": 2
+        },
+        "objects": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "translation_m": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": {
+                  "type": "number"
+                }
+              },
+              "rotation_deg": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": {
+                  "type": "number"
+                }
+              }
+            },
+            "required": []
+          }
+        },
+        "robot_state": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "lift_height_m": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.86
+            },
+            "head_pose_rad": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "number"
+              }
+            },
+            "robot_pose": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "position_m": {
+                  "type": "array",
+                  "minItems": 3,
+                  "maxItems": 3,
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "quaternion_wxyz": {
+                  "type": "array",
+                  "minItems": 4,
+                  "maxItems": 4,
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": []
+            },
+            "arms": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "left": {
+                  "type": "array",
+                  "minItems": 6,
+                  "maxItems": 6,
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "right": {
+                  "type": "array",
+                  "minItems": 6,
+                  "maxItems": 6,
+                  "items": {
+                    "type": "number"
+                  }
+                }
+              },
+              "required": []
+            },
+            "grippers": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "left": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "right": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              },
+              "required": []
+            }
+          },
+          "required": []
+        }
+      },
+      "required": [
+        "schema_version",
+        "source_episode"
+      ]
+    }
+  }
+}

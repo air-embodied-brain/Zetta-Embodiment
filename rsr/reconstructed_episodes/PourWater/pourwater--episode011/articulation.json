@@ -1,0 +1,66 @@
+{
+  "schema_version": "arx.portable_scene.v1",
+  "robot_articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "policy_joints": [
+    "left_arm_joint1",
+    "left_arm_joint2",
+    "left_arm_joint3",
+    "left_arm_joint4",
+    "left_arm_joint5",
+    "left_arm_joint6",
+    "left_catch_joint1",
+    "left_catch_joint2",
+    "right_arm_joint1",
+    "right_arm_joint2",
+    "right_arm_joint3",
+    "right_arm_joint4",
+    "right_arm_joint5",
+    "right_arm_joint6",
+    "right_catch_joint1",
+    "right_catch_joint2"
+  ],
+  "policy_joint_count": 16,
+  "auxiliary_robot_joints": [
+    "joint_wheel1",
+    "joint_wheel2",
+    "joint_wheel3",
+    "joint_lift",
+    "joint_h_1",
+    "joint_h_2"
+  ],
+  "task_object_joints": [],
+  "initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_lift": 0.47742618560791017,
+    "joint_h_1": -0.00247955322265625,
+    "joint_h_2": 0.6666288375854492,
+    "left_catch_joint1": -0.04361386699676513,
+    "left_catch_joint2": 0.04361386699676513,
+    "left_arm_joint6": -0.3938732147216797,
+    "left_arm_joint5": 0.00858306884765625,
+    "left_arm_joint4": -0.033379554748535156,
+    "left_arm_joint3": 0.02040863037109375,
+    "left_arm_joint2": -0.00057220458984375,
+    "left_arm_joint1": 0.13866615295410156,
+    "right_catch_joint1": -0.043600286674499514,
+    "right_catch_joint2": 0.043600286674499514,
+    "right_arm_joint6": 0.14133644104003906,
+    "right_arm_joint5": -0.01125335693359375,
+    "right_arm_joint4": -0.10624122619628906,
+    "right_arm_joint3": 0.037194252014160156,
+    "right_arm_joint2": -0.00629425048828125,
+    "right_arm_joint1": -0.011523737572133541
+  },
+  "lift_constraint": {
+    "joint": "joint_lift",
+    "type": "fixed_at_episode_initial_height",
+    "position_m": 0.47742618560791017
+  },
+  "units": {
+    "angular": "radian",
+    "linear": "metre"
+  },
+  "lift_height_change_m": 0.3
+}

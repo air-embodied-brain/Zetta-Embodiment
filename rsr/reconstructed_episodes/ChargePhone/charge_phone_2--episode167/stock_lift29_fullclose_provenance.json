@@ -1,0 +1,88 @@
+{
+  "task": "ChargePhone",
+  "episode": "charge_phone_3--episode002",
+  "scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode002/scene_charger_v7_phone160_case55_stock_lift29_fullclose",
+  "source_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode002/scene_charger_v7_phone160_case50",
+  "dimensions_mm": {
+    "phone": {
+      "body_length": 159.9999964237213
+    }
+  },
+  "pose_refit": {
+    "three_view_checks": {
+      "front": {
+        "frame_index": 0,
+        "status": "occluded_or_no_reliable_contour"
+      },
+      "left": {
+        "frame_index": 0,
+        "status": "behind_view"
+      },
+      "right": {
+        "frame_index": 0,
+        "status": "occluded_or_no_reliable_contour"
+      }
+    },
+    "grasp_time_s": 8.851140813,
+    "release_time_s": 16.376461181,
+    "original_release_center_charger_mm": [
+      -34.441760606809254,
+      17.149412406201048,
+      106.84011471631439
+    ],
+    "decision": "retained existing grasp-aligned center",
+    "pose_updates": {}
+  },
+  "scene_sha256": "92cd1916313990b1d89e0f753a6831a141bc5a2f4f5fe1ffcd4217d0f73436ba",
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 8.852089473,
+    "last_grasp_dispatch_s": 8.852089473,
+    "release_dispatch_s": 16.378377998,
+    "target_xy_adjustment_mm": [
+      -2.3159645213955367,
+      0.42813255646006787
+    ],
+    "estimated_release_before_charger_mm": [
+      -33.572544706916844,
+      7.845990103347189,
+      100.40312286819308
+    ],
+    "estimated_release_after_charger_mm": [
+      -35.885523950532686,
+      7.800292509773432,
+      100.84474249955777
+    ],
+    "stock_grasp_point_above_table_mm": 18.482284356719504,
+    "right_hand_origin_above_table_before_mm": 202.76873058085366,
+    "right_hand_origin_above_table_after_mm": 192.76873078185707
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          -0.002681429,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "dispatched_gripper_commands",
+      "transitions": [
+        [
+          -0.019894399,
+          false
+        ],
+        [
+          8.852089473,
+          true
+        ],
+        [
+          16.378377998,
+          false
+        ]
+      ]
+    }
+  }
+}

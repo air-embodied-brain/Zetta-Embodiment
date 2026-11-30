@@ -1,0 +1,82 @@
+{
+  "layout-01": {
+    "checks": {
+      "R01 continue": 1,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 1
+    },
+    "unavailable": []
+  },
+  "layout-02": {
+    "checks": {
+      "R01 adjustment": 2,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 2,
+      "R02 continue_insufficient_retry_state": 35
+    },
+    "unavailable": []
+  },
+  "layout-03": {
+    "checks": {
+      "R01 continue": 1,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 1
+    },
+    "unavailable": []
+  },
+  "layout-04": {
+    "checks": {
+      "R01 continue": 1,
+      "R01 adjustment": 2,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 1
+    },
+    "unavailable": []
+  },
+  "layout-05": {
+    "checks": {
+      "R01 adjustment": 1,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 1
+    },
+    "unavailable": []
+  },
+  "layout-06": {
+    "checks": {
+      "R01 adjustment": 1,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 1
+    },
+    "unavailable": []
+  },
+  "layout-07": {
+    "checks": {},
+    "unavailable": []
+  },
+  "layout-08": {
+    "checks": {
+      "R01 adjustment": 1,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 1
+    },
+    "unavailable": []
+  },
+  "layout-09": {
+    "checks": {
+      "R01 continue": 1,
+      "R01 adjustment": 1,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 2,
+      "R02 rollback": 1
+    },
+    "unavailable": []
+  },
+  "layout-10": {
+    "checks": {
+      "R01 continue": 1,
+      "R01 first_flow": 1,
+      "R02 attempt_window_open": 1
+    },
+    "unavailable": []
+  }
+}

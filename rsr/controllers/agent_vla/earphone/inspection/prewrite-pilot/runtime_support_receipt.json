@@ -1,0 +1,128 @@
+{
+  "verified": true,
+  "blocked_targets": [
+    {
+      "held_command": [
+        -0.01743609644472599,
+        0.021920517086982727,
+        0.023653991520404816,
+        -0.025419197976589203,
+        -0.036866895854473114,
+        -0.0314827524125576,
+        -3.3131771087646484,
+        -0.41261765360832214,
+        -2.3057971000671387,
+        1.8365403413772583,
+        -1.0901691913604736,
+        -0.01749552972614765,
+        -0.5048381090164185,
+        -3.3230199813842773
+      ],
+      "last_committed_step": 109,
+      "observation_id": "obs-109",
+      "request_id": "699dd4b83f6c422cbf3d82da40b043ba",
+      "requested_target": [
+        -0.031674761325120926,
+        0.03249003738164902,
+        0.020489925518631935,
+        -0.010890648700296879,
+        -0.04971151426434517,
+        -0.031058304011821747,
+        -3.3175809383392334,
+        -0.4117456376552582,
+        -2.2954659461975098,
+        1.813599705696106,
+        -1.077783465385437,
+        -0.004832115489989519,
+        -0.5018495321273804,
+        -3.118008852005005
+      ]
+    }
+  ],
+  "completed_stock_motion_calls": [
+    {
+      "budget_remaining": {
+        "decisions": 95,
+        "recoveries": 1,
+        "steps": 147
+      },
+      "control_epoch": 0,
+      "critic_event_ids": [],
+      "error": null,
+      "event_sequence": 680,
+      "executed_steps": 29,
+      "observation_id_after": "obs-138",
+      "observation_id_before": "obs-109",
+      "operation_id": "d3904095f64c4aa8b0933883840be8de",
+      "planned_steps": 34,
+      "recovery_context": null,
+      "request_id": "d3904095f64c4aa8b0933883840be8de",
+      "result": {
+        "command_target_reached": true,
+        "completion": "plan_exhausted",
+        "continuation": {
+          "arguments": {
+            "delta_xyz_m": [
+              -0.004416274300706923,
+              0.0033869497625748095,
+              -0.0002496523211466796
+            ],
+            "frame": "world",
+            "speed_m_s": 0.03
+          },
+          "tool": "arx.move_eef"
+        },
+        "last_committed_step": 138,
+        "physical_arrival_verified": false
+      },
+      "schema_version": "arx.tool.result.v1",
+      "status": "completed",
+      "tool": "arx.move_eef",
+      "write_certainty": "completed"
+    },
+    {
+      "budget_remaining": {
+        "decisions": 94,
+        "recoveries": 1,
+        "steps": 124
+      },
+      "control_epoch": 0,
+      "critic_event_ids": [],
+      "error": null,
+      "event_sequence": 859,
+      "executed_steps": 23,
+      "observation_id_after": "obs-161",
+      "observation_id_before": "obs-138",
+      "operation_id": "4c34d85da8a147a1b3aa686bfc1c2263",
+      "planned_steps": 28,
+      "recovery_context": null,
+      "request_id": "4c34d85da8a147a1b3aa686bfc1c2263",
+      "result": {
+        "command_target_reached": true,
+        "completion": "plan_exhausted",
+        "last_committed_step": 161,
+        "physical_arrival_verified": false
+      },
+      "schema_version": "arx.tool.result.v1",
+      "status": "completed",
+      "tool": "arx.move_eef",
+      "write_certainty": "completed"
+    }
+  ],
+  "fresh_handbacks": [
+    {
+      "fresh_inference": true,
+      "generation": 1,
+      "observation_id": "obs-161"
+    }
+  ],
+  "verified_video_streams": 5,
+  "grasp_lift_step": 190,
+  "geometry_success_candidate": false,
+  "runtime_hashes": {
+    "robots/arx/gateway/session_core.py": "33fd41a61a9c35494bb0d2d0f5cb695f725d38488859540f7c6a1ac75f000a17",
+    "robots/arx/gateway/heartbeat.py": "64c1e08cd35bbf925db72dbc321d970cacb6373e8f7222f9bf96ea5077f8da3d",
+    "runtime/rule_v3.py": "6cdb97f7c17a2d7f6a4f1e97b7a90db652e1f49f6c948477d8410ab9743732b2"
+  },
+  "agent_visual_review": "Reviewed obs109,161,195,285 in all4 views: correction stays open; VLA grasps case, then final case lies before stand and loaded phone is displaced. Pilot proves runtime support, not task success."
+}

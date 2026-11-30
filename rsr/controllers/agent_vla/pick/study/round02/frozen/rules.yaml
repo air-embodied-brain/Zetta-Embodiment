@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "Contact",
+      "hypotheses": [
+        "H01",
+        "H02"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "each committed open-jaw approach at or below 0.19601052621650705m height above eraser, before any measured finger touch; no adjustment after jaw command exceeds -3.30",
+      "risk_criterion": "object-frame XY error >8mm from median nearest-height successful open-jaw fitting trajectories",
+      "action": "native move_eef up to10mm toward conditional XY target; preserve world height, orientation, jaw; stock motion contract only",
+      "handback": "native completed move then fresh VLA; controller failure yields to VLA",
+      "implementation": "study/rules_v02.py"
+    }
+  ]
+}

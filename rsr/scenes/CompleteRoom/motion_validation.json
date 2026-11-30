@@ -1,0 +1,7 @@
+{
+  "native_frames": 571,
+  "body_count": 32,
+  "joint_state_error": 0.0,
+  "pen_matrix_error": 1.3600232051658168e-15,
+  "source_journal": "/opt/zetta-rsr/code/Agentic-Embodied/runs/complete-six-task-room-20261126/demo/rollout03/pen043/private/gateway/journal.sqlite3"
+}

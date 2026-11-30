@@ -1,0 +1,9 @@
+{
+  "original_scene_sha256": "71450ec70959166983b0d36056c02630d7574b9aaa062266318cc04c19d5f8cc",
+  "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout051/episode_000000/scene.original.usd.gz",
+  "current_composed_scene_sha256": "fac88ffd9a21ff39de42fc7f5bb137f27e5d06e1cd8967ed5fa2143a3c2b694f",
+  "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+  "rejected_probe_only": true,
+  "accepted_inputs_untouched": true,
+  "bytes_saved": 25689385
+}

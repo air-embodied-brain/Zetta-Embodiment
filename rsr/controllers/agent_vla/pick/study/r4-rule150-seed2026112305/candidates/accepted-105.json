@@ -1,0 +1,60 @@
+{
+  "id": 105,
+  "draw": 0,
+  "source": "pick--episode000",
+  "source_path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode000",
+  "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-105-draw-00/trial.json",
+  "sample_weights": [
+    0.8026717439369498,
+    0.03963981906776484,
+    0.15768843699528537
+  ],
+  "pose": {
+    "position": [
+      2.8084324635328977,
+      1.0723501335447951,
+      0.839063
+    ],
+    "quaternion_wxyz": [
+      -0.34014064798186505,
+      0,
+      0,
+      0.9403745740876223
+    ]
+  },
+  "environment_seed": 2026112410,
+  "inference_seed": 2026112410,
+  "dependencies": {
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "resolved_assets": [
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode000/episode_000000/foam_cream.png",
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode000/episode_000000/foam_ochre.png"
+    ],
+    "unresolved": [],
+    "preserved_robot_tray_matrices": true,
+    "stage_metadata_preserved": true
+  },
+  "accepted": true,
+  "accepted_pose": {
+    "position_m": [
+      2.8084325790405273,
+      1.072350025177002,
+      0.8385630249977112
+    ],
+    "quaternion_wxyz": [
+      -0.34014036140618414,
+      -3.156428465171819e-07,
+      -1.4194713207173498e-07,
+      0.9403746777441163
+    ]
+  },
+  "validation": {
+    "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/probes/reset-105-draw-00-a00",
+    "drift10_15_m": 0.0,
+    "authored_z_difference_m": 0.0004999750022888216,
+    "initial_finger_contacts": false,
+    "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc"
+  },
+  "execution_lock_sha256": "37dfc3b5953f6846f799273890913731a382489b22a8789a7d3d2b107ddad805",
+  "scene_sha256": "8b276882ff173a2afb66cf73fed2299f95d189c296b0a0db42277e3eecd3bdd6"
+}

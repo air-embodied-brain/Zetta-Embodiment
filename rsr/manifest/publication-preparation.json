@@ -1,0 +1,9 @@
+{
+  "portable_install_root": "/opt/zetta-rsr",
+  "machine_specific_adapter_files_excluded": [
+    "code/rax/harness/codex_cli/local_issue.py",
+    "code/rax/harness/codex_cli/local_rax.py",
+    "code/rax/harness/codex_cli/local_lifecycle.py"
+  ],
+  "text_files_rebased": 3313
+}

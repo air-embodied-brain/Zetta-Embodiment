@@ -1,0 +1,25 @@
+{
+  "grasp_lift_step": 109,
+  "first_detached_candidate_step": 199,
+  "detached_retained_candidate": false,
+  "loaded_phone_stable": true,
+  "geometry_success_candidate": false,
+  "sample_count": 410,
+  "journal_sha256": "a426e26b48377cd3cd934e63b97a3eca4243984cba2934c170bd22b7533b3745",
+  "journal_kinds": {
+    "ObservationPublished": 410,
+    "artifact_finalization": 1,
+    "baseline_initialized": 1,
+    "critic_assessment": 409,
+    "critic_lifecycle": 1,
+    "dispatch_intent": 14,
+    "effective_arguments": 14,
+    "exposure": 14,
+    "heartbeat_vla_begin": 14,
+    "private_evaluation": 409,
+    "rollout_geometry": 410,
+    "step_commit": 409,
+    "step_intent": 409,
+    "tool_result": 14
+  }
+}

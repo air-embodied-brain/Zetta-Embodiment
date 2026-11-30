@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python3",
+    "/opt/zetta-rsr/controllers/agent_vla/pick/enter.py",
+    "/opt/zetta-rsr/controllers/agent_vla/pick/.pi05-venv/bin/python",
+    "-u",
+    "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/collect150.py"
+  ],
+  "pid": 3201278,
+  "time": 1795441267.4080393,
+  "prelaunch_reset_probe_budget_sealed": true
+}

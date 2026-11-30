@@ -1,0 +1,26 @@
+[
+  {
+    "task": "pen",
+    "returncode": 0,
+    "stdout": "<policy_final.Critic object at 0x7fed6ac18a10>\n",
+    "stderr": ""
+  },
+  {
+    "task": "phone",
+    "returncode": 0,
+    "stdout": "<function build.<locals>.evaluate at 0x7f1cafe58e00>\n",
+    "stderr": ""
+  },
+  {
+    "task": "earphone",
+    "returncode": 0,
+    "stdout": "<runtime.rule_v10.Critic object at 0x7fbd78d4f690>\n",
+    "stderr": ""
+  },
+  {
+    "task": "pick",
+    "returncode": 0,
+    "stdout": "<function factory.<locals>.critic at 0x7f4e31b58180>\n",
+    "stderr": ""
+  }
+]

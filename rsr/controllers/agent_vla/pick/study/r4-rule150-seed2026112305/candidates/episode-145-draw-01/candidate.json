@@ -1,0 +1,37 @@
+{
+  "id": 145,
+  "draw": 1,
+  "source": "pick--episode003",
+  "source_path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode003",
+  "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-145-draw-01/trial.json",
+  "sample_weights": [
+    0.24196132644277035,
+    0.15278329811105248,
+    0.6052553754461771
+  ],
+  "pose": {
+    "position": [
+      2.870628930537593,
+      1.0543589564624831,
+      0.8319642766269864
+    ],
+    "quaternion_wxyz": [
+      -0.33549406601000115,
+      0,
+      0,
+      0.9420423194698192
+    ]
+  },
+  "environment_seed": 2026112450,
+  "inference_seed": 2026112450,
+  "dependencies": {
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "resolved_assets": [
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode003/episode_000000/foam_cream.png",
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode003/episode_000000/foam_ochre.png"
+    ],
+    "unresolved": [],
+    "preserved_robot_tray_matrices": true,
+    "stage_metadata_preserved": true
+  }
+}

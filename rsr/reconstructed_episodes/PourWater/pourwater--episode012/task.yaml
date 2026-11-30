@@ -1,0 +1,87 @@
+{
+  "task_id": "PourWaterRoomV3",
+  "instruction": "Pour water from the kettle into the cups.",
+  "physics_backend": "isaacsim_physx_gpu",
+  "particle_fluid_required": true,
+  "schema_version": "arx.portable_scene.v2",
+  "scene": "scene.usd",
+  "initial_robot_pose": {
+    "position_m": [
+      2.928854862880553,
+      0.14122114732563726,
+      0.06706302336306251
+    ],
+    "quaternion_wxyz": [
+      0.7543800996008729,
+      6.776169761951903e-05,
+      -7.388186962923011e-05,
+      0.6564378533235258
+    ]
+  },
+  "initial_object_poses": {
+    "kettle": {
+      "position_m": [
+        2.7636792125689733,
+        -0.6417771026619383,
+        0.8765657362036188
+      ],
+      "quaternion_wxyz": [
+        0.9999619230641713,
+        0.0,
+        0.0,
+        0.008726535498373935
+      ]
+    },
+    "cup_red": {
+      "position_m": [
+        2.9982634622797883,
+        -0.5942848264210433,
+        0.8124458193909377
+      ],
+      "quaternion_wxyz": [
+        0.7543801032193926,
+        -6.736919043645258e-21,
+        1.122819840607543e-21,
+        0.656437856820201
+      ]
+    },
+    "cup_blue": {
+      "position_m": [
+        3.113094630718708,
+        -0.8884825175182902,
+        0.8124458193909376
+      ],
+      "quaternion_wxyz": [
+        0.7543801032193928,
+        8.982558724860344e-21,
+        0.0,
+        0.6564378568202008
+      ]
+    }
+  },
+  "robot_initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_lift": 0.4774300003051758,
+    "joint_h_1": -0.00286102294921875,
+    "joint_h_2": 0.6467914581298828,
+    "left_catch_joint1": -0.04357992467880249,
+    "left_catch_joint2": 0.04357992467880249,
+    "left_arm_joint6": -0.10128211975097656,
+    "left_arm_joint5": -0.01964569091796875,
+    "left_arm_joint4": -0.06313419342041016,
+    "left_arm_joint3": 0.035286903381347656,
+    "left_arm_joint2": -0.053978919982910156,
+    "left_arm_joint1": 0.01163482666015625,
+    "right_catch_joint1": -0.04210643000602722,
+    "right_catch_joint2": 0.04210643000602722,
+    "right_arm_joint6": 0.18711376190185547,
+    "right_arm_joint5": 0.044060707092285156,
+    "right_arm_joint4": -0.060845375061035156,
+    "right_arm_joint3": 0.02765655517578125,
+    "right_arm_joint2": -0.044823646545410156,
+    "right_arm_joint1": 0.14476966857910156
+  },
+  "lift_height_change_m": 0.3
+}

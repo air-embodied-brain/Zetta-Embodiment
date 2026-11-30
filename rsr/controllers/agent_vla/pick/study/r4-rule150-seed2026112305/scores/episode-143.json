@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "stage1_success": true,
+  "task_success": true,
+  "stage_progress": 1,
+  "total_stages": 1,
+  "final_evaluation": {
+    "criteria": {
+      "completed_stages": 1,
+      "objects": {
+        "eraser": {
+          "height_m": 0.8837668299674988,
+          "lift_m": 0.04757088375152396,
+          "lifted": true,
+          "max_lift_m": 0.04757088375152396
+        }
+      },
+      "total_stages": 1
+    },
+    "failure": false,
+    "finger_contacts": [
+      true,
+      true
+    ],
+    "hold_steps": 0,
+    "lift": 0.04757088375152396,
+    "progress": 1.0,
+    "reason": "success",
+    "success": true,
+    "target_height": 0.8837668299674988
+  },
+  "max_lift_m": 0.04757088375152396,
+  "physical_steps": 358,
+  "requests": 4,
+  "executed_adjustments": 4,
+  "rejected_before_motion": 0,
+  "fresh_begins": 5,
+  "reset_drift_first6_m": 1.1920928955078125e-07,
+  "initial_geometry": {
+    "position_m": [
+      2.854536771774292,
+      1.0800913572311401,
+      0.8314641714096069
+    ],
+    "quaternion_wxyz": [
+      -0.3413214916984566,
+      6.446770636640856e-08,
+      3.197259730406923e-08,
+      0.9399466151355274
+    ]
+  },
+  "videos_sha256": {
+    "front_rgb.mp4": "680a2125e9ea0970311ec2789bb843703ed81730ec4e7403a4ad599ea2527373",
+    "left_rgb.mp4": "ce65f40c0ef06138b79bc868bf917339a1e9db40fbb193a683c8d65bdcdc90ac",
+    "right_rgb.mp4": "7c62b0cae69eb5cc91df6e6bc08644d582b55e0e388a9959d7b08136ba287d67",
+    "three_view.mp4": "4ab34ae8ce0bf2b7e9fd9c4d771dcde7e710905dad86f19e7ea1a0db14801afc",
+    "external_side_front.mp4": "ae5f3f51da519d4e2d2ce429849f57e85d462653beb56d2de27cfec7961553dd"
+  },
+  "journal_sha256": "0c766f97bcb0f2073a8138ee66089b1f3fa9f98794d0dea70cb3774e50d154c2",
+  "output": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/rollouts/episode-143-a00",
+  "id": 143,
+  "source": "pick--episode003",
+  "draw": 0,
+  "seed": 2026112448,
+  "accepted_layout": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/accepted-143.json",
+  "controller": "study.rules_v04:factory",
+  "controller_sha256": "7d96f902df1e15168f4969d091e4c5f019aa5bc8cd6e98f6e87f9b0c40f2264a"
+}

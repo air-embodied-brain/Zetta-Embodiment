@@ -1,0 +1,952 @@
+[
+  {
+    "id": "layout000",
+    "startup_events": [
+      {
+        "command": [
+          "/home/user/miniconda3/envs/zetta-isaacsim/bin/python",
+          "-m",
+          "scripts.deployment.serve_arx_heartbeat_gateway",
+          "--scene",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout000/episode_000000",
+          "--mapping",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout000/episode_000000/mapping.json",
+          "--task",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout000/episode_000000/task.yaml",
+          "--contract",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout000.pi05_backend.json",
+          "--output",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout000/private/gateway",
+          "--seed",
+          "202611200",
+          "--runtime-config",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout000/runtime_limits.json",
+          "--startup-timeout",
+          "600.0",
+          "--zeva-host",
+          "127.0.0.1",
+          "--zeva-port",
+          "46047",
+          "--listen-host",
+          "127.0.0.1",
+          "--listen-port",
+          "34381",
+          "--inference-seed",
+          "202611200",
+          "--baseline"
+        ],
+        "elapsed_s": 0.042,
+        "event": "gateway_process_started",
+        "gateway_host": "127.0.0.1",
+        "gateway_port": 34381,
+        "pid": 3398500,
+        "timestamp_utc": "2026-11-20T15:00:26Z",
+        "vla_host": "127.0.0.1",
+        "vla_port": 46047
+      },
+      {
+        "elapsed_s": 2.054,
+        "episode_id": "44028377858d4a07884115ef9df25f44",
+        "event": "gateway_credentials_read",
+        "gateway_url": "http://127.0.0.1:34381",
+        "timestamp_utc": "2026-11-20T15:00:28Z"
+      },
+      {
+        "elapsed_s": 180.82,
+        "event": "startup_heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:27Z"
+      },
+      {
+        "catalog_sha256": "2b48b54c38d7db6a774ca85840560c26c473412c21c6cfb0d13ee5aa18e1c73c",
+        "elapsed_s": 180.826,
+        "event": "catalog_ready",
+        "timestamp_utc": "2026-11-20T15:03:27Z"
+      },
+      {
+        "elapsed_s": 180.832,
+        "event": "initial_observation_ready",
+        "observation_id": "obs-0",
+        "state": "READY",
+        "step_index": 0,
+        "timestamp_utc": "2026-11-20T15:03:27Z"
+      },
+      {
+        "elapsed_s": 181.851,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:28Z"
+      },
+      {
+        "elapsed_s": 182.86,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:29Z"
+      },
+      {
+        "elapsed_s": 183.869,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:30Z"
+      },
+      {
+        "elapsed_s": 184.878,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:31Z"
+      },
+      {
+        "elapsed_s": 185.886,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:32Z"
+      },
+      {
+        "elapsed_s": 186.894,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:33Z"
+      },
+      {
+        "elapsed_s": 187.903,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:34Z"
+      },
+      {
+        "elapsed_s": 188.912,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:35Z"
+      },
+      {
+        "elapsed_s": 189.921,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:36Z"
+      },
+      {
+        "elapsed_s": 190.93,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:37Z"
+      },
+      {
+        "elapsed_s": 191.939,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:38Z"
+      },
+      {
+        "elapsed_s": 192.948,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:39Z"
+      },
+      {
+        "elapsed_s": 193.956,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:40Z"
+      },
+      {
+        "elapsed_s": 194.965,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:41Z"
+      },
+      {
+        "elapsed_s": 196.003,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:42Z"
+      },
+      {
+        "elapsed_s": 197.011,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:43Z"
+      },
+      {
+        "elapsed_s": 198.019,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:44Z"
+      },
+      {
+        "elapsed_s": 199.027,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:45Z"
+      },
+      {
+        "elapsed_s": 200.035,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:46Z"
+      },
+      {
+        "elapsed_s": 201.043,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:47Z"
+      },
+      {
+        "elapsed_s": 202.051,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:48Z"
+      },
+      {
+        "elapsed_s": 203.061,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:49Z"
+      }
+    ],
+    "camera_capture": {
+      "all_captures": {
+        "average_capture_seconds": 0.4700451864290141,
+        "average_render_seconds": 0.4287371023768379,
+        "capture_count": 31
+      },
+      "excluding_camera_initialization": {
+        "average_capture_seconds": 0.4409491333179176,
+        "average_render_seconds": 0.42082241385554275,
+        "capture_count": 30
+      },
+      "schema_version": "arx.render_timing.v1",
+      "scope": "wall time for all cameras per observation; rendering excludes physics and policy inference"
+    }
+  },
+  {
+    "id": "layout001",
+    "startup_events": [
+      {
+        "command": [
+          "/home/user/miniconda3/envs/zetta-isaacsim/bin/python",
+          "-m",
+          "scripts.deployment.serve_arx_heartbeat_gateway",
+          "--scene",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout001/episode_000000",
+          "--mapping",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout001/episode_000000/mapping.json",
+          "--task",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout001/episode_000000/task.yaml",
+          "--contract",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout001.pi05_backend.json",
+          "--output",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout001/private/gateway",
+          "--seed",
+          "202611201",
+          "--runtime-config",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout001/runtime_limits.json",
+          "--startup-timeout",
+          "600.0",
+          "--zeva-host",
+          "127.0.0.1",
+          "--zeva-port",
+          "37599",
+          "--listen-host",
+          "127.0.0.1",
+          "--listen-port",
+          "54189",
+          "--inference-seed",
+          "202611201",
+          "--baseline"
+        ],
+        "elapsed_s": 0.002,
+        "event": "gateway_process_started",
+        "gateway_host": "127.0.0.1",
+        "gateway_port": 54189,
+        "pid": 3397069,
+        "timestamp_utc": "2026-11-20T15:00:21Z",
+        "vla_host": "127.0.0.1",
+        "vla_port": 37599
+      },
+      {
+        "elapsed_s": 2.347,
+        "episode_id": "2b7aa260621a46b5914f7febeceb6c39",
+        "event": "gateway_credentials_read",
+        "gateway_url": "http://127.0.0.1:54189",
+        "timestamp_utc": "2026-11-20T15:00:23Z"
+      },
+      {
+        "elapsed_s": 182.804,
+        "event": "startup_heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:24Z"
+      },
+      {
+        "catalog_sha256": "2b48b54c38d7db6a774ca85840560c26c473412c21c6cfb0d13ee5aa18e1c73c",
+        "elapsed_s": 182.809,
+        "event": "catalog_ready",
+        "timestamp_utc": "2026-11-20T15:03:24Z"
+      },
+      {
+        "elapsed_s": 182.815,
+        "event": "initial_observation_ready",
+        "observation_id": "obs-0",
+        "state": "READY",
+        "step_index": 0,
+        "timestamp_utc": "2026-11-20T15:03:24Z"
+      },
+      {
+        "elapsed_s": 183.833,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:25Z"
+      },
+      {
+        "elapsed_s": 184.843,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:26Z"
+      },
+      {
+        "elapsed_s": 185.852,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:27Z"
+      },
+      {
+        "elapsed_s": 186.861,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:28Z"
+      },
+      {
+        "elapsed_s": 187.871,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:29Z"
+      },
+      {
+        "elapsed_s": 188.879,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:30Z"
+      },
+      {
+        "elapsed_s": 189.888,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:31Z"
+      },
+      {
+        "elapsed_s": 190.896,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:32Z"
+      },
+      {
+        "elapsed_s": 191.905,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:33Z"
+      },
+      {
+        "elapsed_s": 192.914,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:34Z"
+      },
+      {
+        "elapsed_s": 193.922,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:35Z"
+      },
+      {
+        "elapsed_s": 194.93,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:36Z"
+      },
+      {
+        "elapsed_s": 195.939,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:37Z"
+      },
+      {
+        "elapsed_s": 196.949,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:38Z"
+      },
+      {
+        "elapsed_s": 197.958,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:39Z"
+      },
+      {
+        "elapsed_s": 198.967,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:40Z"
+      },
+      {
+        "elapsed_s": 199.975,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:41Z"
+      },
+      {
+        "elapsed_s": 200.983,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:42Z"
+      },
+      {
+        "elapsed_s": 201.992,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:43Z"
+      }
+    ],
+    "camera_capture": {
+      "all_captures": {
+        "average_capture_seconds": 0.38077815868441134,
+        "average_render_seconds": 0.3379497321983499,
+        "capture_count": 31
+      },
+      "excluding_camera_initialization": {
+        "average_capture_seconds": 0.34583338533217706,
+        "average_render_seconds": 0.3233572472197314,
+        "capture_count": 30
+      },
+      "schema_version": "arx.render_timing.v1",
+      "scope": "wall time for all cameras per observation; rendering excludes physics and policy inference"
+    }
+  },
+  {
+    "id": "layout004",
+    "startup_events": [
+      {
+        "command": [
+          "/home/user/miniconda3/envs/zetta-isaacsim/bin/python",
+          "-m",
+          "scripts.deployment.serve_arx_heartbeat_gateway",
+          "--scene",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout004/episode_000000",
+          "--mapping",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout004/episode_000000/mapping.json",
+          "--task",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout004/episode_000000/task.yaml",
+          "--contract",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout004.pi05_backend.json",
+          "--output",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout004/private/gateway",
+          "--seed",
+          "202611204",
+          "--runtime-config",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout004/runtime_limits.json",
+          "--startup-timeout",
+          "600.0",
+          "--zeva-host",
+          "127.0.0.1",
+          "--zeva-port",
+          "44583",
+          "--listen-host",
+          "127.0.0.1",
+          "--listen-port",
+          "34433",
+          "--inference-seed",
+          "202611204",
+          "--baseline"
+        ],
+        "elapsed_s": 0.002,
+        "event": "gateway_process_started",
+        "gateway_host": "127.0.0.1",
+        "gateway_port": 34433,
+        "pid": 3397064,
+        "timestamp_utc": "2026-11-20T15:00:21Z",
+        "vla_host": "127.0.0.1",
+        "vla_port": 44583
+      },
+      {
+        "elapsed_s": 1.742,
+        "episode_id": "ddca4de4c7154332a460d4c8489e9527",
+        "event": "gateway_credentials_read",
+        "gateway_url": "http://127.0.0.1:34433",
+        "timestamp_utc": "2026-11-20T15:00:23Z"
+      },
+      {
+        "elapsed_s": 175.141,
+        "event": "startup_heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:16Z"
+      },
+      {
+        "catalog_sha256": "2b48b54c38d7db6a774ca85840560c26c473412c21c6cfb0d13ee5aa18e1c73c",
+        "elapsed_s": 175.146,
+        "event": "catalog_ready",
+        "timestamp_utc": "2026-11-20T15:03:16Z"
+      },
+      {
+        "elapsed_s": 175.152,
+        "event": "initial_observation_ready",
+        "observation_id": "obs-0",
+        "state": "READY",
+        "step_index": 0,
+        "timestamp_utc": "2026-11-20T15:03:16Z"
+      },
+      {
+        "elapsed_s": 176.169,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:17Z"
+      },
+      {
+        "elapsed_s": 177.179,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:18Z"
+      },
+      {
+        "elapsed_s": 178.188,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:19Z"
+      },
+      {
+        "elapsed_s": 179.199,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:20Z"
+      },
+      {
+        "elapsed_s": 180.208,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:21Z"
+      },
+      {
+        "elapsed_s": 181.222,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:22Z"
+      },
+      {
+        "elapsed_s": 182.231,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:23Z"
+      },
+      {
+        "elapsed_s": 183.24,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:24Z"
+      },
+      {
+        "elapsed_s": 184.248,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:25Z"
+      },
+      {
+        "elapsed_s": 185.258,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:26Z"
+      },
+      {
+        "elapsed_s": 186.266,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:27Z"
+      },
+      {
+        "elapsed_s": 187.274,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:28Z"
+      },
+      {
+        "elapsed_s": 188.283,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:29Z"
+      },
+      {
+        "elapsed_s": 189.292,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:30Z"
+      },
+      {
+        "elapsed_s": 190.301,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:31Z"
+      },
+      {
+        "elapsed_s": 191.31,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:32Z"
+      },
+      {
+        "elapsed_s": 192.32,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:33Z"
+      },
+      {
+        "elapsed_s": 193.33,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:03:34Z"
+      }
+    ],
+    "camera_capture": {
+      "all_captures": {
+        "average_capture_seconds": 0.35126638757966216,
+        "average_render_seconds": 0.30308418964306194,
+        "capture_count": 31
+      },
+      "excluding_camera_initialization": {
+        "average_capture_seconds": 0.29516212179635964,
+        "average_render_seconds": 0.2713326531772812,
+        "capture_count": 30
+      },
+      "schema_version": "arx.render_timing.v1",
+      "scope": "wall time for all cameras per observation; rendering excludes physics and policy inference"
+    }
+  },
+  {
+    "id": "layout008",
+    "startup_events": [
+      {
+        "command": [
+          "/home/user/miniconda3/envs/zetta-isaacsim/bin/python",
+          "-m",
+          "scripts.deployment.serve_arx_heartbeat_gateway",
+          "--scene",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout008/episode_000000",
+          "--mapping",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout008/episode_000000/mapping.json",
+          "--task",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout008/episode_000000/task.yaml",
+          "--contract",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout008.pi05_backend.json",
+          "--output",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout008/private/gateway",
+          "--seed",
+          "202611208",
+          "--runtime-config",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout008/runtime_limits.json",
+          "--startup-timeout",
+          "600.0",
+          "--zeva-host",
+          "127.0.0.1",
+          "--zeva-port",
+          "60043",
+          "--listen-host",
+          "127.0.0.1",
+          "--listen-port",
+          "57897",
+          "--inference-seed",
+          "202611208",
+          "--baseline"
+        ],
+        "elapsed_s": 0.002,
+        "event": "gateway_process_started",
+        "gateway_host": "127.0.0.1",
+        "gateway_port": 57897,
+        "pid": 3422661,
+        "timestamp_utc": "2026-11-20T15:05:35Z",
+        "vla_host": "127.0.0.1",
+        "vla_port": 60043
+      },
+      {
+        "elapsed_s": 1.48,
+        "episode_id": "f3f0c9867c6441b184940dca2d1774c4",
+        "event": "gateway_credentials_read",
+        "gateway_url": "http://127.0.0.1:57897",
+        "timestamp_utc": "2026-11-20T15:05:37Z"
+      },
+      {
+        "elapsed_s": 167.784,
+        "event": "startup_heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:23Z"
+      },
+      {
+        "catalog_sha256": "2b48b54c38d7db6a774ca85840560c26c473412c21c6cfb0d13ee5aa18e1c73c",
+        "elapsed_s": 167.79,
+        "event": "catalog_ready",
+        "timestamp_utc": "2026-11-20T15:08:23Z"
+      },
+      {
+        "elapsed_s": 167.795,
+        "event": "initial_observation_ready",
+        "observation_id": "obs-0",
+        "state": "READY",
+        "step_index": 0,
+        "timestamp_utc": "2026-11-20T15:08:23Z"
+      },
+      {
+        "elapsed_s": 168.813,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:24Z"
+      },
+      {
+        "elapsed_s": 169.823,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:25Z"
+      },
+      {
+        "elapsed_s": 170.831,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:26Z"
+      },
+      {
+        "elapsed_s": 171.839,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:27Z"
+      },
+      {
+        "elapsed_s": 172.848,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:28Z"
+      },
+      {
+        "elapsed_s": 173.856,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:29Z"
+      },
+      {
+        "elapsed_s": 174.865,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:30Z"
+      },
+      {
+        "elapsed_s": 175.874,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:31Z"
+      },
+      {
+        "elapsed_s": 176.882,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:32Z"
+      },
+      {
+        "elapsed_s": 177.891,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:33Z"
+      },
+      {
+        "elapsed_s": 178.899,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:34Z"
+      },
+      {
+        "elapsed_s": 179.908,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:35Z"
+      },
+      {
+        "elapsed_s": 180.917,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:36Z"
+      },
+      {
+        "elapsed_s": 181.934,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:37Z"
+      },
+      {
+        "elapsed_s": 182.943,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:38Z"
+      },
+      {
+        "elapsed_s": 183.953,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:39Z"
+      },
+      {
+        "elapsed_s": 184.961,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:40Z"
+      },
+      {
+        "elapsed_s": 186.232,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:41Z"
+      },
+      {
+        "elapsed_s": 187.241,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:42Z"
+      },
+      {
+        "elapsed_s": 188.25,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:43Z"
+      },
+      {
+        "elapsed_s": 189.266,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:44Z"
+      },
+      {
+        "elapsed_s": 190.278,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:08:45Z"
+      }
+    ],
+    "camera_capture": {
+      "all_captures": {
+        "average_capture_seconds": 0.42225570562145404,
+        "average_render_seconds": 0.3720091806063729,
+        "capture_count": 31
+      },
+      "excluding_camera_initialization": {
+        "average_capture_seconds": 0.37112355707213285,
+        "average_render_seconds": 0.34684477901707095,
+        "capture_count": 30
+      },
+      "schema_version": "arx.render_timing.v1",
+      "scope": "wall time for all cameras per observation; rendering excludes physics and policy inference"
+    }
+  },
+  {
+    "id": "layout016",
+    "startup_events": [
+      {
+        "command": [
+          "/home/user/miniconda3/envs/zetta-isaacsim/bin/python",
+          "-m",
+          "scripts.deployment.serve_arx_heartbeat_gateway",
+          "--scene",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout016/episode_000000",
+          "--mapping",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout016/episode_000000/mapping.json",
+          "--task",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout016/episode_000000/task.yaml",
+          "--contract",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout016.pi05_backend.json",
+          "--output",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout016/private/gateway",
+          "--seed",
+          "202611216",
+          "--runtime-config",
+          "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout016/runtime_limits.json",
+          "--startup-timeout",
+          "600.0",
+          "--zeva-host",
+          "127.0.0.1",
+          "--zeva-port",
+          "50059",
+          "--listen-host",
+          "127.0.0.1",
+          "--listen-port",
+          "59423",
+          "--inference-seed",
+          "202611216",
+          "--baseline"
+        ],
+        "elapsed_s": 0.002,
+        "event": "gateway_process_started",
+        "gateway_host": "127.0.0.1",
+        "gateway_port": 59423,
+        "pid": 3447329,
+        "timestamp_utc": "2026-11-20T15:10:25Z",
+        "vla_host": "127.0.0.1",
+        "vla_port": 50059
+      },
+      {
+        "elapsed_s": 1.581,
+        "episode_id": "2816669e527443018d8c3e3922139eb8",
+        "event": "gateway_credentials_read",
+        "gateway_url": "http://127.0.0.1:59423",
+        "timestamp_utc": "2026-11-20T15:10:26Z"
+      },
+      {
+        "elapsed_s": 153.4,
+        "event": "startup_heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:12:58Z"
+      },
+      {
+        "catalog_sha256": "2b48b54c38d7db6a774ca85840560c26c473412c21c6cfb0d13ee5aa18e1c73c",
+        "elapsed_s": 153.406,
+        "event": "catalog_ready",
+        "timestamp_utc": "2026-11-20T15:12:58Z"
+      },
+      {
+        "elapsed_s": 153.413,
+        "event": "initial_observation_ready",
+        "observation_id": "obs-0",
+        "state": "READY",
+        "step_index": 0,
+        "timestamp_utc": "2026-11-20T15:12:58Z"
+      },
+      {
+        "elapsed_s": 154.431,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:12:59Z"
+      },
+      {
+        "elapsed_s": 155.44,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:00Z"
+      },
+      {
+        "elapsed_s": 156.449,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:01Z"
+      },
+      {
+        "elapsed_s": 157.458,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:02Z"
+      },
+      {
+        "elapsed_s": 158.468,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:03Z"
+      },
+      {
+        "elapsed_s": 159.476,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:04Z"
+      },
+      {
+        "elapsed_s": 160.485,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:05Z"
+      },
+      {
+        "elapsed_s": 161.494,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:06Z"
+      },
+      {
+        "elapsed_s": 162.503,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:07Z"
+      },
+      {
+        "elapsed_s": 163.511,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:08Z"
+      },
+      {
+        "elapsed_s": 164.52,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:09Z"
+      },
+      {
+        "elapsed_s": 165.529,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:10Z"
+      },
+      {
+        "elapsed_s": 166.537,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:11Z"
+      },
+      {
+        "elapsed_s": 167.544,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:12Z"
+      },
+      {
+        "elapsed_s": 168.553,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:13Z"
+      },
+      {
+        "elapsed_s": 169.564,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:14Z"
+      },
+      {
+        "elapsed_s": 170.573,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:15Z"
+      },
+      {
+        "elapsed_s": 171.583,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:16Z"
+      },
+      {
+        "elapsed_s": 172.591,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:17Z"
+      },
+      {
+        "elapsed_s": 173.599,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:18Z"
+      },
+      {
+        "elapsed_s": 174.607,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:19Z"
+      },
+      {
+        "elapsed_s": 175.617,
+        "event": "heartbeat_ok",
+        "timestamp_utc": "2026-11-20T15:13:20Z"
+      }
+    ],
+    "camera_capture": {
+      "all_captures": {
+        "average_capture_seconds": 0.42259933153587964,
+        "average_render_seconds": 0.37465022170856116,
+        "capture_count": 31
+      },
+      "excluding_camera_initialization": {
+        "average_capture_seconds": 0.36787820256625614,
+        "average_render_seconds": 0.34372488257164757,
+        "capture_count": 30
+      },
+      "schema_version": "arx.render_timing.v1",
+      "scope": "wall time for all cameras per observation; rendering excludes physics and policy inference"
+    }
+  }
+]

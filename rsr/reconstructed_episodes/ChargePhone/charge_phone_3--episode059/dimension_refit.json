@@ -1,0 +1,40 @@
+{
+  "task": "ChargePhone",
+  "episode": "charge_phone_3--episode059",
+  "scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode059/scene_charger_v7_phone160_case50",
+  "source_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode059/scene_charger_v7_phone_pads",
+  "dimensions_mm": {
+    "phone": {
+      "body_length": 159.9999964237213
+    },
+    "spare_earphone": {
+      "body_width_without_loop": 50.00000074505806
+    }
+  },
+  "pose_refit": {
+    "three_view_checks": {
+      "front": {
+        "frame_index": 0,
+        "status": "occluded_or_no_reliable_contour"
+      },
+      "left": {
+        "frame_index": 0,
+        "status": "behind_view"
+      },
+      "right": {
+        "frame_index": 0,
+        "status": "cropped_or_outside"
+      }
+    },
+    "grasp_time_s": 5.29585649,
+    "release_time_s": 12.785638064,
+    "original_release_center_charger_mm": [
+      -52.384532418412455,
+      12.203968387616337,
+      103.03135379286287
+    ],
+    "decision": "retained existing grasp-aligned center",
+    "pose_updates": {}
+  },
+  "scene_sha256": "3977d69e5bd55f52e46e48b9558972ec42ce181810550d88f56707c85568aeca"
+}

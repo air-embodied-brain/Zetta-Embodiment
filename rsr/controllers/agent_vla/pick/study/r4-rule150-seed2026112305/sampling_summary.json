@@ -1,0 +1,33 @@
+{
+  "master_seed": 2026112305,
+  "source_distribution": {
+    "pick--episode003": 64,
+    "pick--episode000": 33,
+    "pick--episode029": 53
+  },
+  "heldout069_excluded": true,
+  "algorithm": "Validated Dirichlet(1,1,1) convex combinations of fitting tray-relative XY/yaw; selected source Z retained before physical settling",
+  "accepted_world_xyz_m": {
+    "x": [
+      2.7277355194091797,
+      2.889648199081421
+    ],
+    "y": [
+      1.0243335962295532,
+      1.1284326314926147
+    ],
+    "z": [
+      0.8215637803077698,
+      0.838563084602356
+    ]
+  },
+  "accepted_world_yaw_deg": [
+    215.58692828791462,
+    219.9667091682533
+  ],
+  "rejected_draws": 28,
+  "physical_steps": 45035,
+  "rule_requests": 948,
+  "executed_adjustments": 741,
+  "fresh_begins": 1098
+}

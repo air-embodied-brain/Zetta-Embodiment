@@ -1,0 +1,251 @@
+{
+  "scene": "/opt/zetta-rsr/reconstructed_episodes/ChargePhone/charge_phone_2--episode078",
+  "source_input": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode078/input",
+  "source_episode": "charge_phone_2/episode078",
+  "lerobot_episode_index": 68,
+  "task": "ChargePhone",
+  "annotations": {
+    "target": [
+      146,
+      109
+    ],
+    "target_axis": [
+      [
+        132,
+        96
+      ],
+      [
+        158,
+        123
+      ]
+    ],
+    "yaw": 0,
+    "dock": {
+      "front": [
+        161,
+        67
+      ],
+      "right": [
+        90,
+        97
+      ]
+    },
+    "fit_time_offset_s": 0.05,
+    "release_weight": 0.95
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          0.0,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          0.0,
+          false
+        ],
+        [
+          3.572561414,
+          true
+        ],
+        [
+          6.054701707,
+          false
+        ]
+      ]
+    }
+  },
+  "grasp_time_s": 3.572561414,
+  "release_time_s": 6.054701707,
+  "duration_s": 9.398904427,
+  "grasp_hand_world": [
+    [
+      0.043451527151128634,
+      0.9982490556868833,
+      0.04013461857900099,
+      2.2794234605903183
+    ],
+    [
+      0.21235102187043964,
+      0.030026365830147263,
+      -0.9767320312478829,
+      -0.9914587594615135
+    ],
+    [
+      -0.976226924592236,
+      0.05096312564277552,
+      -0.21067451560619244,
+      0.9670388753213744
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "release_hand_world": [
+    [
+      0.4902992747408331,
+      0.8445692338429445,
+      -0.2151962602708424,
+      2.2972474758418233
+    ],
+    [
+      0.8536559012931403,
+      -0.5151436497921337,
+      -0.07680248867215528,
+      -0.8914001366673207
+    ],
+    [
+      -0.1757220059526132,
+      -0.14604735302217023,
+      -0.9735460684010838,
+      0.9415361810156575
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "target_world": [
+    [
+      0.9160315979837055,
+      -0.4011061100200532,
+      0.0,
+      2.2829970072192625
+    ],
+    [
+      0.4011061100200532,
+      0.9160315979837055,
+      0.0,
+      -0.9762730193439387
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.8188458193778991
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "charger_world": [
+    [
+      0.9986295347545738,
+      0.05233595624294387,
+      -3.3881317890172014e-21,
+      2.4023952591222795
+    ],
+    [
+      -0.052335956242943835,
+      0.9986295347545742,
+      -2.710505431213761e-20,
+      -0.7680220784464247
+    ],
+    [
+      -1.0164395367051604e-20,
+      -8.131516293641283e-20,
+      1.0000000000000002,
+      0.8124458193778988
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "charger_visual_xy": [
+    2.389815330043587,
+    -0.7948020748073139
+  ],
+  "charger_release_xy": [
+    2.339942120669634,
+    -0.755047735503912
+  ],
+  "template": "/opt/zetta-rsr/reconstructed_episodes/ChargePhone/charge_phone_3--episode002",
+  "fit_candidates": 0,
+  "camera_serials": {
+    "front": "218622277430",
+    "left": "315122270885",
+    "right": "230422272728"
+  },
+  "replay": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode078/replay_production1",
+  "video": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/comparisons/production1/charge_phone_2--episode078-camera-v2.mp4",
+  "video_sha256": "0438c6a28ce338cc71367b26f84d0c57c135dcd2438569f7f70b56a56c9fd871",
+  "comparison_frames": 188,
+  "comparison_fps": 20,
+  "max_sync_error_s": 0.030458378999999702,
+  "camera_alignment": {
+    "front": {
+      "count": 218,
+      "end_s": 9.411119918,
+      "max_capture_error_s": 0.0033332850000000747
+    },
+    "left": {
+      "count": 216,
+      "end_s": 9.39738894,
+      "max_capture_error_s": 0.004326591
+    },
+    "right": {
+      "count": 218,
+      "end_s": 9.404474617,
+      "max_capture_error_s": 0.0033306973333333545
+    }
+  },
+  "physical_success": false,
+  "task_audit": {
+    "physics_gate": false,
+    "physics_reporting_error": "Physical replay acceptance gates failed; see physics.json",
+    "target": "phone",
+    "duration_s": 9.413333333333334,
+    "maximum_lift_m": 0.1587037444114684,
+    "final_charger_local_position_m": [
+      0.021067319317611855,
+      -0.005605183699028959,
+      0.0664342045784001
+    ],
+    "final_charger_local_orientation_euler_xyz_deg": [
+      52.79345043665033,
+      -0.336041878016418,
+      1.2780070887562132
+    ],
+    "final_collider_bottom_above_table_m": -0.00026071046913256346,
+    "last_second_drift_m": 9.098254161078329e-07,
+    "contact_pair_samples": {
+      "/PlacedRobot/Bodies/phone / /Supports/Table": 7450,
+      "/PlacedRobot/Bodies/right_link17 / /PlacedRobot/Bodies/phone": 3508,
+      "/PlacedRobot/Bodies/right_link18 / /PlacedRobot/Bodies/phone": 3697,
+      "/PlacedRobot/Bodies/phone / /PlacedRobot/Bodies/wireless_charger/inset_tray_contact": 3933,
+      "/PlacedRobot/Bodies/phone / /PlacedRobot/Bodies/wireless_charger/phone_pad_contact": 3891,
+      "/PlacedRobot/Bodies/phone / /PlacedRobot/Bodies/wireless_charger/earbud_pad_contact": 2873
+    },
+    "final_supported_on_charger": false
+  },
+  "preloaded_phone": null,
+  "charger_refit": {
+    "source_replay": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargePhone/charge_phone_2--episode078/replay_production1",
+    "release_local_mm": [
+      22.452301179645033,
+      -1.8335325721584896,
+      98.90228509903007
+    ],
+    "translation_local_mm": [
+      60.45230117964503,
+      -7.833532572158489
+    ]
+  }
+}

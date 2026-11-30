@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "Contact",
+      "hypotheses": [
+        "H01"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "On the last descending approach while the jaw is still open and the phone has no finger contact.",
+      "risk_criterion": "Absolute phone-long-axis offset over 25 mm.",
+      "action": "Shift the grasp toward the phone midpoint along the phone's long axis within one stock relative motion, preserve height and jaw, then resume VLA.",
+      "handback": "Fresh VLA inference from the final committed pose after bound arx.move_eef completes.",
+      "implementation": "rules_round_01.py"
+    },
+    {
+      "id": "R02",
+      "stage": "Release",
+      "hypotheses": [
+        "H02"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "Check the last aligned, held approach over the charger before the jaw opens.",
+      "risk_criterion": "Lower edge beyond charger Y (-27.0, 8.0) mm or more than 29 mm from phone-pad X center.",
+      "action": "Translate the phone toward the charger pad in the tray plane without changing jaw, orientation or height, then resume VLA.",
+      "handback": "Fresh VLA inference from the final committed pose after bound arx.move_eef completes.",
+      "implementation": "rules_round_01.py"
+    }
+  ]
+}

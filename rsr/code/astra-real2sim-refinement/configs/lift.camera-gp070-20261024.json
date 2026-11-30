@@ -1,0 +1,516 @@
+{
+  "schema_version": "lift_scene_calibration_gp070_20261024_v1",
+  "adopted_update": {
+    "source_archive": "LIFT_camera_calibration_GP070_20261024.zip",
+    "source_archive_sha256": "408fb7da7cff8024443932e1686017604bdb2ad6391ddbfb2dbfbe5b28a08edd",
+    "parameters_member": "LIFT_camera_calibration_GP070_20261024/camera_parameters.json",
+    "bundle_id": "lift_flange_v2_gp070_20261024",
+    "scope": "Replace replay camera RGB K/D and link-local camera extrinsics with GP070 calibration. Preserve robot joint conventions and gripper model from prior replay calibration.",
+    "depth": "GP070 bundle retains factory depth geometry; depth is unaligned and is not used by this RGB-only replay."
+  },
+  "conventions": {
+    "length": "metres",
+    "joint_angles": "radians",
+    "world": "native LIFT base_link; +Z up; table-facing direction -X at zero head angles",
+    "transform": "column vectors; p_parent = T_parent_from_optical_camera @ p_optical",
+    "optical_axes": "+X right, +Y down, +Z forward",
+    "mujoco_blender_camera_conversion": "T_parent_from_render_camera = T_parent_from_optical_camera @ diag(1,-1,-1,1)"
+  },
+  "robot": {
+    "source_archive": "/opt/external/ARX_Model/LIFT/lift_urdf.zip",
+    "source_urdf": "local_assets/lift/lift.urdf",
+    "normalized_urdf": "runs/pen-episode002-lift/artifacts/robot/urdf/acone.urdf",
+    "mesh_preparation": "Native STL scale 0.001 plus visual origin baked into link-local metre meshes; normalized visuals use identity origin and scale 1. Do not scale twice.",
+    "root": "base_link",
+    "placement": "Native whole-robot URDF placements; no independent arm-base overrides",
+    "arm_joint_order_native": [
+      "left_arm_joint1",
+      "left_arm_joint2",
+      "left_arm_joint3",
+      "left_arm_joint4",
+      "left_arm_joint5",
+      "left_arm_joint6",
+      "right_arm_joint1",
+      "right_arm_joint2",
+      "right_arm_joint3",
+      "right_arm_joint4",
+      "right_arm_joint5",
+      "right_arm_joint6"
+    ],
+    "arm_joint_order_normalized": [
+      "left_joint1",
+      "left_joint2",
+      "left_joint3",
+      "left_joint4",
+      "left_joint5",
+      "left_joint6",
+      "right_joint11",
+      "right_joint12",
+      "right_joint13",
+      "right_joint14",
+      "right_joint15",
+      "right_joint16"
+    ],
+    "head_joints": [
+      "joint_h_1",
+      "joint_h_2"
+    ],
+    "lift_joint": "joint_lift",
+    "body_conventions": {
+      "head_yaw": "SDK radians -> joint_h_1, direct",
+      "head_pitch": "SDK web-positive radians -> joint_h_2, direct replay convention",
+      "lift": "SDK height * 0.01 -> metres, provisional; dataset explicitly says NOT calibrated metres"
+    },
+    "gripper": {
+      "jaw_width_m": "clip(sdk_position,0,5) * 0.089 / 5",
+      "native_catch_qpos": "first catch = -width/2, second catch = +width/2 on both arms",
+      "maximum_total_opening_m": 0.089,
+      "maximum_per_catch_travel_m": 0.0445,
+      "open_state": "SDK position 5 (or a larger value after clipping) is the 8.9 cm total-opening state, with 4.45 cm travel per catch, and is expected for initially open grippers",
+      "native_limit_note": "Matches the source LIFT URDF limits: first catch [-0.0445, 0] m and second catch [0, 0.0445] m. Do not halve this total width again.",
+      "status": "User-corrected 2026-10-21: 8.9 cm total opening (4.45 cm per catch). The earlier conversion treated 4.4 cm total opening as though it were per-catch travel, producing an incorrect 2.2 cm per catch. This remains a linear approximation, not a hardware jaw calibration."
+    },
+    "fk": "Normalize URDF axes; retain native origins and fixed joints. Historical independent FK vs MuJoCo agreement establishes implementation consistency only, not physical SDK joint-direction correctness.",
+    "motion_conversion": {
+      "updated_utc": "2026-10-25",
+      "status": "User instructed 2026-10-25: both arms use identical signs; negate J1, J2, J5 and J6 with zero offsets. Supersedes unchanged left-arm mapping; left-arm physical validation remains pending.",
+      "input": "Raw recorded SDK arm angles in radians, native J1..J6 order; do not apply again to an already converted cache",
+      "equation": "q_sim[j](t) = sign[j] * q_sdk[j](t) + offset_rad[j]",
+      "left_signs": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "left_offset_rad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_signs": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "right_offset_rad_episode002": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "right_initial_sdk_j1_rad": 0.041008949279785156,
+      "right_j1": {
+        "normalized_joint": "right_joint11",
+        "formula": "q_sim_J1(t) = -q_sdk_J1(t)",
+        "meaning": "Direct angle negation, including initial angle; no episode anchoring offset",
+        "scope": "User-confirmed SDK-to-URDF direction convention; zero offsets"
+      },
+      "right_j2": {
+        "normalized_joint": "right_joint12",
+        "formula": "q_sim_J2(t) = -q_sdk_J2(t)",
+        "evidence": "Earlier SDK end-effector pose comparison favors this sign inversion"
+      },
+      "right_j6": {
+        "normalized_joint": "right_joint16",
+        "formula": "q_sim_J6(t) = -q_sdk_J6(t)",
+        "initial_sdk_rad": -0.3496227264404297,
+        "initial_sim_rad": 0.3496227264404297,
+        "initial_sim_deg": 20.031906646893557,
+        "meaning": "Negate full trajectory, no leveling offset"
+      },
+      "initial_frame": "t=0 denotes first recorded state, not zero joint angles or horizontal grippers; URDF geometry is posed with recorded angles after conversion",
+      "rejected_trial": "Constant +19.46115365 degree J6 leveling offset was explicitly reverted; do not combine with J6 sign inversion; earlier J1 initial-angle-preserving offset 0.08201789855957031 rad is superseded by direct J1 negation",
+      "integration_rules": [
+        "Apply order, units, signs and zero offsets exactly once before FK; preserve raw source states",
+        "qvel_sim = sign * qvel_sdk; qacc_sim = sign * qacc_sdk; no position offsets on derivatives",
+        "Transform both attached wrist cameras through corrected link FK; retain local extrinsics unless separately calibrated",
+        "User instructed identical left/right signs on 2026-10-25; apply left_signs and right_signs exactly once to raw SDK trajectories, never reuse old converted caches",
+        "SDK end-effector pose conventions are separate from joint conversion; verify quaternion order, handedness, frame and TCP interpretation independently",
+        "Use direct negation on raw SDK J1/J2/J5/J6 with zero offsets; do not retain the former J1 episode anchor"
+      ],
+      "validation_limits": {
+        "diagnostics": "Prior trials were diagnostic kinematic renders; the new run regenerates object dynamics and the full delivery",
+        "j1_only_original_residuals": {
+          "position_distance_rms_m": 0.0010896633666553164,
+          "relative_rotation_angle_rms_rad": 4.260905360085501e-06
+        },
+        "j1_only_reversed_residuals": {
+          "position_distance_rms_m": 0.002948726051793077,
+          "relative_rotation_angle_rms_rad": 0.11455430156642578
+        },
+        "comparison_scope": "Historical residuals apply to earlier J2-only / anchored J1+J2 trials, not the confirmed J1/J2/J5/J6 convention",
+        "interpretation": "Visual motion favors reversal but SDK orientation-angle agreement degrades in J1-only test. Cause unresolved; do not claim SDK pose convention error proven. Pairwise rotation-angle agreement is weaker than full orientation agreement; position-distance comparison can depend on TCP offset."
+      },
+      "right_j5": {
+        "normalized_joint": "right_joint15",
+        "formula": "q_sim_J5(t) = -q_sdk_J5(t)",
+        "evidence": "User confirmed along with J1/J2/J6"
+      },
+      "historical_evidence": {
+        "latest_directory": "runs/pen-episode002-lift/artifacts/diagnosis_j1_j6_reversed",
+        "videos": [
+          "side_front.mp4",
+          "right_wrist.mp4"
+        ],
+        "reproduce": ".venv/bin/python runs/pen-episode002-lift/artifacts/scripts/render_j1_j6_trial.py",
+        "render": "968 frames/view, 30 fps; side_front 960x720, right_wrist 640x480; nearest-cache sampling",
+        "original_j2_check": "runs/pen-episode002-lift/artifacts/right_arm_mapping_check.json",
+        "j1_only_comparison": "runs/pen-episode002-lift/artifacts/external_diagnosis_base_reversed/sdk_invariant_comparison.json"
+      },
+      "evidence": {
+        "run_directory": "runs/pen-episode002-lift-j1j2j5j6",
+        "status": "full pipeline rerun requested; see run verification for completion",
+        "reproduce": "bash runs/pen-episode002-lift-j1j2j5j6/artifacts/scripts/run_lift.sh"
+      }
+    },
+    "isaacsim_arm_control": {
+      "stiffness_scale": 1.0,
+      "damping_scale": 1.0,
+      "effort_scale": 1.0,
+      "response_speed": 1.0,
+      "direct_targets": false
+    },
+    "isaacsim_physics": {
+      "schema_version": "arx.lift.physics.v1",
+      "angular_drive": {
+        "stiffness_per_degree": 800.0,
+        "damping_per_degree_s": 70.0,
+        "max_effort_Nm": 2000.0
+      },
+      "finger_drive": {
+        "stiffness_N_m": 2500.0,
+        "damping_N_s_m": 70.0,
+        "max_effort_N": 2000.0
+      },
+      "lift_drive": {
+        "stiffness_N_m": 800.0,
+        "damping_N_s_m": 70.0,
+        "max_effort_N": 2000.0,
+        "support_effort_N": 436.15590230083495,
+        "lifted_mass_kg": 44.46033751964569
+      },
+      "rigid_body": {
+        "linear_damping": 0.15,
+        "angular_damping": 0.15,
+        "max_depenetration_velocity_m_s": 3.0,
+        "solver_position_iterations": 16,
+        "solver_velocity_iterations": 4
+      },
+      "articulation": {
+        "self_collision": false,
+        "solver_position_iterations": 16,
+        "solver_velocity_iterations": 4
+      },
+      "contact": {
+        "offset_m": 0.001,
+        "rest_offset_m": 0.0
+      },
+      "robot_material": {
+        "static_friction": 0.7,
+        "dynamic_friction": 0.7,
+        "restitution": 0.0
+      }
+    }
+  },
+  "cameras": {
+    "front": {
+      "parent_link_native": "h_link2_1",
+      "parent_link_normalized": "h_link2_1",
+      "T_parent_from_optical_camera": [
+        [
+          -0.010387188699243155,
+          0.02678682799119514,
+          0.9995872008772224,
+          0.06447828213099922
+        ],
+        [
+          0.9997974388565258,
+          0.017512085569785896,
+          0.009920086437487319,
+          -0.03625165490778814
+        ],
+        [
+          -0.01723912894716839,
+          0.9994877651604668,
+          -0.02696330335840358,
+          -0.07716761842856337
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            393.30886397721497,
+            0.0,
+            318.84643164952917
+          ],
+          [
+            0.0,
+            393.29278177361414,
+            239.35213767495924
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "opencv_forward_brown",
+        "distortion_coefficients": [
+          -0.048576064722130045,
+          0.03646676073712421,
+          -0.000794972398988201,
+          -0.0001382016158166025,
+          0.0
+        ]
+      },
+      "status": "GP070 2026-10-24 per-camera RGB and camera-to-link calibration",
+      "attachment": "Rigid head-link mount; base-axis specification applies at zero head yaw/pitch, then follows native head FK",
+      "serial": "218622277430",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "ray_mapping": "OpenCV forward Brown raw RGB to native pinhole renderer via initUndistortRectifyMap"
+      }
+    },
+    "left": {
+      "parent_link_native": "left_arm_link6",
+      "parent_link_normalized": "left_link6",
+      "T_parent_from_optical_camera": [
+        [
+          0.01027070354537199,
+          -0.4995930571087956,
+          0.8661993361446134,
+          0.0935165263149289
+        ],
+        [
+          0.9998440591256462,
+          0.01757568765677553,
+          -0.0017183231775108054,
+          -0.0011180689692928403
+        ],
+        [
+          -0.014365586651231665,
+          0.8660819086507214,
+          0.4996956648081796,
+          -0.06542842520227508
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            391.75291015095706,
+            0.0,
+            325.1136214296768
+          ],
+          [
+            0.0,
+            391.74567166601065,
+            239.53491577921477
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "opencv_forward_brown",
+        "distortion_coefficients": [
+          -0.043578658633376934,
+          0.0383417002297415,
+          0.0005474216964517567,
+          0.0010015855594763528,
+          0.0
+        ]
+      },
+      "status": "GP070 2026-10-24 per-camera RGB and camera-to-link calibration",
+      "serial": "315122270885",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "ray_mapping": "OpenCV forward Brown raw RGB to native pinhole renderer via initUndistortRectifyMap"
+      }
+    },
+    "right": {
+      "parent_link_native": "right_arm_link6",
+      "parent_link_normalized": "right_link16",
+      "T_parent_from_optical_camera": [
+        [
+          0.03436232814107232,
+          -0.49771824223221833,
+          0.8666578227616695,
+          0.08156395524307736
+        ],
+        [
+          0.9989794909836025,
+          0.04253920901189999,
+          -0.01517867882171764,
+          -0.011437829950151399
+        ],
+        [
+          -0.029312232921682835,
+          0.8662949653818182,
+          0.4986720625373202,
+          -0.06900243093851345
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "intrinsics": {
+        "width": 640,
+        "height": 480,
+        "K": [
+          [
+            391.4958442317569,
+            0.0,
+            321.42377083161335
+          ],
+          [
+            0.0,
+            391.5822744695631,
+            238.19510369267533
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion_model": "opencv_forward_brown",
+        "distortion_coefficients": [
+          -0.047806885815283966,
+          0.03494812098429063,
+          -0.001535996290122438,
+          0.0006182610666809631,
+          0.0
+        ]
+      },
+      "status": "GP070 2026-10-24 per-camera RGB and camera-to-link calibration",
+      "serial": "230422272728",
+      "recorded_rgb_geometry": {
+        "recorded_size": [
+          640,
+          480
+        ],
+        "ray_mapping": "OpenCV forward Brown raw RGB to native pinhole renderer via initUndistortRectifyMap"
+      }
+    }
+  },
+  "wrist_mount_provenance": {
+    "source": "LIFT_camera_calibration_GP070_20261024/camera_parameters.json",
+    "target_frames": [
+      "left_r5_link6",
+      "right_r5_link6"
+    ],
+    "native_parent_frames": [
+      "left_arm_link6",
+      "right_arm_link6"
+    ],
+    "basis_conversion": "The GP070-to-legacy replay parent convention uses head T_parent_from_optical_camera = diag(-1,1,-1,1) @ T_GP070 and wrist T_parent_from_optical_camera = diag(1,-1,-1,1) @ T_GP070. Both flips are on the parent/link side; the renderer separately postmultiplies the optical-to-renderer conversion.",
+    "notes": "Head and wrist parent-side basis flips reproduce the adopted legacy replay camera conventions while preserving GP070 optical intrinsics. Matrices use row-major A_from_B convention."
+  },
+  "validation": {
+    "status": "legacy_parent_frame_flips_applied",
+    "checks": "Applied head left-multiplication by diag(-1,1,-1) and wrist left-multiplication by diag(1,-1,-1) to convert the GP070 extrinsics to the prior replay parent-frame conventions. OpenCV optical-to-renderer conversion remains applied by the replay renderer."
+  },
+  "camera_variant": {
+    "version": 2,
+    "status": "gp070_20261024",
+    "description": "Per-camera GP070 effective raw-RGB OpenCV intrinsics and recalibrated camera-to-link extrinsics",
+    "intrinsics_source": "LIFT_camera_calibration_GP070_20261024/camera_parameters.json",
+    "extrinsics_source": "LIFT_camera_calibration_GP070_20261024/camera_parameters.json",
+    "validation_scope": "Uses documented independent RGB reprojection and hand-eye validation. Does not imply surveyed absolute accuracy.",
+    "parent_calibration": "lift_camera_baseline_v1.json"
+  },
+  "shared_rgb_intrinsics": {
+    "width": 640,
+    "height": 480,
+    "K": [
+      [
+        434.273681640625,
+        0.0,
+        319.66424560546875
+      ],
+      [
+        0.0,
+        433.6851806640625,
+        240.3541717529297
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion_model": "inverse_brown_conrady",
+    "distortion_coefficients": [
+      -0.0547342374920845,
+      0.06146132946014404,
+      -0.00036403583362698555,
+      5.318536750564817e-06,
+      -0.020353103056550026
+    ]
+  },
+  "shared_reference_rgb_intrinsics": {
+    "width": 640,
+    "height": 360,
+    "K": [
+      [
+        325.70526123046875,
+        0.0,
+        319.7481994628906
+      ],
+      [
+        0.0,
+        325.2638854980469,
+        180.265625
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion_model": "inverse_brown_conrady",
+    "distortion_coefficients": [
+      -0.0547342374920845,
+      0.06146132946014404,
+      -0.00036403583362698555,
+      5.318536750564817e-06,
+      -0.020353103056550026
+    ]
+  }
+}

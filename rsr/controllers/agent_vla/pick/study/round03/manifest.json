@@ -1,0 +1,310 @@
+{
+  "round": 3,
+  "layouts": [
+    {
+      "id": "layout00",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout00/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.055076732797857,
+        0.6030121223267625,
+        0.3419111448753806
+      ],
+      "pose": {
+        "position": [
+          2.831443550007564,
+          1.016429635433823,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.31692415750996866,
+          0,
+          0,
+          0.9484508834866445
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout01",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout01/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.48062660912744243,
+        0.4108859036546324,
+        0.10848748721792513
+      ],
+      "pose": {
+        "position": [
+          2.735714980796598,
+          1.098282770540712,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.32486387531363997,
+          0,
+          0,
+          0.9457607850382694
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout02",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout02/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.5563235140861164,
+        0.12829721141326003,
+        0.3153792745006238
+      ],
+      "pose": {
+        "position": [
+          2.7448146019818744,
+          1.102985696237554,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.33650035902438935,
+          0,
+          0,
+          0.9416833376334409
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout03",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout03/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.3967564560638819,
+        0.07414454908627338,
+        0.5290989948498447
+      ],
+      "pose": {
+        "position": [
+          2.7585638437582682,
+          1.0903082778151292,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.33872447938521133,
+          0,
+          0,
+          0.9408856078531638
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout04",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout04/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.12449875092758368,
+        0.1655600855398823,
+        0.709941163532534
+      ],
+      "pose": {
+        "position": [
+          2.8780826308647964,
+          1.0452505697740748,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.334968832354067,
+          0,
+          0,
+          0.9422292085004332
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout05",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout05/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.35441168452732436,
+        0.48716276658883856,
+        0.15842554888383717
+      ],
+      "pose": {
+        "position": [
+          2.84592863503709,
+          1.064552817128522,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.32171439515274236,
+          0,
+          0,
+          0.9468367588721432
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout06",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout06/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.1365014752209368,
+        0.2866453683402387,
+        0.5768531564388245
+      ],
+      "pose": {
+        "position": [
+          2.841859849615873,
+          1.0214357059345929,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.32998606112048307,
+          0,
+          0,
+          0.9439858046952766
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout07",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout07/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.2048768174548274,
+        0.6886922265382359,
+        0.10643095600693663
+      ],
+      "pose": {
+        "position": [
+          2.846029184870642,
+          1.053745379997384,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.31337616760289466,
+          0,
+          0,
+          0.9496290736800987
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout08",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout08/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.04214085308289927,
+        0.02055970967087398,
+        0.9372994372462268
+      ],
+      "pose": {
+        "position": [
+          2.785736435688982,
+          1.0624184160787264,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3409234170754632,
+          0,
+          0,
+          0.9400910720188709
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout09",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout09/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.12494120654991714,
+        0.023733594635256667,
+        0.8513251988148263
+      ],
+      "pose": {
+        "position": [
+          2.8559802955507125,
+          1.0194157784994593,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3407932235490196,
+          0,
+          0,
+          0.9401382764163301
+        ]
+      },
+      "accepted": false
+    }
+  ],
+  "sampling": "Convex combinations of fitting tray-relative XY/yaw, transformed into sampled source tray; source Z unchanged; matching USD/config transforms;069 excluded",
+  "hypotheses": "knowledge/after-round-02",
+  "code": "study/rules_v03.py",
+  "frozen_sha256": {
+    "prefix_audit.json": "8c35a54e4d342a89d9f640d704c1f678f8f939f25755cf1593961c5fd2a6f530",
+    "rules_v03.py": "eb27c1c28b5a53c9a01a4537124d39ddaca7c6014e6abd65f84b387590968a01",
+    "profile.json": "6d81f8826201d284819131726a970f4be328d44f3455b2f31f10666b11181bac",
+    "rules.yaml": "271e8411490dd169c2d8a04150db4de831be828393b0be164eb0b6c39dec6bfa",
+    "launch.py": "958c172016065b4c5a72b391832f219fe16cb4c22e7eea5aaa9e7c55e2c02a11",
+    "sitecustomize.py": "d8e09bc8dd7931e78a1bd73c4c8d0d6e94d539ce4e7a01c26b1d8c1c1796ef2d",
+    "hypotheses.yaml": "a9ffd8912630a00a99a2c2fddc29d9d579f3dc600a09d96d3f7b87e4082164e3",
+    "prepare_round_v2.py": "e3d0ba08c81e1aa7a6318235b92f6a2eddd6b767a2f3b357fba36caae46c0350"
+  },
+  "max_tool_attempts_both_arms": 361,
+  "merged_replay": false,
+  "reset_replacements": {
+    "layout00": {
+      "id": "layout00",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/resampled01/layout00/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.05425655925426383,
+        0.40654077180605025,
+        0.5392026689396859
+      ],
+      "pose": {
+        "position": [
+          2.870715310421925,
+          1.0407961829659294,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3250431782878999,
+          0,
+          0,
+          0.9456991764025707
+        ]
+      },
+      "accepted": false
+    },
+    "layout09": {
+      "id": "layout09",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/resampled02/layout09/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.5603395048619261,
+        0.1696628444430134,
+        0.26999765069506043
+      ],
+      "pose": {
+        "position": [
+          2.8185566868571343,
+          1.053999874848566,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3348001522917168,
+          0,
+          0,
+          0.9422891583932415
+        ]
+      },
+      "accepted": false
+    }
+  }
+}

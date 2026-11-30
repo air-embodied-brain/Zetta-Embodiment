@@ -1,0 +1,87 @@
+{
+  "policy_identity": {
+    "model": "pi05-lift-rtc-v14-replay7-1800",
+    "norm_stats_sha256": "e255d7e22fef1bc49a9999be79ae2f382a312bd0bb15d7ce3a92f85ec4e9befc",
+    "params_metadata_sha256": "2912d15ba42fe0d742b5ac46e88804dacce69644369b4cf9b7405cf7d8fe7247",
+    "rtc_enabled": true,
+    "rtc_training_max_delay": 10,
+    "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+  },
+  "completed_pairs": 100,
+  "valid_completed_episodes": 200,
+  "scores": {
+    "pure": {
+      "completed": 100,
+      "stage1_successes": 71,
+      "final_successes": 71,
+      "physical_steps": 21587
+    },
+    "rule": {
+      "completed": 100,
+      "stage1_successes": 48,
+      "final_successes": 48,
+      "physical_steps": 30591
+    }
+  },
+  "paired_outcomes": {
+    "both_success": 38,
+    "pure_only": 33,
+    "both_fail": 19,
+    "rule_only": 10
+  },
+  "native_interventions": {
+    "rule_tool_requests": 595,
+    "rule_physically_started_adjustments": 466,
+    "rule_motion_steps": 12900,
+    "rule_executed_status_completed": 466,
+    "rule_rejected_before_motion": 129
+  },
+  "unscored_infrastructure_attempts": [
+    {
+      "id": "layout014",
+      "arm": "rule",
+      "attempt": 0,
+      "status": "execution_uncertain",
+      "output": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-layout014-rule-a00/layout014"
+    },
+    {
+      "id": "layout058",
+      "arm": "rule",
+      "attempt": 0,
+      "status": "execution_uncertain",
+      "output": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-layout058-rule-a00/layout058"
+    },
+    {
+      "id": "layout059",
+      "arm": "rule",
+      "attempt": 0,
+      "status": "execution_uncertain",
+      "output": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-layout059-rule-a00/layout059"
+    }
+  ],
+  "verified_videos": 1000,
+  "verified_journal_archives": 200,
+  "accepted_manifest_sha256": "f6aca705167b2c4c89b4032394cf6a9c99ca37c11298a766febedad542ea38ce",
+  "frozen_R4_rule_sha256": "7d96f902df1e15168f4969d091e4c5f019aa5bc8cd6e98f6e87f9b0c40f2264a",
+  "accepted_randomization_ranges": {
+    "world_x_m": [
+      2.7253129482269287,
+      2.889444589614868
+    ],
+    "world_y_m": [
+      1.0232905149459839,
+      1.1201695203781128
+    ],
+    "world_yaw_deg": [
+      215.72871391041832,
+      219.95351665833
+    ]
+  },
+  "source_scenes": [
+    "pick--episode000",
+    "pick--episode003",
+    "pick--episode029"
+  ],
+  "heldout069_excluded": true,
+  "free_bytes_at_verification": 1659736064
+}

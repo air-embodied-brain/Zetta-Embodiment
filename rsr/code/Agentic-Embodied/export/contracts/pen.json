@@ -1,0 +1,18 @@
+{
+  "schema_version": "arx.scene_parameterization.v1",
+  "task_relevant_objects": ["pen", "pen_rack"],
+  "objects": {
+    "pen": {
+      "prim_paths": ["/PlacedRobot/Bodies/pen"],
+      "translate_axes": ["x", "y"],
+      "rotate_axes": ["z"],
+      "attached_objects": []
+    },
+    "pen_rack": {
+      "prim_paths": ["/PlacedRobot/Bodies/pen_rack"],
+      "translate_axes": ["x", "y"],
+      "rotate_axes": ["z"],
+      "attached_objects": []
+    }
+  }
+}

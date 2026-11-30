@@ -1,0 +1,20 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "stage": "Contact",
+      "failure_stage": "Release",
+      "risk": "VLA can enter closure with the jaw midpoint laterally or longitudinally displaced in the phone frame, causing an edge-biased or one-sided contact, resulting in an uncaptured or unstable grasp for Release.",
+      "evidence": "R1 L04, L09 and L10 failed to lift with lateral closure offsets -26, +16 and -41 mm. L01 failed with -52 mm longitudinal offset. L03/L05 show that large offset on one axis can still succeed.",
+      "latest_review": null
+    },
+    {
+      "id": "H02",
+      "stage": "Release",
+      "failure_stage": "Release",
+      "risk": "VLA can approach release with the phone's bottom edge off the charge pad's seating corridor, causing the edge to miss the retaining tray, resulting in an unretained phone.",
+      "evidence": "R1 L08 moved lower edge Y -34.1 to -23.9 mm before opening and retained the phone; pure L08 landed forward of the tray. L02 had less than 1.2 mm physical hand motion despite a completed receipt.",
+      "latest_review": null
+    }
+  ]
+}

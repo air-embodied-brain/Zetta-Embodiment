@@ -1,0 +1,14 @@
+{
+  "host": "127.0.0.1",
+  "port": 0,
+  "contract": "zeva-v14-1800-model.json",
+  "inference_seed": 42,
+  "service": {
+    "checkpoint": "/opt/external/pi05-v14-replay-finetune/runs/rtc_v14_replay7/policies/1800",
+    "python": "/opt/zetta-rsr/code/Agentic-Embodied/.pi05-venv/bin/python",
+    "server_script": "/opt/zetta-rsr/code/Agentic-Embodied/runs/pi05_multitask_v14_replay7_step1800/serve_v14.py",
+    "openpi_source": "/opt/external/pi05-lift-rtc-v14-taskanchor-speed020-45000/code/openpi",
+    "tokenizer": "/home/user/.cache/openpi/big_vision/paligemma_tokenizer.model",
+    "startup_timeout_s": 600
+  }
+}

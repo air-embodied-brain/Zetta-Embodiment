@@ -1,0 +1,41 @@
+{
+  "candidate": {
+    "id": "layout090",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout090/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.41512167704926795,
+      0.46807700948537323,
+      0.11680131346535877
+    ],
+    "pose": {
+      "position": [
+        2.8134498286643717,
+        1.0439412408509723,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.32250278383423553,
+        0,
+        0,
+        0.9465685154383534
+      ]
+    },
+    "accepted": false
+  },
+  "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout090",
+  "drift_m": 0.5210847007954585,
+  "settled_pose": {
+    "position_m": [
+      2.6457040309906006,
+      0.920694887638092,
+      0.08651940524578094
+    ],
+    "quaternion_wxyz": [
+      -0.19726880256701934,
+      0.10054093443923753,
+      0.24609643997071598,
+      0.9436170209728092
+    ]
+  }
+}

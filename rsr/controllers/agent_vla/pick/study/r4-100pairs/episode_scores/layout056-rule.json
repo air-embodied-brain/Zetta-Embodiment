@@ -1,0 +1,64 @@
+{
+  "status": "completed",
+  "stage1_success": false,
+  "task_success": false,
+  "stage_progress": 0,
+  "total_stages": 1,
+  "final_evaluation": {
+    "criteria": {
+      "completed_stages": 0,
+      "objects": {
+        "eraser": {
+          "height_m": 0.8338955044746399,
+          "lift_m": -2.409597532615493e-07,
+          "lifted": false,
+          "max_lift_m": 1.704865312257553e-07
+        }
+      },
+      "total_stages": 1
+    },
+    "failure": false,
+    "finger_contacts": [
+      true,
+      false
+    ],
+    "hold_steps": 0,
+    "lift": -2.409597532615493e-07,
+    "progress": 0.0,
+    "reason": null,
+    "success": false,
+    "target_height": 0.8338955044746399
+  },
+  "max_lift_m": 1.704865312257553e-07,
+  "physical_steps": 360,
+  "requests": 4,
+  "executed_adjustments": 4,
+  "rejected_before_motion": 0,
+  "fresh_begins": 5,
+  "reset_drift_first6_m": 5.960464477539063e-08,
+  "initial_geometry": {
+    "position_m": [
+      2.847167491912842,
+      1.0845316648483276,
+      0.8314642310142517
+    ],
+    "quaternion_wxyz": [
+      -0.33830982328951825,
+      -1.0926668532993807e-08,
+      -4.475598580239697e-08,
+      0.941034783345341
+    ]
+  },
+  "videos_sha256": {
+    "front_rgb.mp4": "f5e899cfa813d2d9b5fe26555d06aa9c43694bc574efc17503c2cd38311f7f2d",
+    "left_rgb.mp4": "fbb479d7f29bd9a937cf99dae9023cf930168624266992470665ea36df58e6a0",
+    "right_rgb.mp4": "6150ed1d32d3f1434ed73a093789b84c5724197738e364bc5112f1d379e29873",
+    "three_view.mp4": "7250cff6769addbee8cef90d4a6371dfed45b2402841bc0a687e823dedafec09",
+    "external_side_front.mp4": "5cbfdd3d1104082c8037c111271fc6b60275edf50ed65f0f8dab5f2cf9f96f2f"
+  },
+  "journal_sha256": "5ad484dab2b951bcba23e55a7d482f39e29e20e1d5d6b75b6b94723777929687",
+  "output": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-layout056-rule-a00/layout056",
+  "id": "layout056",
+  "arm": "rule",
+  "attempt": 0
+}

@@ -1,0 +1,110 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.13817867853094112,
+      0.9904073163566914,
+      2.2507337693370534e-05,
+      2.1513278407590084
+    ],
+    [
+      -0.9904072963312477,
+      -0.13817868026470714,
+      0.0001992338641965528,
+      -1.5085931887822606
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "placement": "opposite/chair side; yaw +180 degrees relative to close-computer",
+  "table_surface_z_m": 0.8124458193778992,
+  "source_episode": "/opt/external/robo_data/archives/ChargePhone/charge_phone_3--episode002",
+  "object_fit": {
+    "phone": [
+      2.311,
+      -1.007,
+      -7.0
+    ],
+    "charger": [
+      2.356,
+      -0.823,
+      -5.0
+    ]
+  },
+  "lift_change": {
+    "delta_m": 0.28,
+    "source_position_m": 0.16743534088134765,
+    "reset_position_m": 0.4474353408813477,
+    "already_applied": true
+  },
+  "room_source": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickuppens-room-v2/artifacts/scene.usd",
+  "chair_side": true,
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 8.852089473,
+    "last_grasp_dispatch_s": 8.852089473,
+    "release_dispatch_s": 16.378377998,
+    "target_xy_adjustment_mm": [
+      -2.3159645213955367,
+      0.42813255646006787
+    ],
+    "estimated_release_before_charger_mm": [
+      -33.572544706916844,
+      7.845990103347189,
+      100.40312286819308
+    ],
+    "estimated_release_after_charger_mm": [
+      -35.885523950532686,
+      7.800292509773432,
+      100.84474249955777
+    ],
+    "stock_grasp_point_above_table_mm": 18.482284356719504,
+    "right_hand_origin_above_table_before_mm": 202.76873058085366,
+    "right_hand_origin_above_table_after_mm": 192.76873078185707
+  },
+  "lift28_verification": {
+    "right_hand_origin_above_table_before_mm": 192.76873078185707,
+    "right_hand_origin_above_table_after_mm": 182.7687309828606,
+    "object_placement_change": null
+  },
+  "placement_pass": {
+    "label": "dock1",
+    "evidence": {
+      "release_charger_local_mm": [
+        -31.870026827953417,
+        -2.4108576297518756,
+        94.26122903823872
+      ],
+      "release_angle_deg": [
+        62.138061281666765,
+        7.678063812118004,
+        2.3130465658694024
+      ],
+      "reason": "existing bilateral grasp, deeper tray under measured release"
+    },
+    "phone_or_case_shift_world_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "charger_shift_world_mm": [
+      4.93129927557856,
+      -12.47727083358685,
+      0.0
+    ],
+    "charger_shift_local_mm": [
+      5.999999999999987,
+      -12.000000000000004,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+# Final selected no-motion VLA
+
+|Layout|Pre-stage Contact state|Check/intervention|Handback state|Contact interaction|Contact result|Final|
+|---|---|---|---|---|---|---|
+|pick--episode000|At obs-101, gripper-object world XYZ offset is -54.0/-41.7/26.4 mm before intended closure or touch.|0 requests, 0 physically executed, 0 rejected before motion; VLA continued unchanged.|VLA continued unchanged.|Closure onset 102, first finger touch 105; VLA owned grasp.|Max lift 53.7 mm; sustained criterion met.|Success (environment_ended)|
+|pick--episode003|At obs-77, gripper-object world XYZ offset is -66.8/-39.6/82.9 mm before intended closure or touch.|0 requests, 0 physically executed, 0 rejected before motion; VLA continued unchanged.|VLA continued unchanged.|Closure onset 99, first finger touch 78; VLA owned grasp.|Max lift 49.4 mm; sustained criterion met.|Success (environment_ended)|
+|pick--episode029|At obs-68, gripper-object world XYZ offset is -54.9/-44.3/187.8 mm before intended closure or touch.|0 requests, 0 physically executed, 0 rejected before motion; VLA continued unchanged.|VLA continued unchanged.|Closure onset 69, first finger touch 83; VLA owned grasp.|Max lift 45.8 mm; sustained criterion met.|Success (environment_ended)|
+|pick--episode069|At obs-64, gripper-object world XYZ offset is -57.4/-90.1/298.2 mm before intended closure or touch.|0 requests, 0 physically executed, 0 rejected before motion; VLA continued unchanged.|VLA continued unchanged.|Closure onset 65, first finger touch 99; VLA owned grasp.|Max lift 51.4 mm; sustained criterion met.|Success (environment_ended)|

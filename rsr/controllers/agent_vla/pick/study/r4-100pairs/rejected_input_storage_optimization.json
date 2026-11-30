@@ -1,0 +1,282 @@
+[
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout030/trial.json",
+    "original_scene_sha256": "32a004f3f2567f9196a57807a59c4f94c5a64a7d5edbbdcfc5cd07509de09e26",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout030/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "bc5a66515de9e23d5ae1b3652ccf9e3dbd33b91b93eb7c9fbebddb65bc54cc44",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689383
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout034/trial.json",
+    "original_scene_sha256": "2ad26052b660081d879b767eafc768319367d3af92acb8fa595d9760c611a652",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout034/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "1729e934becf0989bdfde2f702c8f8ed048525f069ddc98ede7c9f8a51ec211c",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689384
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout042/trial.json",
+    "original_scene_sha256": "d0c02a55c3111148e7a2450f597e945e7c9cf8dea0d301ce74229131e1d12761",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout042/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "f68c3783bab8ca7f0788fd3e6976a2583957b478c0a5ff7282056f2d25d3c2bd",
+    "source_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25688388
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout043/trial.json",
+    "original_scene_sha256": "66e1a38a3fb37dcc3430250941d8609554d16dd278719ee69220f9548bb72216",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout043/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "1674ccb0fe8ce86ca61fc0e48ba49f73d4acf7c822f0391a96647c1b3e6eb494",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689388
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout051/trial.json",
+    "original_scene_sha256": "71450ec70959166983b0d36056c02630d7574b9aaa062266318cc04c19d5f8cc",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout051/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "fac88ffd9a21ff39de42fc7f5bb137f27e5d06e1cd8967ed5fa2143a3c2b694f",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689385
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout057/trial.json",
+    "original_scene_sha256": "fa931ebfc345a898a8c4071aaa7e0bf6393395e6639d5c49f7f3e50f7dd0765d",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout057/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "ade27d6a91470b37d50734d8b2cd64df64f3682a732d008dddd4f88e93cf6a88",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689387
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout058/trial.json",
+    "original_scene_sha256": "aa501f65820021b30c2fb05a11bd0d8c2eb193900befa804547529cff73d6c1a",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout058/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "a78ef5e125961e496a3ac2cdf95b7c6c64b024771cf012706f0f5f2b10cbf38f",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689384
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout062/trial.json",
+    "original_scene_sha256": "3a85dcc82110297f19569bda4191b7fc18de083fec19e10ed7a8119199f3f34c",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout062/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "7937a0b2fd2b09e3181f85088387e5ecc0bc71e09d501675fe7e13f939434691",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689384
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout069/trial.json",
+    "original_scene_sha256": "3f24cca996c9637649f2239b98c0ef9b9180d6046bcfabc561f2416900e3bf0d",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout069/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "425c984b77ae9fb750e37ccd85b39c764d74d42f09d7bf22a07c153243c48b51",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689386
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout071/trial.json",
+    "original_scene_sha256": "630199f5388840534ebe538216948119bc303b4a0a6e4e9f0dbcf7752266f762",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout071/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "cca303a3cec3fff2e3a072087665e27444f10f8f4bf061ffa360798f8407041a",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689383
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout090/trial.json",
+    "original_scene_sha256": "1ba03341cb7f0de9738ca2270dc285efd88f65261a4867d0dc3be87a97079705",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout090/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "0edafe9bfc8d85695ec473d36ce99a27e1fbc48b3611419fb0cdea2c23ee7614",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689385
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout093/trial.json",
+    "original_scene_sha256": "ee09e58a66d3cf91c43557031ccfeb715679e530895b1b4c49996919653384a6",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout093/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "083afbce3a892435166972b8f894f089cf518dfe654305486953ee54753ce0bc",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689387
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout094/trial.json",
+    "original_scene_sha256": "768e390b85124a15342f7de0812fa6b1706ab16b6a4590d138d986018d83b2d3",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout094/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "31f32f49bdb7c9723359cc4d7c57f6332fd5b4287b48401e5886be01ea0feede",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689385
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout096/trial.json",
+    "original_scene_sha256": "96036e3fc07b16a1f8d97580d4249764fe5cf5631dc5d4c96f0651962789eb06",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout096/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "3707ea0695ea34e805ead30b30957cc505a23ad1ae7d9107da83378938311428",
+    "source_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25688387
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout098/trial.json",
+    "original_scene_sha256": "8eec8148241b2b7b53a568eb71fe848725369610d6ecdec8b30050c674f449ff",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout098/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "6311dd3d5b145b0b8860bca8a09c0f0a042e039c9923ffe6cc351dd98d1a8eb4",
+    "source_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25688385
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout099/trial.json",
+    "original_scene_sha256": "27f3b140963ace2e1819976b3c18f6d4e82c1cc2ff222b0f233b8cc035207679",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout099/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "0cbf46db1dadf8803ceb31a7c3836677c2129c12c4fb065a4727116e107e6ae3",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689385
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout009-batch0/layout009/trial.json",
+    "original_scene_sha256": "f1a5af484c4fab9172518edced6dc09013244070ebf5188c8a9da90743cb7f1d",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout009-batch0/layout009/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "fe0f7490cc6c1578765373410ed481e5feb6e7007a98c1401c2ee6eac558dc93",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689385
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout012-batch0/layout012/trial.json",
+    "original_scene_sha256": "f0ef6e1fd58ebf51440bdf4d6bdf1baff0101aaf4b1bfb8bd0b4bf46509e2930",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout012-batch0/layout012/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "a45cd3a38e7a9fcf06c16f8c10de95bb4d9dad77ee6003a36d480638e8db23e3",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689384
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout020-batch0/layout020/trial.json",
+    "original_scene_sha256": "a0abbaecf94ee4ae4b9a5d4946ab048e8297fc77aac5b2fab60197ce606bae28",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout020-batch0/layout020/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "d2fbd9b2e04d10a314ab058b3baf85550beaff262336429d43a05282bffc270b",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689383
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout042-batch0/layout042/trial.json",
+    "original_scene_sha256": "49a20ecdecc767710a25ec5c0f636870da3eeea7e0339ff1ac1003a9616db882",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout042-batch0/layout042/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "51d8e2536431aeda1a5e06b1a6bf345765d3c5fc7ad600e6d7fae70bc0502738",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689386
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout051-batch0/layout051/trial.json",
+    "original_scene_sha256": "bc5c51f2355f83fe965b24903d1804d69d28023b8b50256f74210b18f7ba9eb6",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout051-batch0/layout051/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "9300cb1d206a09acb232a991f945e84d4d3023c4be61d50d676abe68139c5e36",
+    "source_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25688387
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout062-batch0/layout062/trial.json",
+    "original_scene_sha256": "3ab4f894664e23167cfb33856162db85517ed8d7cac3141d680f0536e5a2b723",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout062-batch0/layout062/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "b85c471e9a89890086a8b904fe96f334dbb2cc71a5e97ec489c8825270d7dc8c",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689385
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout062-batch1/layout062/trial.json",
+    "original_scene_sha256": "2a8aafcda2a9c940087f4ce963fa5eb3f23d9c380aab19d9dd638c73c2c4f42e",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout062-batch1/layout062/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "66122a8e4cf85971df4beb57881669bfeedecc9e8a46d9ee096cdcef24dc686e",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689391
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout069-batch0/layout069/trial.json",
+    "original_scene_sha256": "04b743719f7ebb94106b9c4d5d624c570f957f2b8598f1565554b63abd1a2424",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout069-batch0/layout069/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "4c77d047189f7b79315b593b250f5134917ce1ed172a8a698f308dcfb3bb5149",
+    "source_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25688387
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout090-batch0/layout090/trial.json",
+    "original_scene_sha256": "7cf5f3377e0c06d4991f24ad213a10ce273b0a964475d6182d369ce0863f842e",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout090-batch0/layout090/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "4c49a9ae5cf2e65ad25ce34ac6050d5a51420b9615f22953a552892b0eb21b2c",
+    "source_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25688386
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout090-batch1/layout090/trial.json",
+    "original_scene_sha256": "d912110a7c3964cd0091e126554a2db008c3b7147c8d321b08938a6ecb7cc730",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout090-batch1/layout090/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "c74efa3a263a9901d73a1d29d18f400458637708b874cd21e35bac57b64c5a5c",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689383
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout098-batch0/layout098/trial.json",
+    "original_scene_sha256": "82f09de586f3cead5ee61a701318e8c5aaff8addf43a417b90b0c55f581a721b",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout098-batch0/layout098/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "62d33350aa9976eae105fbcdb06a8a5d22c7def1b55e8c94b3a8a8a363c4b3ee",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689382
+  },
+  {
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout098-batch1/layout098/trial.json",
+    "original_scene_sha256": "573dd19a418c31945b5d94d8089378d3df33844083806d8d9fdb8985c05e033e",
+    "original_scene_archive": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout098-batch1/layout098/episode_000000/scene.original.usd.gz",
+    "current_composed_scene_sha256": "4388f4dd7d7f575d02e60c6658679402e3fe9cddbc034448248e7945d9d6abff",
+    "source_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "rejected_probe_only": true,
+    "accepted_inputs_untouched": true,
+    "bytes_saved": 25689387
+  }
+]

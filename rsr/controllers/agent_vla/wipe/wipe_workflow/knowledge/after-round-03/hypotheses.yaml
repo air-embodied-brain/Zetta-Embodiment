@@ -1,0 +1,19 @@
+hypotheses:
+  - id: H02
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can keep sweeping near a spent mark while other ink remains, causing the active contact footprint to miss remaining patches, resulting in incomplete coverage during Interaction."
+    desired: "The held eraser uses continuous useful strokes to finish nearby ink and then transfers to another remaining patch."
+    evidence: "Round 3 takeover erased ink in all ten but usually left part of a second mark, while the pure arm often did not reach either."
+  - id: H03
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can withdraw from or underpress the normal gap during wiping, causing incomplete physical board contact, resulting in no or limited erasure during Interaction."
+    desired: "The held eraser establishes and maintains board contact across an active wipe stroke."
+    evidence: "Controlling normal motion in Round 3 raised actual contact from 5/10 to 10/10 and ink erasure from 4/10 to 10/10."
+  - id: H04
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "The takeover controller can spend stock tool motions hopping between individual ink targets and crossing bare areas, causing a long path for the achieved coverage, resulting in excess ink remaining when the authored step allowance runs out."
+    desired: "Choose strokes with high visible ink coverage per travel distance and maintain direction through each useful stroke."
+    evidence: "Round 3 executed 354 stock moves, but all controllers reached the stock motion budget with residual ink, including two cases below 23% remaining and the one eventual pass."

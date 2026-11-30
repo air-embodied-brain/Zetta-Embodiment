@@ -1,0 +1,80 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.13817867853094112,
+      0.9904073163566914,
+      2.2507337693370534e-05,
+      2.1513278407590084
+    ],
+    [
+      -0.9904072963312477,
+      -0.13817868026470714,
+      0.0001992338641965528,
+      -1.5085931887822606
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "placement": "opposite/chair side; yaw +180 degrees relative to close-computer",
+  "table_surface_z_m": 0.8124458193778992,
+  "source_episode": "/opt/external/robo_data/archives/ChargePhone/charge_phone_3--episode026",
+  "object_fit": {
+    "phone": [
+      2.288804767418807,
+      -0.9483003810329179,
+      -11.531498685970178
+    ],
+    "charger": [
+      2.3444793768523575,
+      -0.7906394169964908,
+      -11.406539852139531
+    ],
+    "pad_depth_m": 0.004908467495629587
+  },
+  "lift_change": {
+    "delta_m": 0.28,
+    "source_position_m": 0.16598955154418943,
+    "reset_position_m": 0.4459895515441895,
+    "already_applied": true
+  },
+  "room_source": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickuppens-room-v2/artifacts/scene.usd",
+  "chair_side": true,
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 6.831857904,
+    "last_grasp_dispatch_s": 6.831857904,
+    "release_dispatch_s": 12.10191522,
+    "target_xy_adjustment_mm": [
+      1.5084755807993446,
+      0.15353179657698146
+    ],
+    "estimated_release_before_charger_mm": [
+      -44.43337071258213,
+      21.500849455257985,
+      98.17580307992347
+    ],
+    "estimated_release_after_charger_mm": [
+      -42.96504228386233,
+      21.63797933337097,
+      98.52833337985656
+    ],
+    "stock_grasp_point_above_table_mm": 24.823511660702735,
+    "right_hand_origin_above_table_before_mm": 206.20109603600832,
+    "right_hand_origin_above_table_after_mm": 196.20109623701177
+  },
+  "lift28_verification": {
+    "right_hand_origin_above_table_before_mm": 196.20109623701177,
+    "right_hand_origin_above_table_after_mm": 186.20109643801553,
+    "object_placement_change": null
+  }
+}

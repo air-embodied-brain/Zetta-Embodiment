@@ -1,0 +1,8 @@
+{
+  "schema_version": "arx.camera_calibration_provenance.v1",
+  "source": "robot_profile.repository_inputs.camera_calibration",
+  "selected_sha256": "737904eb06365cff7aeb38b454a752a8c4c968788f0767ff4fd08319a3502b78",
+  "archive_member": "calibration/lift_camera_baseline_v1.json",
+  "archive_sha256": "a168efe9d22dc1505425e051efaa54781c406cc07a890351813fbe678dabb5d4",
+  "archive_replaced": true
+}

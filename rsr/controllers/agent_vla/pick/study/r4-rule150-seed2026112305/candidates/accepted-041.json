@@ -1,0 +1,60 @@
+{
+  "id": 41,
+  "draw": 0,
+  "source": "pick--episode029",
+  "source_path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029",
+  "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-041-draw-00/trial.json",
+  "sample_weights": [
+    0.05097160914736894,
+    0.5501109037565269,
+    0.3989174870961039
+  ],
+  "pose": {
+    "position": [
+      2.7582921827374673,
+      1.0653594431593316,
+      0.8222488476266185
+    ],
+    "quaternion_wxyz": [
+      -0.3191125740773604,
+      0,
+      0,
+      0.947716816916172
+    ]
+  },
+  "environment_seed": 2026112346,
+  "inference_seed": 2026112346,
+  "dependencies": {
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "resolved_assets": [
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029/episode_000000/foam_cream.png",
+      "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029/episode_000000/foam_ochre.png"
+    ],
+    "unresolved": [],
+    "preserved_robot_tray_matrices": true,
+    "stage_metadata_preserved": true
+  },
+  "accepted": true,
+  "accepted_pose": {
+    "position_m": [
+      2.757593870162964,
+      1.0647417306900024,
+      0.8216480612754822
+    ],
+    "quaternion_wxyz": [
+      -0.3190632665244005,
+      -0.008647872762772747,
+      -0.0036179845813852996,
+      0.9476870561736228
+    ]
+  },
+  "validation": {
+    "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/probes/reset-041-draw-00-a00",
+    "drift10_15_m": 2.7314279645418166e-07,
+    "authored_z_difference_m": 0.000600786351136362,
+    "initial_finger_contacts": false,
+    "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc"
+  },
+  "execution_lock_sha256": "c69c71e4178c65390b289a74a23e884e29e1af46db96aab27e4a329a95e14674",
+  "scene_sha256": "1488db4a73be587570fd8e546755701aff2986121586e141f9b32205f8b82ed7"
+}

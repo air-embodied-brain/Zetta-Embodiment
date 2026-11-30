@@ -1,0 +1,16 @@
+{
+  "rollout": "/opt/zetta-rsr/controllers/agent_vla/earphone/inspection/takeover-pilot/contact-long",
+  "max_step": 335,
+  "frames": 336,
+  "fps": 20.0,
+  "resolution": [
+    320,
+    240
+  ],
+  "views": [
+    "front_rgb",
+    "left_rgb",
+    "right_rgb"
+  ],
+  "combined_video": "three_view.mp4"
+}

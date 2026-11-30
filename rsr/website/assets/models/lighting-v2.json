@@ -1,0 +1,67 @@
+[
+  {
+    "path": "/Lighting/geometry_cutaway_fill",
+    "position": [
+      2.0,
+      7.0,
+      -2.0
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ]
+  },
+  {
+    "path": "/Lighting/downlight_1_illumination",
+    "position": [
+      -1.36765,
+      3.0832,
+      1.39514
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ]
+  },
+  {
+    "path": "/Lighting/downlight_2_illumination",
+    "position": [
+      0.19695,
+      3.083,
+      0.03482
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ]
+  },
+  {
+    "path": "/Lighting/downlight_3_illumination",
+    "position": [
+      2.9111,
+      3.08318,
+      -1.44011
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ]
+  },
+  {
+    "path": "/Lighting/downlight_4_illumination",
+    "position": [
+      2.01513,
+      3.083,
+      2.38731
+    ],
+    "direction": [
+      0.0,
+      0.0,
+      -1.0
+    ]
+  }
+]

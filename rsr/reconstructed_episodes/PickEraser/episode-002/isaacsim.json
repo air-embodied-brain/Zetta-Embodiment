@@ -1,0 +1,47 @@
+{
+  "stage": "scene.usd",
+  "articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "initial_joint_positions": {
+    "joint_h_1": 0.00286102294921875,
+    "joint_h_2": 0.5430307388305664,
+    "joint_lift": 0.4228294086456299,
+    "left_arm_joint1": 0.00286102294921875,
+    "left_arm_joint2": -0.00057220458984375,
+    "left_arm_joint3": 0.01888275146484375,
+    "left_arm_joint4": -0.036812782287597656,
+    "left_arm_joint5": 0.01544952392578125,
+    "left_arm_joint6": 0.02231597900390625,
+    "left_catch_joint1": -0.04360708107948303,
+    "left_catch_joint2": 0.04360708107948303,
+    "right_arm_joint1": 0.07877445220947266,
+    "right_arm_joint2": -0.00629425048828125,
+    "right_arm_joint3": 0.01277923583984375,
+    "right_arm_joint4": -0.041771888732910156,
+    "right_arm_joint5": 0.06024136021733284,
+    "right_arm_joint6": 0.14629554748535156,
+    "right_catch_joint1": -0.04360708107948303,
+    "right_catch_joint2": 0.04360708107948303
+  },
+  "target_prims": {
+    "eraser": "/Task/SpongeEraser"
+  },
+  "initial_object_poses": {
+    "eraser": {
+      "prim": "/Task/SpongeEraser",
+      "position_m": [
+        2.839245363571276,
+        1.056199868087489,
+        0.8211065460371638
+      ],
+      "quaternion_wxyz": [
+        -0.34176662285381826,
+        0.0,
+        0.0,
+        0.9397848559660322
+      ]
+    }
+  },
+  "lift_adaptation": {
+    "delta_m": 0.3
+  }
+}
