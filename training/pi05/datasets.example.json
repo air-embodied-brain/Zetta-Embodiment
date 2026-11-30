@@ -1,0 +1,18 @@
+{
+  "action_semantics": "next_measured_eef_sdk_20hz",
+  "sources": [
+    {
+      "dataset": "/path/to/PutPenInBox",
+      "task": "PutPenInBox",
+      "instruction": "Pick up the pen and put it in the pen box.",
+      "validation_episodes": [12, 17]
+    },
+    {
+      "dataset": "/path/to/PutPenInBox-Agent-Sim",
+      "task": "PutPenInBox",
+      "instruction": "Pick up the pen and put it in the pen box.",
+      "train_episodes": [0, 1, 2, 3],
+      "validation_episodes": []
+    }
+  ]
+}
