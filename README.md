@@ -1,14 +1,10 @@
 # Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real–Sim–Real Data Collection
 
-<video src="media/demo.mp4" controls width="100%"></video>
-
-[Watch the demo](media/demo.mp4)
+https://github.com/user-attachments/assets/8d147a62-8ae7-4e4b-b432-2d1154e27469
 
 Zetta-RSR, built on the Zetta evolution framework, enables automatic collection of out-of-distribution manipulation data in both simulation and real world for embodied self-evolution through an Agent-VLA interface.
 
-<video src="media/method.mp4" controls width="100%"></video>
-
-[Watch the method video](media/method.mp4)
+https://github.com/user-attachments/assets/d7c95775-62a1-4565-a5fd-4261764449ae
 
 ## Quickstart
 
