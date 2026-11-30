@@ -13,6 +13,24 @@ CAMERAS = {"head": "base_0_rgb", "left_wrist": "left_wrist_0_rgb", "right_wrist"
 EPS = 1e-6
 
 
+def letterbox_rgb(image):
+    """Apply the policy's RGB preprocessing to one camera image."""
+    image = np.asarray(image)
+    if image.dtype != np.uint8 or image.ndim != 3 or image.shape[-1] != 3 or min(image.shape[:2]) < 1:
+        raise ValueError("camera image must be nonempty HWC uint8 RGB")
+    height, width = image.shape[:2]
+    if (height, width) == (224, 224):
+        return image
+    ratio = max(width / 224, height / 224)
+    size = (int(width / ratio), int(height / ratio))
+    if min(size) < 1:
+        raise ValueError("image aspect ratio is too extreme")
+    resized = Image.fromarray(image).resize(size, Image.Resampling.BILINEAR)
+    canvas = Image.new("RGB", (224, 224), 0)
+    canvas.paste(resized, ((224 - size[0]) // 2, (224 - size[1]) // 2))
+    return np.asarray(canvas)
+
+
 class Processing:
     def __init__(self, checkpoint):
         from .checkpoint_identity import model_name, rtc_profile
@@ -55,20 +73,7 @@ class Processing:
             raise ValueError("state must be finite [17]")
         if not isinstance(prompt, str) or not prompt.strip():
             raise ValueError("prompt must be a nonempty English instruction")
-        views = {}
-        for name, model_name in CAMERAS.items():
-            im = np.asarray(images[name])
-            if im.dtype != np.uint8 or im.ndim != 3 or im.shape[-1] != 3 or min(im.shape[:2]) < 1:
-                raise ValueError(f"{name} must be nonempty HWC uint8 RGB")
-            h, w = im.shape[:2]
-            ratio = max(w / 224, h / 224)
-            size = (int(w / ratio), int(h / ratio))
-            if min(size) < 1:
-                raise ValueError("image aspect ratio is too extreme")
-            resized = Image.fromarray(im).resize(size, Image.Resampling.BILINEAR)
-            canvas = Image.new("RGB", (224, 224), 0)
-            canvas.paste(resized, (int((224-size[0])/2), int((224-size[1])/2)))
-            views[model_name] = np.asarray(canvas)
+        views = {model_name: letterbox_rgb(images[name]) for name, model_name in CAMERAS.items()}
         low, high = self.ranges["state"]
         normalized = (state-low) / (high-low+EPS) * 2 - 1
         if not np.isfinite(normalized).all():

@@ -10,11 +10,14 @@ def main():
  p.add_argument('--task',required=True);p.add_argument('--episode');p.add_argument('--output',type=Path,required=True)
  p.add_argument('--mode',choices=['pure-vla','rule-vla'],default='pure-vla');p.add_argument('--gpu',default='0');p.add_argument('--seed',type=int,default=0)
  p.add_argument('--policy-port',type=int,default=15594);p.add_argument('--isaac-python',default=os.getenv('ARX_ISAAC_PYTHON'));p.add_argument('--dry-run',action='store_true')
+ p.add_argument('--model-contract',type=Path,help='Pi0.5 backend contract generated for this scene and checkpoint')
  a=p.parse_args();allrows=json.loads((ROOT/'manifest/scenes.json').read_text())
  rows=[x for x in allrows if x['task']==a.task and x.get('kind')!='reconstruction']
  if a.episode:rows=[x for x in rows if x['id']==a.episode]
  if not rows:p.error('No rollout-ready episode matches; inspect manifest/scenes.json (reconstruction scenes are separate).')
  x=rows[0];episode=ROOT/x['episode'];runtime=ROOT/'code/Agentic-Embodied'
+ contract=a.model_contract.resolve() if a.model_contract else episode/'pi05_backend.json'
+ if a.model_contract and not contract.is_file():p.error('--model-contract must be an existing file.')
  env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=a.gpu,ARX_ISAAC_GPU='0')
  module='scripts.deployment.run_arx_evolution_rollout';critic=None;spec=None
  if a.mode=='rule-vla':
@@ -31,7 +34,7 @@ def main():
  limits=json.loads(limitfile.read_text()) if limitfile.exists() else dict(max_steps=task['max_steps'],max_decisions=10000,max_recoveries=1000,operation_timeout_s=240,critic_timeout_s=10,idle_agent_timeout_s=300,lease_timeout_s=30,shutdown_timeout_s=30)
  # Use source limits unchanged when available. These are gateway ownership limits, not extra motion checks.
  trial={'schema_version':'arx.rollout.trial.v1','trial_id':a.task+'-'+x['id'],'mode':'baseline','evaluation':'none',
- 'environment':dict(scene=str(episode),mapping=str(episode/'mapping.json'),task=str(episode/'task.yaml'),model_contract=str(episode/'pi05_backend.json'),seed=a.seed),
+ 'environment':dict(scene=str(episode),mapping=str(episode/'mapping.json'),task=str(episode/'task.yaml'),model_contract=str(contract),seed=a.seed),
  'vla':dict(host='127.0.0.1',port=a.policy_port,inference_seed=a.seed),
  'gateway':dict(host='127.0.0.1',port=port(),python=python,runtime_limits=str(a.output.resolve().with_suffix('.limits.json'))),
  'runner_limits':dict(startup_timeout_s=600,episode_timeout_s=7200,reconciliation_timeout_s=250,shutdown_timeout_s=30,heartbeat_interval_s=1,max_tool_attempts=14,max_agent_calls=1,max_recovery_agent_calls=1,max_contract_retries=0)}
