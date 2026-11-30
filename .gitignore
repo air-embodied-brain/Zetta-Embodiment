@@ -1,21 +1,16 @@
 __pycache__/
 *.py[cod]
-*.egg-info/
+.pytest_cache/
+.venv/
+.pi05-venv/
+.env
+.secrets/
+.aws/
+output/
+kit-cache/
+code/rax/runtime/
+*.log
+*.pid
 
-# Local run outputs.
-logs/
-
-# RLinf is consumed as an external checkout, not vendored here.
-/rlinf/
-/rlinf.egg-info/
-
-/resources/
-
-uv.lock
-
-# Documentation build artifacts and local environment.
-.docs-venv/
-docs/build/
-
-build/
-.claude/settings.json
+# Keep the supplied policy dependency lock despite the parent repository ignore rule.
+!**/uv.lock

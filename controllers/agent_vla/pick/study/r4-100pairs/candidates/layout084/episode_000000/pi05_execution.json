@@ -1,0 +1,870 @@
+{
+  "assumptions": [
+    "Whole LIFT native placements and camera calibration come from the bundled robot profile.",
+    "SDK EEF solved in bundled SDK FK then retargeted via user-confirmed joint signs, not equated to LIFT flange world pose.",
+    "Right signs [-1, -1, 1, 1, -1, -1], left unchanged; zero offsets; applied exactly once.",
+    "Gripper maximum total opening is 0.0890 m and per-catch travel is 0.0445 m; episode reset is read from the archive. Saturate SDK actions to [0,5]; raw outputs logged.",
+    "Auxiliary head/lift state derives from isaacsim.json reset joints; lift metres convert by SDK-to-metre scale 0.01.",
+    "Per-sample joint step guard is disabled; this does not validate spatial/TCP correspondence.",
+    "Task success is unscored unless a separately validated task evaluator is supplied.",
+    "Eraser head angles use native reset angles. Policy lift in centimetres excludes the scene lift offset."
+  ],
+  "auxiliary_sdk": [
+    0.01697540283203125,
+    0.5591413974761963,
+    12.611009597778317
+  ],
+  "calibration": {
+    "calibration_id": "lift-sdk-joints-737904eb0636",
+    "evidence": "calibration_evidence/README.txt; lift_calibration.json; SDK FK paired samples; supplied LIFT joint signs; spatial correspondence unresolved",
+    "left": {
+      "control_from_training": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gripper": {
+        "command_limits": [
+          -3.4,
+          0.0
+        ],
+        "offset": 0.0,
+        "scale": -1.4705882352941178,
+        "sdk_action_limits": [
+          0.0,
+          5.0
+        ]
+      },
+      "kinematics": {
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "links": [
+          {
+            "axis": [
+              -0.0,
+              -0.0,
+              1.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.0,
+              0.0,
+              -0.0565
+            ],
+            "quaternion": [
+              0.9990482215818516,
+              0.0,
+              0.0,
+              0.04361938736547762
+            ]
+          },
+          {
+            "axis": [
+              0.08715597183293103,
+              0.9961946780493547,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.022299,
+              0.025403,
+              -0.047
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.08715597183293103,
+              0.9961946780493547,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              -0.262996,
+              0.023009,
+              0.0
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.08715597183293103,
+              0.9961946780493547,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.244067,
+              -0.021403,
+              -0.06
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.067612,
+              -0.033219,
+              -0.0845
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              -0.9961946780493547,
+              0.08715597183293103,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.02884,
+              -0.002523,
+              0.0845
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "schema_version": "arx.robot.calibration.v1",
+        "tcp_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_joint_step_rad": null,
+      "sdk_kinematics": {
+        "base_position": [
+          -0.09769999999999993,
+          -4.955921538625214e-05,
+          -0.16350000036570145
+        ],
+        "base_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "links": [
+          {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0565
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.02,
+              0.0,
+              0.047
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              -0.264,
+              0.0,
+              0.0
+            ],
+            "quaternion": [
+              -3.673205103346574e-06,
+              0.9999999999932537,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.245,
+              0.0,
+              -0.06
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.06775,
+              -5e-05,
+              -0.0865
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.02895,
+              0.0,
+              0.0865
+            ],
+            "quaternion": [
+              -3.673205103346574e-06,
+              0.9999999999932537,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "schema_version": "arx.robot.calibration.v1",
+        "tcp_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "training_tcp_from_control_tcp": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "right": {
+      "control_from_training": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "gripper": {
+        "command_limits": [
+          -3.4,
+          0.0
+        ],
+        "offset": 0.0,
+        "scale": -1.4705882352941178,
+        "sdk_action_limits": [
+          0.0,
+          5.0
+        ]
+      },
+      "kinematics": {
+        "base_position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "base_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "links": [
+          {
+            "axis": [
+              -0.0,
+              -0.0,
+              1.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.0,
+              0.0,
+              -0.0565
+            ],
+            "quaternion": [
+              0.9990482215818516,
+              0.0,
+              0.0,
+              0.04361938736547762
+            ]
+          },
+          {
+            "axis": [
+              0.08715597183293103,
+              0.9961946780493547,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.022299,
+              0.025403,
+              -0.047
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.08715597183293103,
+              0.9961946780493547,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              -0.262996,
+              0.023009,
+              0.0
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.08715597183293103,
+              0.9961946780493547,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.244067,
+              -0.021403,
+              -0.06
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              0.0,
+              -1.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.067612,
+              -0.033219,
+              -0.0845
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              -0.9961946780493547,
+              0.08715597183293103,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.02884,
+              -0.002523,
+              0.0845
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "schema_version": "arx.robot.calibration.v1",
+        "tcp_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "max_joint_step_rad": null,
+      "sdk_kinematics": {
+        "base_position": [
+          -0.09769999999999993,
+          -4.955921538625214e-05,
+          -0.16350000036570145
+        ],
+        "base_quaternion": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "links": [
+          {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.0,
+              0.0,
+              0.0565
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.02,
+              0.0,
+              0.047
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              -0.264,
+              0.0,
+              0.0
+            ],
+            "quaternion": [
+              -3.673205103346574e-06,
+              0.9999999999932537,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.245,
+              0.0,
+              -0.06
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.06775,
+              -5e-05,
+              -0.0865
+            ],
+            "quaternion": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "limits": [
+              -3.141592653589793,
+              3.141592653589793
+            ],
+            "position": [
+              0.02895,
+              0.0,
+              0.0865
+            ],
+            "quaternion": [
+              -3.673205103346574e-06,
+              0.9999999999932537,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "schema_version": "arx.robot.calibration.v1",
+        "tcp_offset": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "training_tcp_from_control_tcp": {
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "quaternion_wxyz": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "schema_version": "arx.pi05.control.v1",
+    "state_channels": [
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": 1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": 1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": 1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": 1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": 1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": 1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.4,
+          0.0
+        ],
+        "offset": 0.0,
+        "scale": -1.4705882352941178,
+        "sdk_action_limits": [
+          0.0,
+          5.0
+        ]
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": -1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": -1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": 1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": 1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": -1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "offset": 0.0,
+        "scale": -1.0,
+        "sdk_action_limits": null
+      },
+      {
+        "command_limits": [
+          -3.4,
+          0.0
+        ],
+        "offset": 0.0,
+        "scale": -1.4705882352941178,
+        "sdk_action_limits": [
+          0.0,
+          5.0
+        ]
+      }
+    ],
+    "state_profile": "lift-sdk-joints-737904eb0636"
+  },
+  "command_hz": 60,
+  "mapping_sha256": "e4a64addcf2d7a03923178426a1772c9440925e8768ded51d2506ab4f9fb14d0",
+  "measured_limit_tolerance": 1e-05,
+  "mode": "provisional_simulation",
+  "policy_hz": 20,
+  "scene_xml_sha256": "d28da1fba9a87f46b93a72ede8ae2c6c594fae4d0f90ba33f1054d4279e21601",
+  "schema_version": "arx.pi05.execution.v1",
+  "simulator_files_sha256": {
+    "calibration_evidence/README.txt": "b912aa34dc6528add2539f8c4468b9ef1c086302320650bde9049c2f667fbb67",
+    "calibration_evidence/X5liteaa0.urdf": "77a3cd0ae94e0920dcbd4475409b22c1786dd0e2fdabee5d9915a9ee90948df6",
+    "calibration_evidence/body_constants_sdk.json": "dafae5650f325557460c2be6b651d2864488aa850da88d5e23e924e20309ed8d",
+    "calibration_evidence/fk_validation.json": "fb86e10f5ea01671ed42f928c79f101cc2b06e5c6b6ecad978bb7eb72d0c82d2",
+    "calibration_evidence/joint_eef_pairs.json": "4e96622de50edc3dbffab69d86204ba7f5d2d6e0773528258238420643d42d78",
+    "isaacsim.json": "298433fefa67268a7c840d03916822e642e8ab512807d037261c9148c54b693f",
+    "lift_calibration.json": "737904eb06365cff7aeb38b454a752a8c4c968788f0767ff4fd08319a3502b78",
+    "metadata.json": "1dd355a78d975feb3ae9d8cde36b7e5baa64e2f52ce75d2b08cf1994bd369b76",
+    "scene.usd": "410cb74a0fe5c1fa1b6123d632683b3a6f913cc09b50a43127821f654479e6b5"
+  },
+  "task_sha256": "0c4ad02894631b6ae44d9f65ce9105f4cece5e8b27c0fbba9213ccb7fcfc7405"
+}

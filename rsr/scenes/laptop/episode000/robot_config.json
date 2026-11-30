@@ -1,7 +1,0 @@
-{
-  "schema_version": "arx.robot_configuration.v1",
-  "profile": "robot_profile.json",
-  "initial_state": {
-    "lift_height_m": 0.4884303319902542
-  }
-}

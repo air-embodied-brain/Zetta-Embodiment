@@ -1,0 +1,5202 @@
+[
+  {
+    "id": "layout000",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout000/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.24839077362103487,
+      0.7007942099068079,
+      0.050815016472157255
+    ],
+    "pose": {
+      "position": [
+        2.737040625732893,
+        1.0814000784038582,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.312874673595627,
+        0,
+        0,
+        0.9497944191362834
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7363414764404297,
+        1.0807794332504272,
+        0.8215472102165222
+      ],
+      "quaternion_wxyz": [
+        -0.3128329439794679,
+        -0.008621888635584076,
+        -0.003673125996368719,
+        0.9497619282446047
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout000",
+      "drift10_15_m": 0.0005152510029062287,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "8e18ce90fc5e4804b2eb42b5011dff4bad8159ed878fcb210e9b8b886ff2a767",
+    "scene_sha256": "f5b111648e07aac75b6e6f2eddc7ca8c1fc4d7e2fe06c69e1a16e2cb0b5295db",
+    "policy_seed": 202611200,
+    "environment_seed": 202611200
+  },
+  {
+    "id": "layout001",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout001-batch0/layout001/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.3072994533517376,
+      0.37550470858326473,
+      0.3171958380649976
+    ],
+    "pose": {
+      "position": [
+        2.749461978776612,
+        1.084611823876235,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32632354920105544,
+        0,
+        0,
+        0.9452581347107394
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7494606971740723,
+        1.084610939025879,
+        0.8217487931251526
+      ],
+      "quaternion_wxyz": [
+        -0.3263235276052926,
+        -1.207188250580367e-05,
+        -4.889746532707486e-06,
+        0.9452581420763314
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout001",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "00a55c572ffb6b5087efad50ac16b1338ae12c85b6a596a53cbd6d59bdf28221",
+    "scene_sha256": "bdd2b8054992c80b934c6c99e68b6407f5b889aee5d08c826ec7a5ce0ca0cefd",
+    "policy_seed": 202611201,
+    "environment_seed": 202611201
+  },
+  {
+    "id": "layout002",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout002/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.24425096919332323,
+      0.4490308157577938,
+      0.306718215048883
+    ],
+    "pose": {
+      "position": [
+        2.7500843479848442,
+        1.0800064019774396,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3232893152797955,
+        0,
+        0,
+        0.9463001736372666
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7493784427642822,
+        1.0793883800506592,
+        0.8217136263847351
+      ],
+      "quaternion_wxyz": [
+        -0.3232753013103083,
+        -0.008662655775320653,
+        -0.0035786968745089975,
+        0.9462585433623986
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout002",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "2e9d42b26aae23e2f5aaa057b8727f8149f504cc023835d02baa7b1463a834d5",
+    "scene_sha256": "7adb260744cb0be77fde0d9877238ed4cfbe5b50267df3f4fee48066534953d1",
+    "policy_seed": 202611202,
+    "environment_seed": 202611202
+  },
+  {
+    "id": "layout003",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout003/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.08644237036502778,
+      0.769871774388661,
+      0.1436858552463113
+    ],
+    "pose": {
+      "position": [
+        2.850083576846013,
+        1.0448520987135794,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.31001050290624665,
+        0,
+        0,
+        0.9507331318975983
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8498013019561768,
+        1.0446045398712158,
+        0.831367015838623
+      ],
+      "quaternion_wxyz": [
+        -0.31000694949731866,
+        -0.003475773239606767,
+        -0.0014932608020848596,
+        0.9507267643418538
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout003",
+      "drift10_15_m": 2.384185791015625e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "b467d5d3ea3039ba701a7ec16dd667d80bc75fc4eb4bfafe3d1f68dadb1a487d",
+    "scene_sha256": "935f665a394f9976bbb02ed3b2c004d1cd1d91c9110447fe4cb1ee5ea5c0980b",
+    "policy_seed": 202611203,
+    "environment_seed": 202611203
+  },
+  {
+    "id": "layout004",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout004/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.029219982412381308,
+      0.3219776520062146,
+      0.648802365581404
+    ],
+    "pose": {
+      "position": [
+        2.7713530920113305,
+        1.062692446741435,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32853036278898595,
+        0,
+        0,
+        0.9444934095724211
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7716457843780518,
+        1.0623213052749634,
+        0.8216642141342163
+      ],
+      "quaternion_wxyz": [
+        -0.3285346046906275,
+        0.0015514435569610322,
+        -0.0044665982797104375,
+        0.9444800982781324
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout004",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "f4dc7e61e2de1ab28dbeb32ccc45f32fe6a0e9379812d659e472d7817286d85f",
+    "scene_sha256": "8637f1269772ddb5ed943fe0f4111d0cbcb44cac973f9da168b5af4f881972dc",
+    "policy_seed": 202611204,
+    "environment_seed": 202611204
+  },
+  {
+    "id": "layout005",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout005/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.03160486699193923,
+      0.28011163741365414,
+      0.6882834955944066
+    ],
+    "pose": {
+      "position": [
+        2.7733101876505577,
+        1.06270042481308,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3302551665364884,
+        0,
+        0,
+        0.9438916913374946
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.773587465286255,
+        1.0623458623886108,
+        0.8216558694839478
+      ],
+      "quaternion_wxyz": [
+        -0.3302632693343985,
+        0.0015019090876826895,
+        -0.004290666972174561,
+        0.9438779091464006
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout005",
+      "drift10_15_m": 2.6656007498500226e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "052aa8c1e08bfa39f459c9a7b27a24b0faef1996411abdbeaf58ad96033b16c3",
+    "scene_sha256": "043211ea04b3898d9fc290f2f953764fb25d9578e286f6460425c4876a2920c2",
+    "policy_seed": 202611205,
+    "environment_seed": 202611205
+  },
+  {
+    "id": "layout006",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout006/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.6238620697053948,
+      0.3093089081358379,
+      0.06682902215876714
+    ],
+    "pose": {
+      "position": [
+        2.836357971142429,
+        1.084815015845505,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3290524079655866,
+        0,
+        0,
+        0.9443116608472275
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8363583087921143,
+        1.0848149061203003,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.32905271242212414,
+        7.047900894826119e-07,
+        4.7087322714627744e-07,
+        0.9443115547566516
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout006",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "a7645e40bb06ed558bb47919337725b6fcf2bdd2cfc38f3f6ff0e7fe69259545",
+    "scene_sha256": "5077c10574bbefe15d97abf41160420418d3fcaa9ef55e1f1a9899507a494b1c",
+    "policy_seed": 202611206,
+    "environment_seed": 202611206
+  },
+  {
+    "id": "layout007",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout007/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.8548535727921321,
+      0.14249472543210345,
+      0.002651701775764368
+    ],
+    "pose": {
+      "position": [
+        2.828880302871043,
+        1.1021241621414857,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.33591693728603805,
+        0,
+        0,
+        0.9418916133209638
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8288803100585938,
+        1.1021242141723633,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3359169890870468,
+        -1.4485975703162353e-07,
+        -3.795736754222532e-09,
+        0.9418915948466002
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout007",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "4f43e7d248d13e0613e774b60192a3141cdedc9c04ead825af189e33fc798e2d",
+    "scene_sha256": "f9479eefc72a22aefc861999903e9d251ec95d33d23b846e280285fa3cf83fac",
+    "policy_seed": 202611207,
+    "environment_seed": 202611207
+  },
+  {
+    "id": "layout008",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout008/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.43750649498837235,
+      0.5552264599620287,
+      0.007267045049598893
+    ],
+    "pose": {
+      "position": [
+        2.836748590892764,
+        1.0713241436119292,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3189010279202254,
+        0,
+        0,
+        0.9477880218653449
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.836350917816162,
+        1.0709730386734009,
+        0.8314061760902405
+      ],
+      "quaternion_wxyz": [
+        -0.31889998410885945,
+        -0.004892492589615118,
+        -0.0020491625236820376,
+        0.9477735302194198
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout008",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "f33018796055936267c303ff889e6ec70a4072feb589d0bc2e49fd84bc90835c",
+    "scene_sha256": "5c95cca98137e11e642b29adf73d2a85d453a08d61837d939b2ff6655e5f56d7",
+    "policy_seed": 202611208,
+    "environment_seed": 202611208
+  },
+  {
+    "id": "layout009",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout009-batch1/layout009/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.010154880092188838,
+      0.3538060176102783,
+      0.6360391022975328
+    ],
+    "pose": {
+      "position": [
+        2.7710550608262268,
+        1.0613406299412769,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3272183580889799,
+        0,
+        0,
+        0.9449487531763573
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7713418006896973,
+        1.0609756708145142,
+        0.8216607570648193
+      ],
+      "quaternion_wxyz": [
+        -0.32722692429966355,
+        0.0015223447143722832,
+        -0.004396310847055277,
+        0.9449343336607517
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout009",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "91f49f9f74e530954f245619b08e2a26215e20958fc17fdb82635313502817e9",
+    "scene_sha256": "bb20b804ed563722ca88caf1302281ef0f78bb883fcbd954e494f3d1566a9638",
+    "policy_seed": 202611209,
+    "environment_seed": 202611209
+  },
+  {
+    "id": "layout010",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout010/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.15949479566663824,
+      0.18241243473503324,
+      0.6580927695983284
+    ],
+    "pose": {
+      "position": [
+        2.769440809139107,
+        1.0722610275759679,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.33427589956742115,
+        0,
+        0,
+        0.9424752638496097
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.769852638244629,
+        1.0717909336090088,
+        0.8217437267303467
+      ],
+      "quaternion_wxyz": [
+        -0.3342809734195219,
+        0.002312941665056458,
+        -0.005787812410765911,
+        0.9424528541725836
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout010",
+      "drift10_15_m": 2.384185791015625e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "a975d3ef6a431702a7631aea9f3749289dde2869fda580f4f0067d4da2f38fcb",
+    "scene_sha256": "df4f8acfa9d00f5b4e48dceed71c93dcecb3f95ef9670411b556f5f2f163dda4",
+    "policy_seed": 202611210,
+    "environment_seed": 202611210
+  },
+  {
+    "id": "layout011",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout011/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.6331081371721735,
+      0.3189498430506229,
+      0.0479420197772037
+    ],
+    "pose": {
+      "position": [
+        2.7298575172827713,
+        1.1097861638061763,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3286551398629584,
+        0,
+        0,
+        0.9444499981691244
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7298576831817627,
+        1.109786033630371,
+        0.8217487931251526
+      ],
+      "quaternion_wxyz": [
+        -0.32865487113775926,
+        -2.75655989176995e-07,
+        -1.8693922494339665e-07,
+        0.9444500916815627
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout011",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "78fe55300a46bab22d9f92ad0a8dc6159187a93ea0a66effa3367b6e58188d35",
+    "scene_sha256": "ee7a842c7d3cdd250a6c6244a0443a707c85d3195c2d34b90e1fc75a56fe56df",
+    "policy_seed": 202611211,
+    "environment_seed": 202611211
+  },
+  {
+    "id": "layout012",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout012-batch1/layout012/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.04638372698089967,
+      0.1276066571596184,
+      0.826009615859482
+    ],
+    "pose": {
+      "position": [
+        2.7800191671220134,
+        1.0632046538918773,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.33652873283913587,
+        0,
+        0,
+        0.9416731980754711
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7802793979644775,
+        1.0628876686096191,
+        0.8216360211372375
+      ],
+      "quaternion_wxyz": [
+        -0.3365731055935253,
+        0.0013818191977384214,
+        -0.0038667945977193343,
+        0.9416483861114898
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout012",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "1f2a5f7e9d316fb75091e316361a74d3c369dcaf2eb79c681665eae83c274cd7",
+    "scene_sha256": "90e12d46949f22c31c9dd9ecfa86f92b5e9b2fef1ca3345609770688ba373a3a",
+    "policy_seed": 202611212,
+    "environment_seed": 202611212
+  },
+  {
+    "id": "layout013",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout013-batch0/layout013/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.22051456280908258,
+      0.48700804158823174,
+      0.2924773956026856
+    ],
+    "pose": {
+      "position": [
+        2.7497968918174673,
+        1.07831634887577,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3217207873840419,
+        0,
+        0,
+        0.9468345869078675
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7490954399108887,
+        1.0776972770690918,
+        0.8216886520385742
+      ],
+      "quaternion_wxyz": [
+        -0.32171111243781614,
+        -0.008656960851973913,
+        -0.003592907505293754,
+        0.9467914808332872
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout013",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "0663392a603c4fee0b3df59daf92451b8aab9d3ccf752687adc0230443d7e3f3",
+    "scene_sha256": "2d1b332f3ee9fdc54e99fdf8ef0d6beb3ce3c87e40fd232cbb9617ca96d49c25",
+    "policy_seed": 202611213,
+    "environment_seed": 202611213
+  },
+  {
+    "id": "layout014",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout014/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.09607589375104944,
+      0.5413615144889964,
+      0.36256259175995414
+    ],
+    "pose": {
+      "position": [
+        2.7556248052652106,
+        1.0688406140728703,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3194743550961923,
+        0,
+        0,
+        0.94759492212436
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.754927158355713,
+        1.068223476409912,
+        0.8216536045074463
+      ],
+      "quaternion_wxyz": [
+        -0.31941983517222833,
+        -0.00864797741889485,
+        -0.003613790359390275,
+        0.9475669485077808
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout014",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "3f98c4f424d4e7c7ee2ed9859629dd8451d18dc840b208d181939ef67dcd41bc",
+    "scene_sha256": "8b2fb1476fcefb54fcaf513e606617559d083daf05d79fa6192550b0bd9e0998",
+    "policy_seed": 202611214,
+    "environment_seed": 202611214
+  },
+  {
+    "id": "layout015",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout015/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.0806580964466098,
+      0.006117616841682856,
+      0.9132242867117073
+    ],
+    "pose": {
+      "position": [
+        2.889186045968607,
+        1.041152649503836,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3415157526024354,
+        0,
+        0,
+        0.9398760507239198
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.889444589614868,
+        1.040846824645996,
+        0.8313470482826233
+      ],
+      "quaternion_wxyz": [
+        -0.34151089227629455,
+        0.0013709454801234702,
+        -0.0037627457652116107,
+        0.9398692849058565
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout015",
+      "drift10_15_m": 4.76837158203125e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "7de071bb29e73610afbcc66a627f0e49ea42f4a58a7a5217cd63b887fc020201",
+    "scene_sha256": "7e65a8ad9c1def6cb2820b725848d8067f81edde676de7db0bab9fb29d0ae9e8",
+    "policy_seed": 202611215,
+    "environment_seed": 202611215
+  },
+  {
+    "id": "layout016",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout016/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.5500307995906719,
+      0.013613668098309413,
+      0.4363555323110188
+    ],
+    "pose": {
+      "position": [
+        2.85643444375326,
+        1.0777981801494176,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3412083225592875,
+        0,
+        0,
+        0.9399877023750243
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8564343452453613,
+        1.0777978897094727,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3412079782077897,
+        -1.0231723678074826e-07,
+        -1.0124197253936953e-07,
+        0.9399878273718931
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout016",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "0acae5849390ac53927821ccd2d9542f2b91d2a34d2b4c92c24a4249c82a6b86",
+    "scene_sha256": "812e4da436f2e9500af414c6e84d3fe42286e1e4ce7d5ff205d6e30302997ee6",
+    "policy_seed": 202611216,
+    "environment_seed": 202611216
+  },
+  {
+    "id": "layout017",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout017/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.8060592498379717,
+      0.18032293938279706,
+      0.01361781077923109
+    ],
+    "pose": {
+      "position": [
+        2.801069661926298,
+        1.0732127024926794,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3343618249993316,
+        0,
+        0,
+        0.9424447835194996
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.801069974899292,
+        1.073212742805481,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3343618370028834,
+        -1.315256554038849e-07,
+        5.380015966110702e-10,
+        0.9424447792608541
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout017",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "d51004deea987108a7e339dba8ecf14bb8422e0c60aaabd4710f0cd4984ad416",
+    "scene_sha256": "7093a355278c3f5100e7d0dd7fc6cd775db85212e614074909616f4d27833c05",
+    "policy_seed": 202611217,
+    "environment_seed": 202611217
+  },
+  {
+    "id": "layout018",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout018/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.026129956030495026,
+      0.19406511900699655,
+      0.7798049249625084
+    ],
+    "pose": {
+      "position": [
+        2.7780482225484597,
+        1.0619073960988406,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3337966602345728,
+        0,
+        0,
+        0.9426451026851225
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7783191204071045,
+        1.0615934133529663,
+        0.8216375112533569
+      ],
+      "quaternion_wxyz": [
+        -0.3340046057453692,
+        0.0013818449058286802,
+        -0.003902526128232048,
+        0.942562350264085
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout018",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "8c4d3be59a1a2ccbe7c07c97637dc95326c345839c1d47b99e908d748958ff9b",
+    "scene_sha256": "4589f8020854014d6712fe39418b92e4673785f22a8d4de006deaa8b1bfa22d6",
+    "policy_seed": 202611218,
+    "environment_seed": 202611218
+  },
+  {
+    "id": "layout019",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout019/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.03816291160331647,
+      0.7465048704685336,
+      0.21533221792814985
+    ],
+    "pose": {
+      "position": [
+        2.854597445643924,
+        1.0409866562735044,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3109796839348862,
+        0,
+        0,
+        0.9504165592937437
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8543035984039307,
+        1.040732502937317,
+        0.8313712477684021
+      ],
+      "quaternion_wxyz": [
+        -0.31096054331356515,
+        -0.0035562568596551494,
+        -0.0015236453694085893,
+        0.9504149472962159
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout019",
+      "drift10_15_m": 2.384185791015625e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "026d552e5b6f19a0314504f63b14933b61c0a7abfb1c75b17f94f84e2356be8c",
+    "scene_sha256": "d919219f65f0e18ba1ea09c59374b35a7dc506dbfdf77626a83a4937587ad3b1",
+    "policy_seed": 202611219,
+    "environment_seed": 202611219
+  },
+  {
+    "id": "layout020",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout020-batch1/layout020/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.011812055958878024,
+      0.1596858104080973,
+      0.8285021336330247
+    ],
+    "pose": {
+      "position": [
+        2.886152097697626,
+        1.0364354050997286,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.33521032751393526,
+        0,
+        0,
+        0.9421433204815498
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8863940238952637,
+        1.0361438989639282,
+        0.831339955329895
+      ],
+      "quaternion_wxyz": [
+        -0.3353757903300192,
+        0.0012897902682354914,
+        -0.003627246725003327,
+        0.9420765673674169
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout020",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "f0d737b7fad34d4d161c720ca4df733bbf6fc5897d820c40ca4d9c4c0e86d5af",
+    "scene_sha256": "44ef9614d4fad4979655e7667a72cdbd607db608c4c2b25a73840bf80542dfc9",
+    "policy_seed": 202611220,
+    "environment_seed": 202611220
+  },
+  {
+    "id": "layout021",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout021/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.35397713923194296,
+      0.29958283114370093,
+      0.3464400296243562
+    ],
+    "pose": {
+      "position": [
+        2.855464290939585,
+        1.0637211433247264,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3294531254629984,
+        0,
+        0,
+        0.9441719325009942
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.855464220046997,
+        1.0637210607528687,
+        0.8314642310142517
+      ],
+      "quaternion_wxyz": [
+        -0.3294529837225818,
+        -3.2614840267166284e-07,
+        -2.185345001155885e-07,
+        0.9441719819588665
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout021",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "402ce3840091870db62f4170487ec439a912f1fa213178467c4575ebdbde817b",
+    "scene_sha256": "e9d086dc6041445182c0f87e6c8a80373e0b59dfc96c67e33fbe6bd178c3109d",
+    "policy_seed": 202611221,
+    "environment_seed": 202611221
+  },
+  {
+    "id": "layout022",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout022/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.5304613140743581,
+      0.37059757069196814,
+      0.09894111523367367
+    ],
+    "pose": {
+      "position": [
+        2.839693815679497,
+        1.07778990417767,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3265259349867843,
+        0,
+        0,
+        0.9451882425109859
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8396928310394287,
+        1.0777891874313354,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3265262076804049,
+        1.9431260565934222e-07,
+        2.0553475969839398e-07,
+        0.9451881483058139
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout022",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "2929f8c63b9d24fe212e8f69478e527d4bf266556077982226bbed86e0e1457a",
+    "scene_sha256": "bf9131255375d99c5770c0e25f82015b3c4dd7c84f91484d7ad58758d1480c88",
+    "policy_seed": 202611222,
+    "environment_seed": 202611222
+  },
+  {
+    "id": "layout023",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout023/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.07054827002528999,
+      0.8480323072810957,
+      0.08141942269361434
+    ],
+    "pose": {
+      "position": [
+        2.847218947136271,
+        1.043944688055591,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3067663293071297,
+        0,
+        0,
+        0.9517848597258887
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8469526767730713,
+        1.0437138080596924,
+        0.8313542604446411
+      ],
+      "quaternion_wxyz": [
+        -0.30676267548282776,
+        -0.003234947699025025,
+        -0.001402782248470527,
+        0.9517795061073576
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout023",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "079c97cd50e1d91bcc21033c4f0d0233737a3d45d2205ed2861756527947d551",
+    "scene_sha256": "74f142f0b482f725d248bec0ae3c3ffeb42b366f7cdd62924f86742dbb40f3ba",
+    "policy_seed": 202611223,
+    "environment_seed": 202611223
+  },
+  {
+    "id": "layout024",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout024/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.07498118920097378,
+      0.7067507356088737,
+      0.21826807519015254
+    ],
+    "pose": {
+      "position": [
+        2.8540727157496555,
+        1.0436896100237392,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3126278091216309,
+        0,
+        0,
+        0.949875703954896
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.853769302368164,
+        1.0434248447418213,
+        0.8313787579536438
+      ],
+      "quaternion_wxyz": [
+        -0.31261977023915377,
+        -0.0036985265296898043,
+        -0.0015767607330103882,
+        0.9498698405480189
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout024",
+      "drift10_15_m": 1.3328003749250113e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "917f26202035a247419690862d758ffd2a1f1ad6a218746411003c4475447690",
+    "scene_sha256": "9534213b2b68588d9b7c5f12b84090e34af6257107254d15fafd59e5665f1c45",
+    "policy_seed": 202611224,
+    "environment_seed": 202611224
+  },
+  {
+    "id": "layout025",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout025/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.19426079715654904,
+      0.2575372245563907,
+      0.5482019782870602
+    ],
+    "pose": {
+      "position": [
+        2.839351366241011,
+        1.025817453577407,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.33118473437488194,
+        0,
+        0,
+        0.9435659339532341
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8393521308898926,
+        1.0258170366287231,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.33118534670339056,
+        2.8712927599506876e-07,
+        -8.020855943999127e-08,
+        0.9435657190301405
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout025",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "3f618fd99791c3b20dbbd0e1a581dfc74a0921d51af0da43540ee612ce2d4e9a",
+    "scene_sha256": "e44123a07fbef2ca1d93e7a9ea638f91fd75b0166984baf8de31bb4117980d92",
+    "policy_seed": 202611225,
+    "environment_seed": 202611225
+  },
+  {
+    "id": "layout026",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout026/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.3951243303690723,
+      0.3859713490501013,
+      0.21890432058082646
+    ],
+    "pose": {
+      "position": [
+        2.8482486762011043,
+        1.0672982604281709,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.32589182208672257,
+        0,
+        0,
+        0.9454070659229261
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.848247528076172,
+        1.0672974586486816,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3258918204377441,
+        -1.2719860581197305e-05,
+        -5.201818422955749e-06,
+        0.9454070663914669
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout026",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "bf3c751fe37879d6444f18faea86345eb74466350bac42de2ea5476ff9682ea9",
+    "scene_sha256": "225f87b93a35c21efb89e8982ae12e29080cc648731050f87874b0420a56d691",
+    "policy_seed": 202611226,
+    "environment_seed": 202611226
+  },
+  {
+    "id": "layout027",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout027-batch0/layout027/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.2813361914223319,
+      0.2992360420648111,
+      0.419427766512857
+    ],
+    "pose": {
+      "position": [
+        2.755117559578474,
+        1.0822621763804525,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3294674121894013,
+        0,
+        0,
+        0.9441669472636813
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7551181316375732,
+        1.0822620391845703,
+        0.8217487931251526
+      ],
+      "quaternion_wxyz": [
+        -0.32946770632836964,
+        -1.6424654827603486e-07,
+        -6.996337330467782e-08,
+        0.9441668446237093
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout027",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "b9bcb5484ed0fc9a1d2992494006be3c4e702952cd90f96ff9d6da363fa7ad46",
+    "scene_sha256": "b4bdf6fc0485b5a102644cabfcc2e4346303eb072644893fdf474626c131f25e",
+    "policy_seed": 202611227,
+    "environment_seed": 202611227
+  },
+  {
+    "id": "layout028",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout028/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.3432485695095142,
+      0.4821773991273303,
+      0.17457403136315547
+    ],
+    "pose": {
+      "position": [
+        2.8469511691464553,
+        1.063660830065512,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.32192035075407355,
+        0,
+        0,
+        0.946766754681624
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8465194702148438,
+        1.063278079032898,
+        0.8314306735992432
+      ],
+      "quaternion_wxyz": [
+        -0.3219076745886355,
+        -0.005358963200759728,
+        -0.00222329214231589,
+        0.946753287570949
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout028",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "d7a85b8c9be3cd7f779ecb39ec75129d28548e606416f11c59d83bd3b35c911e",
+    "scene_sha256": "90cd4a4de7040e21f9a51a29d2b40bcb27636492211953b74aaf16d8ed1b2ecd",
+    "policy_seed": 202611228,
+    "environment_seed": 202611228
+  },
+  {
+    "id": "layout029",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout029/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.9287674522836923,
+      0.05151539529437404,
+      0.01971715242193366
+    ],
+    "pose": {
+      "position": [
+        2.799134084447913,
+        1.0822367984576398,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3396533286683834,
+        0,
+        0,
+        0.9405506984338947
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.799133539199829,
+        1.082236886024475,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3396533787373916,
+        -6.056961452086361e-08,
+        -3.456359229450962e-08,
+        0.9405506803528821
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout029",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "5064f5c0bdfe92ebee580b56a104187e207a1b4ea6d569dd194fada99468d2df",
+    "scene_sha256": "822f2b741c2ad2be6789d27f2dd83409b7ffb9c4f80d4eb1dc6afdff98961c6d",
+    "policy_seed": 202611229,
+    "environment_seed": 202611229
+  },
+  {
+    "id": "layout030",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout030-batch0/layout030/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.2658136114275943,
+      0.6590897685109466,
+      0.07509662006145917
+    ],
+    "pose": {
+      "position": [
+        2.7379523947378273,
+        1.0825817866283312,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.31460249509534166,
+        0,
+        0,
+        0.9492235090218665
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7372443675994873,
+        1.0819631814956665,
+        0.8215746283531189
+      ],
+      "quaternion_wxyz": [
+        -0.3146037036443687,
+        -0.008628422759739199,
+        -0.0036573707986670965,
+        0.9491768452784585
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout030",
+      "drift10_15_m": 3.5165326041534835e-05,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "a116d465b9d94e502aa3d254c3ea9fa3100cd32308320bcc0263d91630865d8e",
+    "scene_sha256": "a06de64c95156b690883ae4e9527156390a29c1e3b434a9c5c5543d7a6f63487",
+    "policy_seed": 202611230,
+    "environment_seed": 202611230
+  },
+  {
+    "id": "layout031",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout031/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.3505381576249883,
+      0.14059205279108253,
+      0.5088697895839291
+    ],
+    "pose": {
+      "position": [
+        2.8637583904147474,
+        1.0627766965761416,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3359951317397141,
+        0,
+        0,
+        0.9418637223331261
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8637583255767822,
+        1.0627764463424683,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.335995130304279,
+        -4.435059716945577e-08,
+        3.4236163997255086e-08,
+        0.9418637228451935
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout031",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "d8f056f283b90599e95ad5ad3bcd8547c4e2e2d82bd9c7042ac4edb03f61743d",
+    "scene_sha256": "3a35b8e4605e7fdba5d806208f7487aa3462a580d06b2a753202a7d2ed3551f9",
+    "policy_seed": 202611231,
+    "environment_seed": 202611231
+  },
+  {
+    "id": "layout032",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout032/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.3325585568752763,
+      0.3310336430410393,
+      0.3364078000836844
+    ],
+    "pose": {
+      "position": [
+        2.7499734952886006,
+        1.0863930374415827,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3281571279928639,
+        0,
+        0,
+        0.9446231520280853
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7499735355377197,
+        1.0863927602767944,
+        0.8217487931251526
+      ],
+      "quaternion_wxyz": [
+        -0.3281570582959424,
+        -5.484980324334074e-08,
+        5.887062934502201e-09,
+        0.9446231762404258
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout032",
+      "drift10_15_m": 1.1920928955078125e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "617a3637e767dd6ce0f70a230bcf5740694fa18d3fa82d9f9582db549bd72f86",
+    "scene_sha256": "fecae2edde97a8fe584d2ada16c0e68ae12a332b3f141b8a0540c093fba0da73",
+    "policy_seed": 202611232,
+    "environment_seed": 202611232
+  },
+  {
+    "id": "layout033",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout033/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.24027103409799627,
+      0.2906412795717924,
+      0.4690876863302113
+    ],
+    "pose": {
+      "position": [
+        2.8637594999661693,
+        1.054813413938842,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.32982146791467243,
+        0,
+        0,
+        0.9440433249076076
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.863759994506836,
+        1.0548131465911865,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3298219956483682,
+        4.14813223002988e-07,
+        -1.1520067496104682e-08,
+        0.9440431405324418
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout033",
+      "drift10_15_m": 1.3328003749250113e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "fb8fbdd5a4ee1809e4f9568ecd8e373ca75b47955d5c41c81e0e40cb40898d59",
+    "scene_sha256": "dfd60a6afef8a3b1ec0f059acb58faf5ff578eeb1429da64fe196796195cce86",
+    "policy_seed": 202611233,
+    "environment_seed": 202611233
+  },
+  {
+    "id": "layout034",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout034-batch0/layout034/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.42367778491761776,
+      0.2659736783854135,
+      0.31034853669696877
+    ],
+    "pose": {
+      "position": [
+        2.8231013951476593,
+        1.0437491194393271,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3308373761323483,
+        0,
+        0,
+        0.9436877823485176
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.823101282119751,
+        1.0437490940093994,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3308371930807486,
+        -1.4223313748433095e-07,
+        -1.0859414258847222e-07,
+        0.9436878465225775
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout034",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "87f6548c17ff89b9847acc16a9f5cde77756742013e56885ebc96d6385936b39",
+    "scene_sha256": "b56dfd5bd9d60f46ecf98e8a7fbf9d47f11e005f5278c9e02bd72ad9863b68a1",
+    "policy_seed": 202611234,
+    "environment_seed": 202611234
+  },
+  {
+    "id": "layout035",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout035/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.500395578823963,
+      0.3313354736377166,
+      0.16826894753832042
+    ],
+    "pose": {
+      "position": [
+        2.8144980813663536,
+        1.050011512426603,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3281446874246292,
+        0,
+        0,
+        0.9446274737244267
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8144984245300293,
+        1.050011396408081,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.328144861527635,
+        6.450090197922624e-07,
+        3.7362816745802413e-07,
+        0.9446274132442133
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout035",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "cdf62c63e4f2a0177412dc8d03bd398fc717e752630271942bac143972f66a16",
+    "scene_sha256": "15a38cb597cfa35b8748eb5d4e7c0a8c41a8ac9ada7cabec28d78a213d83673b",
+    "policy_seed": 202611235,
+    "environment_seed": 202611235
+  },
+  {
+    "id": "layout036",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout036/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.34188694368562667,
+      0.454122570418975,
+      0.20399048589539848
+    ],
+    "pose": {
+      "position": [
+        2.8484667672235666,
+        1.0634352986699769,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3230790680687804,
+        0,
+        0,
+        0.9463719753753322
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8480117321014404,
+        1.0630375146865845,
+        0.8314411640167236
+      ],
+      "quaternion_wxyz": [
+        -0.323078506909848,
+        -0.00555933761526875,
+        -0.0022979873902901917,
+        0.9463530479647314
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout036",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "f1d685878a8093ac9feab68896d64684e8dca9fd515386b8158063d86b5b9790",
+    "scene_sha256": "da91d1006b0d579cae60a9e2a2bb7efe46bba7affdb4f7f728d5af5f7db80836",
+    "policy_seed": 202611236,
+    "environment_seed": 202611236
+  },
+  {
+    "id": "layout037",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout037/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.4102090995155642,
+      0.05334639310960548,
+      0.5364445073748303
+    ],
+    "pose": {
+      "position": [
+        2.8640642074881244,
+        1.0670603024048526,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3395781847777926,
+        0,
+        0,
+        0.940577831135212
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8640642166137695,
+        1.0670603513717651,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.33957807990037026,
+        9.694394406190611e-08,
+        -1.2545249435079872e-08,
+        0.9405778689992491
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout037",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "081daa9a5656c468db50b42e80eb21e06005ccfbbd1635d89643c9234d14efb9",
+    "scene_sha256": "c6005415ded5ca05725b53711b607ec96951a979df051f2364caabb351ac7f46",
+    "policy_seed": 202611237,
+    "environment_seed": 202611237
+  },
+  {
+    "id": "layout038",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout038/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.47358598705160165,
+      0.034546027305636405,
+      0.49186798564276196
+    ],
+    "pose": {
+      "position": [
+        2.8313870081559793,
+        1.046657972360816,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3403496459096719,
+        0,
+        0,
+        0.9402989516792842
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8313870429992676,
+        1.046657681465149,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3403492435497018,
+        -1.5104159511571086e-07,
+        -1.1856152330877659e-07,
+        0.9402990973169704
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout038",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "f6ee636de5488ea2ce203acc8d723aba0118ce6db87224e7d1f06e9a960a5e00",
+    "scene_sha256": "3c8c2a6f08536f31f9a85cd5896d34656fd4a8e807647a9db3fec3772f8360df",
+    "policy_seed": 202611238,
+    "environment_seed": 202611238
+  },
+  {
+    "id": "layout039",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout039/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.4454033929740732,
+      0.06419141055423387,
+      0.49040519647169284
+    ],
+    "pose": {
+      "position": [
+        2.861087348959392,
+        1.0698517745063751,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3391330623781704,
+        0,
+        0,
+        0.9407384152898212
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8610873222351074,
+        1.0698516368865967,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3391329095776722,
+        -1.9065098995545112e-07,
+        -1.5675261925499466e-07,
+        0.9407384703738451
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout039",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "585148b7d2a7e0eb7335d73f488553961499f77b6fe2a3105e928a75278ac5e4",
+    "scene_sha256": "9d664491009782ace74f460d2e332f86a07abc74bba73fc5646f51f47a526e62",
+    "policy_seed": 202611239,
+    "environment_seed": 202611239
+  },
+  {
+    "id": "layout040",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout040/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.04029502183960278,
+      0.16969393053533943,
+      0.7900110476250578
+    ],
+    "pose": {
+      "position": [
+        2.883680516682582,
+        1.0386997974509675,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.33479887418296755,
+        0,
+        0,
+        0.9422896125108339
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.883943557739258,
+        1.038379192352295,
+        0.8313536643981934
+      ],
+      "quaternion_wxyz": [
+        -0.33487636404956395,
+        0.0013896934879608228,
+        -0.003912788541943175,
+        0.9422529276360884
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout040",
+      "drift10_15_m": 2.6656007498500226e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "fb731ebac069f01bbd665ff314509933263dcff8749165353e9fce8fb7ab8923",
+    "scene_sha256": "dfb196486127f4663e6d3b28a78e67c6b8e6768c2710aa6a525148c0c37a66f0",
+    "policy_seed": 202611240,
+    "environment_seed": 202611240
+  },
+  {
+    "id": "layout041",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout041/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.24258909959126998,
+      0.3123486068479719,
+      0.44506229356075816
+    ],
+    "pose": {
+      "position": [
+        2.7571253880182613,
+        1.079295458006716,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3289271592436983,
+        0,
+        0,
+        0.9443552953798008
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7571256160736084,
+        1.07929527759552,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.3289271167937313,
+        -2.6867108473784436e-07,
+        1.7338765793570843e-08,
+        0.9443553101654539
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout041",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "33e3beee718d990bdd78b562d645bc06cdd8b8c5121959f755cfd85f5ee004d4",
+    "scene_sha256": "e58f99ffab89232d1c3aa7662561b9c67ba7d01b9486a2a49e5a4bfd53bad3a9",
+    "policy_seed": 202611241,
+    "environment_seed": 202611241
+  },
+  {
+    "id": "layout042",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout042-batch1/layout042/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.19118625181093665,
+      0.7336691299398155,
+      0.0751446182492478
+    ],
+    "pose": {
+      "position": [
+        2.844694174914415,
+        1.0528687272805053,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3115119300279911,
+        0,
+        0,
+        0.9502422414575328
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8443992137908936,
+        1.0526098012924194,
+        0.8313733339309692
+      ],
+      "quaternion_wxyz": [
+        -0.3115066634431662,
+        -0.0035969322121733667,
+        -0.0015385339886822723,
+        0.9502359147192516
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout042",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "dfb3c77284a97e3a7fd66d76098c4f8dc752c625b53f8efb6767ec23bfa87f66",
+    "scene_sha256": "a1374b51f28aaa5c6006ff2b69cd7f0655b0b2fd1b9c9328a65a4db5d0742aa0",
+    "policy_seed": 202611242,
+    "environment_seed": 202611242
+  },
+  {
+    "id": "layout043",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout043-batch0/layout043/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.38430016197163563,
+      0.17455337121949135,
+      0.44114646680887304
+    ],
+    "pose": {
+      "position": [
+        2.830449954031844,
+        1.0402886381941505,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.33459907007148026,
+        0,
+        0,
+        0.9423605797715122
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8304502964019775,
+        1.0402884483337402,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3345987859527659,
+        -2.179531250377755e-07,
+        -5.2537191341533426e-08,
+        0.9423606806519916
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout043",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "7e207a721d27bd5221fde134817f49d928ae31800bd1e10eafe5d342dcbaaef8",
+    "scene_sha256": "1b39ae3b37b582a7653ad58ccb3a7b97084dde950fd92aafc0f86aa030f04dee",
+    "policy_seed": 202611243,
+    "environment_seed": 202611243
+  },
+  {
+    "id": "layout044",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout044/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.037926399018219994,
+      0.13181746598828623,
+      0.8302561349934937
+    ],
+    "pose": {
+      "position": [
+        2.8857632806291234,
+        1.0383539433696367,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.33635571241745466,
+        0,
+        0,
+        0.9417350130074524
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8860156536102295,
+        1.0380476713180542,
+        0.8313479423522949
+      ],
+      "quaternion_wxyz": [
+        -0.33640565195204714,
+        0.0013538250120489496,
+        -0.00379178976249918,
+        0.9417085678823104
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout044",
+      "drift10_15_m": 2.384185791015625e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "1938ae5e081b134dd4d02c1ee10d40adbf92e727a33e9bc79bf942fac5c39107",
+    "scene_sha256": "aa6ce8f06b99492419c691edbd8b5ffdf419d6a25795fe52d2b4c0b9a970f78b",
+    "policy_seed": 202611244,
+    "environment_seed": 202611244
+  },
+  {
+    "id": "layout045",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout045/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.29179185665914165,
+      0.25731863864061133,
+      0.45088950470024713
+    ],
+    "pose": {
+      "position": [
+        2.8618948452331905,
+        1.0586906001077472,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.33119373372353866,
+        0,
+        0,
+        0.9435627751995421
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8618950843811035,
+        1.0586904287338257,
+        0.8314642310142517
+      ],
+      "quaternion_wxyz": [
+        -0.33119366339961037,
+        -4.243820218754525e-07,
+        -2.0358323393229805e-08,
+        0.9435627998833809
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout045",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "9c424cbaf7f1b18a280e899dcf8a722898df406b6fc4de88495218f07695fe57",
+    "scene_sha256": "2840a3f5b6cdb8a416bb9f08695cc0572e0cb26105f75b0703ab423bcc24a381",
+    "policy_seed": 202611245,
+    "environment_seed": 202611245
+  },
+  {
+    "id": "layout046",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout046/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.6678732378056104,
+      0.23459492845038962,
+      0.09753183374400008
+    ],
+    "pose": {
+      "position": [
+        2.80784983252995,
+        1.0626642528481436,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3321291216655415,
+        0,
+        0,
+        0.9432339299143537
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8078503608703613,
+        1.062664270401001,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.33212925426438505,
+        -1.486277920007209e-07,
+        -5.538488643079379e-08,
+        0.9432338832239638
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout046",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "22d2d3f215cffd8a031d55e290aca393097b6ea12e15c60179eefc531933b4aa",
+    "scene_sha256": "97aacc9f1796ccab678175d3f9fdf63369cbd4a3ae35a30dc812c37b129a4fa1",
+    "policy_seed": 202611246,
+    "environment_seed": 202611246
+  },
+  {
+    "id": "layout047",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout047/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.027441437291503536,
+      0.02531817747944262,
+      0.9472403852290538
+    ],
+    "pose": {
+      "position": [
+        2.786509089053867,
+        1.0612920186251964,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3407282211324407,
+        0,
+        0,
+        0.9401618367727561
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7867419719696045,
+        1.0610229969024658,
+        0.8216109275817871
+      ],
+      "quaternion_wxyz": [
+        -0.34075908619853196,
+        0.0012093874848971712,
+        -0.003337776791423206,
+        0.9401439473831353
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout047",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "fc0011bd30f067ad9ef9609491cd8934f8249c58cd79da29ce7c332ac7bf8053",
+    "scene_sha256": "b50b508eb431d5361d27b941bdf1f9aa084a57af7a90db9754a9f57dccacf3be",
+    "policy_seed": 202611247,
+    "environment_seed": 202611247
+  },
+  {
+    "id": "layout048",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout048/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.3132533679742111,
+      0.3989899280102724,
+      0.28775670401551645
+    ],
+    "pose": {
+      "position": [
+        2.8239765056634094,
+        1.0357011258522923,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3253547379863507,
+        0,
+        0,
+        0.9455920338443176
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.823975086212158,
+        1.0357002019882202,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3253546374193882,
+        -2.4095659041338098e-06,
+        -9.99277074529506e-07,
+        0.9455920684433081
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout048",
+      "drift10_15_m": 1.1920928955078125e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "c259bd21df73f741cb608506e13b24a9d58e5454fe05fd151c1ae4b2a5cbb90a",
+    "scene_sha256": "28e6f4bd22c4b6ada30f17e6a934663df2301b290a0b0173e44da87dafcd6223",
+    "policy_seed": 202611248,
+    "environment_seed": 202611248
+  },
+  {
+    "id": "layout049",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout049/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.33892910036600504,
+      0.5378824128863592,
+      0.12318848674763581
+    ],
+    "pose": {
+      "position": [
+        2.7390519892792757,
+        1.0877697020147195,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3196182005357468,
+        0,
+        0,
+        0.9475464135789292
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.738346576690674,
+        1.0871531963348389,
+        0.8216543793678284
+      ],
+      "quaternion_wxyz": [
+        -0.319599003275314,
+        -0.008648808362126567,
+        -0.003612145030424959,
+        0.9475065317071013
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout049",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "1890173d716564ab522948684b64da71625ec366a743ddbb9ef2f0f3577ae112",
+    "scene_sha256": "c2a36d04b633645c3615106392d21e4af678a188af125d119c58eba034be3c9e",
+    "policy_seed": 202611249,
+    "environment_seed": 202611249
+  },
+  {
+    "id": "layout050",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout050/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.2245935799271466,
+      0.6963620904562943,
+      0.07904432961655916
+    ],
+    "pose": {
+      "position": [
+        2.738906472007492,
+        1.0795249167442231,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.31305834629558044,
+        0,
+        0,
+        0.9497338952647085
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.738172769546509,
+        1.0788788795471191,
+        0.8215541243553162
+      ],
+      "quaternion_wxyz": [
+        -0.3130252140908776,
+        -0.009020949970549091,
+        -0.003841238973230832,
+        0.9496942048302389
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout050",
+      "drift10_15_m": 0.0009630429789867053,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "5cc0c13da69430d7db831f5b5bdd2b5a37dcd2ca008811b7afe1312178445dcd",
+    "scene_sha256": "3a2025130130324ebd625c5fd2d9b34172e222d63a4247500d605ba25fb75503",
+    "policy_seed": 202611250,
+    "environment_seed": 202611250
+  },
+  {
+    "id": "layout051",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout051-batch1/layout051/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.714663784853236,
+      0.21024740285479526,
+      0.07508881229196877
+    ],
+    "pose": {
+      "position": [
+        2.729741318780851,
+        1.1156856413181189,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.33313098919937595,
+        0,
+        0,
+        0.9428805566109874
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7297418117523193,
+        1.1156854629516602,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.3331309015560349,
+        -2.1351296646981542e-07,
+        -1.501179485668968e-07,
+        0.9428805875763884
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout051",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "24954dab7b45d67fdc4e7c1beb5863008395cfe2d235042636ec778768c3eb8c",
+    "scene_sha256": "d5b339a47c39db4526477908cc20c3c8dbaca14b1b8041171557c53b424f578b",
+    "policy_seed": 202611251,
+    "environment_seed": 202611251
+  },
+  {
+    "id": "layout052",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout052/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.6474298763041728,
+      0.18854441742306133,
+      0.1640257062727657
+    ],
+    "pose": {
+      "position": [
+        2.7354781199834584,
+        1.1103487242835415,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.33402372060245494,
+        0,
+        0,
+        0.9425646683781931
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.735478162765503,
+        1.1103484630584717,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.3340232942055038,
+        -2.0406423018877694e-07,
+        -8.22766401532564e-08,
+        0.9425648194835489
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout052",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "dabefb61737e2e050c54d9fb3355b93c6f282abe8619af865b323e4195f9f92d",
+    "scene_sha256": "d33bbac4caa29f5f53942c80983c7b0e26f25265f1bcc9db1defc0593b2e31ef",
+    "policy_seed": 202611252,
+    "environment_seed": 202611252
+  },
+  {
+    "id": "layout053",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout053/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.17269430561351634,
+      0.07423776111066488,
+      0.7530679332758188
+    ],
+    "pose": {
+      "position": [
+        2.879386469999287,
+        1.0486216943031443,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.338720652667206,
+        0,
+        0,
+        0.9408869854858776
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8797597885131836,
+        1.0481699705123901,
+        0.8314307332038879
+      ],
+      "quaternion_wxyz": [
+        -0.3387258132174699,
+        0.001988064413367016,
+        -0.005517793585219703,
+        0.9408668476538021
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout053",
+      "drift10_15_m": 1.1920928955078125e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "dc53a1dd6945cdc86a8db2168858da4919d30783fecb8ef678f9992d09c7ecee",
+    "scene_sha256": "3de465233100ee5962f86170be6529957437d6846e547018f29fca08bb2875c5",
+    "policy_seed": 202611253,
+    "environment_seed": 202611253
+  },
+  {
+    "id": "layout054",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout054/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.2813359749136537,
+      0.33482608934687924,
+      0.383837935739467
+    ],
+    "pose": {
+      "position": [
+        2.8586882471900132,
+        1.058204622825622,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.328000810391166,
+        0,
+        0,
+        0.944677441449058
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8586885929107666,
+        1.0582044124603271,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.32800098380966053,
+        -2.850738288757732e-07,
+        -3.242213501367599e-09,
+        0.9446773812364799
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout054",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "de5867f3b2c636ad5e5ed7a78e409280a874b43306906bf526ee56f8ece5a672",
+    "scene_sha256": "0069266fc622056f05a0bb42746e63327f687e97fcc2f07c52210f75a83dfa06",
+    "policy_seed": 202611254,
+    "environment_seed": 202611254
+  },
+  {
+    "id": "layout055",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout055/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.5088433910975416,
+      0.47392520277180994,
+      0.017231406130648403
+    ],
+    "pose": {
+      "position": [
+        2.730574382366632,
+        1.100751940523871,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32226123217623637,
+        0,
+        0,
+        0.9466507794515641
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7298731803894043,
+        1.1001302003860474,
+        0.8216956853866577
+      ],
+      "quaternion_wxyz": [
+        -0.3222300835228487,
+        -0.008659242998717757,
+        -0.0035884987932709024,
+        0.9466149763552012
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout055",
+      "drift10_15_m": 1.3328003749250113e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "0e3117202caf8caf60c669efe412b0fa9ccb17292ceb0efe907482134e304bcb",
+    "scene_sha256": "96f871f5d0f368f8319f5be7b0c79f27faaaae884801667a2bdf1fb06a4e7a01",
+    "policy_seed": 202611255,
+    "environment_seed": 202611255
+  },
+  {
+    "id": "layout056",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout056/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.6325037073130798,
+      0.08423708911588447,
+      0.28325920357103557
+    ],
+    "pose": {
+      "position": [
+        2.847167575857024,
+        1.0845318813156921,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.33831010863413336,
+        0,
+        0,
+        0.9410346807615333
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.847167491912842,
+        1.0845317840576172,
+        0.8314642310142517
+      ],
+      "quaternion_wxyz": [
+        -0.3383098843400169,
+        -1.1491191584309529e-07,
+        -6.491109236807344e-08,
+        0.9410347613971691
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout056",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "c12e41245b829c8cb0186e4e865f0b72955bf14b415e76b30ec7bb5124cb93f7",
+    "scene_sha256": "88c0aa33235d88ec29be082d5822fcb0a0dccf6b7e82ae054e4a35c8916f723e",
+    "policy_seed": 202611256,
+    "environment_seed": 202611256
+  },
+  {
+    "id": "layout057",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout057-batch0/layout057/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.20192095593799114,
+      0.016256050011087556,
+      0.7818229940509214
+    ],
+    "pose": {
+      "position": [
+        2.7749347974582306,
+        1.074863838612855,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3410999437880223,
+        0,
+        0,
+        0.9400270359664173
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.775327682495117,
+        1.0744203329086304,
+        0.821724534034729
+      ],
+      "quaternion_wxyz": [
+        -0.34110410151365816,
+        0.0021528301734819156,
+        -0.005503999052204613,
+        0.9400069485100828
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout057",
+      "drift10_15_m": 2.6656007498500226e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "fd0a941895bfad5f952acdf6b4584072678f36f99baf73baa691f8a8974a3220",
+    "scene_sha256": "55e66adbd7de6f6eaca3fa1e2593d114534fb36f2ff15b0c242c97f18011d58a",
+    "policy_seed": 202611257,
+    "environment_seed": 202611257
+  },
+  {
+    "id": "layout058",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout058-batch0/layout058/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.1334467642392217,
+      0.3341511785716667,
+      0.5324020571891116
+    ],
+    "pose": {
+      "position": [
+        2.7635478721796134,
+        1.0708744824018197,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32802862961843404,
+        0,
+        0,
+        0.9446677818951232
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.763546943664551,
+        1.070873737335205,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.3280289573295086,
+        4.3071846053365684e-08,
+        7.783372505989583e-08,
+        0.9446676680999027
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout058",
+      "drift10_15_m": 2.384185791015625e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "3829dec45e08fca297ca6267a5ab5b96c58aa576cbcbfc1001841a985002c17a",
+    "scene_sha256": "c4a0da42bacc03b48c9d92b9a26acad65bda9805b1ac048162c3001417adaf91",
+    "policy_seed": 202611258,
+    "environment_seed": 202611258
+  },
+  {
+    "id": "layout059",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout059/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.7532495139830512,
+      0.023115802108108874,
+      0.2236346839088401
+    ],
+    "pose": {
+      "position": [
+        2.841937313670309,
+        1.093690769068333,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3408185660597961,
+        0,
+        0,
+        0.9401290895557611
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.841937303543091,
+        1.0936906337738037,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3408182474720517,
+        -2.032884205248089e-07,
+        -6.246993179282845e-08,
+        0.9401292050511112
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout059",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "c683a125c81f0c9ba9ca88f7408db03cb52bede766a05b15b12e533c923467be",
+    "scene_sha256": "379687db7b6cc2013b5a91719c541dbaf80907e5d0b2ba20db6ac5b347bb2dc9",
+    "policy_seed": 202611259,
+    "environment_seed": 202611259
+  },
+  {
+    "id": "layout060",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout060/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.7716086452370925,
+      0.22013023941189166,
+      0.008261115351015778
+    ],
+    "pose": {
+      "position": [
+        2.7253131241747908,
+        1.1201696850029004,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.33272436919731435,
+        0,
+        0,
+        0.9430241217181293
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7253129482269287,
+        1.1201695203781128,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.3327245702691423,
+        -3.119985035510074e-07,
+        -3.1391030394918633e-09,
+        0.9430240507744844
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout060",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "cbbafc0df806b44bb8801cf43067f32a0ac8af2b3b15fc03c810159d9e1da8dd",
+    "scene_sha256": "313aeb560488e7cafd9ae7e0de06f0dae22136a3a1e3c2ceb766dcb6640d0c6c",
+    "policy_seed": 202611260,
+    "environment_seed": 202611260
+  },
+  {
+    "id": "layout061",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout061/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.2750774201486009,
+      0.18805858975455486,
+      0.5368639900968444
+    ],
+    "pose": {
+      "position": [
+        2.8665573878262696,
+        1.0570922194442782,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3340437012310082,
+        0,
+        0,
+        0.942557587454416
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8665573596954346,
+        1.0570920705795288,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3340436479442898,
+        -2.521219286623377e-07,
+        2.4104095816726485e-09,
+        0.9425576063392666
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout061",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "00cb3f28193078390fb8d36c66dbcd1d42304752eed9d62d268707d6cf897783",
+    "scene_sha256": "76be1c5bc500565d6d93e4ac6f425505e3622c599f0e23a9cb6dcc74446bb4ce",
+    "policy_seed": 202611261,
+    "environment_seed": 202611261
+  },
+  {
+    "id": "layout062",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout062-batch2/layout062/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.4361280255145202,
+      0.39911631477385556,
+      0.16475565971162423
+    ],
+    "pose": {
+      "position": [
+        2.8447546035847817,
+        1.0705526794557698,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.32534952336010664,
+        0,
+        0,
+        0.9455938280516384
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8447532653808594,
+        1.0705517530441284,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3253494365392301,
+        -7.639566941548513e-06,
+        -3.159782517335969e-06,
+        0.9455938578878664
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch3/layout062",
+      "drift10_15_m": 1.7881393432617188e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "0c8ea5f083cf3e39c1afdd830dd445a7ab54e933bd48149c6f417373ef45bfed",
+    "scene_sha256": "d8b110b063ba21f4073125e4e685104afcac095f220ffe7337a2ad88c7348ec0",
+    "policy_seed": 202611262,
+    "environment_seed": 202611262
+  },
+  {
+    "id": "layout063",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout063/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.28937196693348294,
+      0.32406661394342356,
+      0.38656141912309333
+    ],
+    "pose": {
+      "position": [
+        2.8294203282462402,
+        1.0335195967250732,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.32844427258856,
+        0,
+        0,
+        0.9445233505868299
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.829420328140259,
+        1.0335193872451782,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.32844442244171285,
+        -7.275411180747946e-08,
+        -3.506599100216615e-08,
+        0.9445232984775564
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout063",
+      "drift10_15_m": 1.1920928955078125e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "b443e86f078eb42f720e62fc5b723ac13f15349110f0f664f226cf812f7face3",
+    "scene_sha256": "8572ea342225cae52d25db26b01074527bfdd0d77c18acfba5eaeef75efe4368",
+    "policy_seed": 202611263,
+    "environment_seed": 202611263
+  },
+  {
+    "id": "layout064",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout064/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.6803540896878121,
+      0.030286829147145502,
+      0.28935908116504244
+    ],
+    "pose": {
+      "position": [
+        2.7412271648111948,
+        1.1122439248084848,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.34052438761290743,
+        0,
+        0,
+        0.940235683986124
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.741227149963379,
+        1.11224365234375,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.3405238808937885,
+        -3.718650572255664e-08,
+        -1.8934640186013635e-08,
+        0.9402358675040169
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout064",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "7bb19f43c64d6235036d5b09ba7d0cce479d309fc12561028c297992744129ae",
+    "scene_sha256": "752ef4a599627a58620a168ad7710095592767eb16f34e69e785b735e0cefb79",
+    "policy_seed": 202611264,
+    "environment_seed": 202611264
+  },
+  {
+    "id": "layout065",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout065/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.20023264878641372,
+      0.3195248694142091,
+      0.4802424817993772
+    ],
+    "pose": {
+      "position": [
+        2.835798251065723,
+        1.0265469240798821,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3286314432650831,
+        0,
+        0,
+        0.9444582439142074
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8357982635498047,
+        1.0265469551086426,
+        0.8385629653930664
+      ],
+      "quaternion_wxyz": [
+        -0.32863263780756735,
+        -1.3561201783320372e-07,
+        -4.3671772739094e-08,
+        0.9444578282631895
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout065",
+      "drift10_15_m": 4.805480091749757e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "1cd05044dc32d9006e27e40616e9779725c486df2b866829648cf55f07909726",
+    "scene_sha256": "c5d5e0aeee211193aaf7b85b882e82b21d25a26d62474a357ffe0482ef8b7e7b",
+    "policy_seed": 202611265,
+    "environment_seed": 202611265
+  },
+  {
+    "id": "layout066",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout066/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.3152466145152757,
+      0.04771383864797221,
+      0.637039546836752
+    ],
+    "pose": {
+      "position": [
+        2.870899020196629,
+        1.0596287515366125,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.33980933709010147,
+        0,
+        0,
+        0.9404943457705558
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.870898962020874,
+        1.0596287250518799,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.33980938064209004,
+        1.1748852201415104e-07,
+        -2.771209666572157e-08,
+        0.9404943300348093
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout066",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "aacb6b2b9c82b11301374d6b3a2525ee31cadc4ba8c8163c67e19779e062e6eb",
+    "scene_sha256": "81c147e4580967461956248d9c62fb297bc1af977e5830ae6d9c6763717f28f0",
+    "policy_seed": 202611266,
+    "environment_seed": 202611266
+  },
+  {
+    "id": "layout067",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout067/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.7264247450114499,
+      0.04210554376816897,
+      0.2314697112203811
+    ],
+    "pose": {
+      "position": [
+        2.8428250541003095,
+        1.0916790530036387,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3400394734299756,
+        0,
+        0,
+        0.9404111635393664
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.842824935913086,
+        1.0916789770126343,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.34003923777827966,
+        -2.8535393824810833e-07,
+        -1.0242945169859105e-07,
+        0.9404112487476288
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout067",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "1b963015f5fb82ea27db74f3d3dce3f24c8fffd8fbc8f09ebeec15995cf9e644",
+    "scene_sha256": "ff9307df37625be97f232f484854bddc0f3e6f94b240e03cda047279f3abc9b1",
+    "policy_seed": 202611267,
+    "environment_seed": 202611267
+  },
+  {
+    "id": "layout068",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout068/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.2507241985255327,
+      0.38380944340134415,
+      0.36546635807312317
+    ],
+    "pose": {
+      "position": [
+        2.8583172323054944,
+        1.056025062113905,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3259810017636643,
+        0,
+        0,
+        0.9453763200382999
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8583157062530518,
+        1.056024193763733,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.32598088687396504,
+        -9.329539901137415e-06,
+        -3.715561744622201e-06,
+        0.945376359600777
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout068",
+      "drift10_15_m": 1.1920928955078125e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "ae302f645f96c00f5830c0ff4fb1c712844e65ad02441ca13af23aa3bc22ec08",
+    "scene_sha256": "2595f54b0c5867df5ea0d307785d374604a809f959215d536cc7a8081b43e91a",
+    "policy_seed": 202611268,
+    "environment_seed": 202611268
+  },
+  {
+    "id": "layout069",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout069-batch1/layout069/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.40514297072895983,
+      0.043176853319844395,
+      0.5516801759511959
+    ],
+    "pose": {
+      "position": [
+        2.835670021520902,
+        1.0413557478819644,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3399955138231583,
+        0,
+        0,
+        0.9404270575542404
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.835669994354248,
+        1.0413556098937988,
+        0.8385629653930664
+      ],
+      "quaternion_wxyz": [
+        -0.3399952001047029,
+        7.811012743106614e-08,
+        -1.9841890150607998e-08,
+        0.9404271709737849
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch2/layout069",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "1d2d997e967892ff4f5d5b064ea19b5f8222dc4dd44743a7cc738e122071c378",
+    "scene_sha256": "f47c41a963d82388e4b3b2f9b9918e80bd4a259d87b9457b753e8082ab5dd1e1",
+    "policy_seed": 202611269,
+    "environment_seed": 202611269
+  },
+  {
+    "id": "layout070",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout070/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.15814193486145947,
+      0.10936919262034694,
+      0.7324888725181935
+    ],
+    "pose": {
+      "position": [
+        2.878609820207058,
+        1.0476359432909805,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.33727797161080336,
+        0,
+        0,
+        0.9414051040153235
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8789775371551514,
+        1.0471880435943604,
+        0.8314282894134521
+      ],
+      "quaternion_wxyz": [
+        -0.3372830471288052,
+        0.0019608926027439694,
+        -0.005471362472329376,
+        0.9413853436358594
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout070",
+      "drift10_15_m": 4.805480091749757e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "bed73144e9e4d367459104a89bf61df5cabcecdc97b83c7c5261fcbb89ef99b5",
+    "scene_sha256": "d26ae1cc0de7ed43f855cc6b574c05b571204023e6d1f180b175dd1c26df369a",
+    "policy_seed": 202611270,
+    "environment_seed": 202611270
+  },
+  {
+    "id": "layout071",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout071-batch0/layout071/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.6817899064335192,
+      0.06383057382572489,
+      0.25437951974075595
+    ],
+    "pose": {
+      "position": [
+        2.7394282969777586,
+        1.1124985878461657,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.33914787376618566,
+        0,
+        0,
+        0.9407330757020693
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7394282817840576,
+        1.1124986410140991,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.33914767017336916,
+        -1.413454653426359e-07,
+        -4.5334490215833046e-08,
+        0.9407331491001865
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout071",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "7b24950cdd35de6e4d82e891886d2e9bb5939af8cf02dd534d7cdb33e8338dda",
+    "scene_sha256": "110f98291fc69ea02e701e50df43c7cd64e2a11f3d405244fdac49d69480bd87",
+    "policy_seed": 202611271,
+    "environment_seed": 202611271
+  },
+  {
+    "id": "layout072",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout072/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.02399019963410734,
+      0.7400471644420712,
+      0.23596263592382138
+    ],
+    "pose": {
+      "position": [
+        2.855902157223433,
+        1.0398536422597526,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.311247471012117,
+        0,
+        0,
+        0.9503288966397694
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8556132316589355,
+        1.039597749710083,
+        0.8313724398612976
+      ],
+      "quaternion_wxyz": [
+        -0.3112188521867908,
+        -0.0035794104104649323,
+        -0.0015321612411531617,
+        0.9503302932910123
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout072",
+      "drift10_15_m": 4.805480091749757e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "ae2a665cf006b53a403ba0e88b1b38ef897e8f113fec4c8fac879f3873a21418",
+    "scene_sha256": "db92f310ca6c5fbba45c046cbc04a1c444f898d919c131e37dfea366d5c676e8",
+    "policy_seed": 202611272,
+    "environment_seed": 202611272
+  },
+  {
+    "id": "layout073",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout073/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.049812326566199834,
+      0.19863090408349784,
+      0.7515567693503022
+    ],
+    "pose": {
+      "position": [
+        2.776183521849741,
+        1.0637741694006972,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.333608859895684,
+        0,
+        0,
+        0.9427115829346226
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.776465892791748,
+        1.0634294748306274,
+        0.8216521739959717
+      ],
+      "quaternion_wxyz": [
+        -0.3336120559228942,
+        0.0014889367966142261,
+        -0.0042074736134170895,
+        0.9426998866956058
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout073",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "adeba51ded053d5b5bd5989e2cc0f9b0270da11c122a79cf49abe44af1bf0a85",
+    "scene_sha256": "2c1381c552fa810622f70e18000009dd8a1b3c5bf0582efcfb272a301c85d224",
+    "policy_seed": 202611273,
+    "environment_seed": 202611273
+  },
+  {
+    "id": "layout074",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout074/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.08683424896099197,
+      0.3009175739450073,
+      0.6122481770940007
+    ],
+    "pose": {
+      "position": [
+        2.8738209861299224,
+        1.0428882066389926,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.32939813714165084,
+        0,
+        0,
+        0.9441911179669136
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8741817474365234,
+        1.0424373149871826,
+        0.8314250707626343
+      ],
+      "quaternion_wxyz": [
+        -0.32940312402332195,
+        0.0018934759595853644,
+        -0.005415990962927721,
+        0.9441719460322658
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout074",
+      "drift10_15_m": 2.384185791015625e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "47c6e5a06b21a5f712dee89cb710ddd55f0b4975555abaab62b378a38b191476",
+    "scene_sha256": "74542b2e33fdc4092c9b15c3376d8af22406ba9bce613c21fa85de5d037eceea",
+    "policy_seed": 202611274,
+    "environment_seed": 202611274
+  },
+  {
+    "id": "layout075",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout075/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.3714113893783515,
+      0.28819124250287104,
+      0.34039736811877747
+    ],
+    "pose": {
+      "position": [
+        2.8255802247061585,
+        1.0397665446241335,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3299223871256128,
+        0,
+        0,
+        0.9440080605976504
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.82558012008667,
+        1.0397664308547974,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3299220667915026,
+        -9.044105702370196e-08,
+        -8.003677934191308e-08,
+        0.9440081725514927
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout075",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "8a840ff818eac1e8561e4de1c5f321470a56678ab0325ba6fd59f10a7a0f7d96",
+    "scene_sha256": "47eef6b084a857390d47d602a8b7853007c0ab5ad7a49184a72d5f27d79ba7ba",
+    "policy_seed": 202611275,
+    "environment_seed": 202611275
+  },
+  {
+    "id": "layout076",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout076/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.09434122565880065,
+      0.7676598142541442,
+      0.13799896008705523
+    ],
+    "pose": {
+      "position": [
+        2.8496508998553485,
+        1.045458845369683,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.31010226144017705,
+        0,
+        0,
+        0.9507032068157171
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8493659496307373,
+        1.0452090501785278,
+        0.8313673734664917
+      ],
+      "quaternion_wxyz": [
+        -0.3100871549751562,
+        -0.003482698015705448,
+        -0.001495904213518792,
+        0.9507005782077388
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout076",
+      "drift10_15_m": 1.3328003749250113e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "5772aa186b30771a28a04a221cd5c9519d2f334f26cbdb294acbde041a6537c7",
+    "scene_sha256": "cebc35aca4979a1e2f073b09c8dba0dded8d1a1994c107c6bfc6aa8438162690",
+    "policy_seed": 202611276,
+    "environment_seed": 202611276
+  },
+  {
+    "id": "layout077",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout077/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.14017156341608297,
+      0.48390293783658067,
+      0.37592549874733655
+    ],
+    "pose": {
+      "position": [
+        2.755495347039761,
+        1.0720359474563343,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32184906698729104,
+        0,
+        0,
+        0.9467909896484071
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.754796028137207,
+        1.071421504020691,
+        0.8216913342475891
+      ],
+      "quaternion_wxyz": [
+        -0.3218348993764323,
+        -0.008658011976101715,
+        -0.003591692608048438,
+        0.9467494051311534
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout077",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "d0348d8c0721ddc4c9b0ce66aa1fc6beb6ff5f3c4d50045e76dfe58b7bec22d4",
+    "scene_sha256": "16327211ee8246afc9666c7d36de4d1e9d2ec7613a7e9b62a7e20fb74930ba2f",
+    "policy_seed": 202611277,
+    "environment_seed": 202611277
+  },
+  {
+    "id": "layout078",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout078/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.3140651633401787,
+      0.1280401559221845,
+      0.5578946807376369
+    ],
+    "pose": {
+      "position": [
+        2.866909935270221,
+        1.0598782194310479,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3365109210758066,
+        0,
+        0,
+        0.9416795633317696
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.866909980773926,
+        1.0598779916763306,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.33651082245451863,
+        -3.017048398690911e-07,
+        1.3177021329458682e-08,
+        0.9416795985742139
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout078",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "371a2479dc546b4e0a0eac80bcc1e09eba5530a6f59e1d69e097688cb018e40b",
+    "scene_sha256": "0486cd6823e38908ebfbbdb14d6e17f5aa499750e0ce9b844f8214ea10145d7a",
+    "policy_seed": 202611278,
+    "environment_seed": 202611278
+  },
+  {
+    "id": "layout079",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout079/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.391617619595575,
+      0.5622070937399722,
+      0.046175286664452704
+    ],
+    "pose": {
+      "position": [
+        2.7341855003019173,
+        1.0919831488205969,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3186123286451793,
+        0,
+        0,
+        0.9478851112003481
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7334816455841064,
+        1.0913665294647217,
+        0.8216379880905151
+      ],
+      "quaternion_wxyz": [
+        -0.3185927702029019,
+        -0.008645759306283035,
+        -0.0036220075422704083,
+        0.9478453347892908
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout079",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "b99f294aec6c35741fb568ab373a0b512ea7f94a8617972baf23880cb8dde8f6",
+    "scene_sha256": "6f805c9cb8de637dfbbeb73847af554abdaaae90b41c8d93639aab57c3976393",
+    "policy_seed": 202611279,
+    "environment_seed": 202611279
+  },
+  {
+    "id": "layout080",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout080/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.33000739673784635,
+      0.32206374037057883,
+      0.3479288628915749
+    ],
+    "pose": {
+      "position": [
+        2.7506039972247027,
+        1.0861558839644965,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32852681497330954,
+        0,
+        0,
+        0.9444946436287994
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7506039142608643,
+        1.086155652999878,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.3285269286911239,
+        5.710880575089276e-07,
+        3.1300187099135944e-07,
+        0.9444946040737094
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout080",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "ccfbfd0058d23e66ecd00bbbefda3e96fc28b732d02f6d744a9f474f0a768128",
+    "scene_sha256": "f99618dea020c088869ccaab5684d8c08a825012c10e009437f66fd85e56a4d4",
+    "policy_seed": 202611280,
+    "environment_seed": 202611280
+  },
+  {
+    "id": "layout081",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout081/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.15880827119239338,
+      0.3136961914339161,
+      0.5274955373736905
+    ],
+    "pose": {
+      "position": [
+        2.838950581619884,
+        1.0232908056587768,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.32887163108431916,
+        0,
+        0,
+        0.9443746344899039
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8389506340026855,
+        1.0232905149459839,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.32887175151094544,
+        -3.8290453390426913e-07,
+        -2.2904848884669377e-08,
+        0.9443745925521164
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout081",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "a8469c12c355d7f8bd3d12773ace1a9226b71927d7ebd48ca950889aa6fba4f5",
+    "scene_sha256": "21edd5b0641eee37ea50a144dd6d0699f8e585707e632a1c1ed467164f63eb85",
+    "policy_seed": 202611281,
+    "environment_seed": 202611281
+  },
+  {
+    "id": "layout082",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout082/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.6152264003282242,
+      0.20203264388482153,
+      0.1827409557869543
+    ],
+    "pose": {
+      "position": [
+        2.7370156109613393,
+        1.1078940415904353,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3334689305784367,
+        0,
+        0,
+        0.9427610897458983
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.737015962600708,
+        1.1078940629959106,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.33346887909298273,
+        -2.1448884697899963e-07,
+        -1.413542806077115e-07,
+        0.9427611079570496
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout082",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "ccbe853dc50aa5334e9f9b6a7a0846b9695533a50981a779210424bf273f6909",
+    "scene_sha256": "e5345854c6c32e5cf3039a04da8a4da7e32fdf3bdf9e4e3abbba83f1f39e9500",
+    "policy_seed": 202611282,
+    "environment_seed": 202611282
+  },
+  {
+    "id": "layout083",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout083/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.4398386596139446,
+      0.03772546112095484,
+      0.5224358792651006
+    ],
+    "pose": {
+      "position": [
+        2.833553377688689,
+        1.0440390175073975,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3402191959288908,
+        0,
+        0,
+        0.9403461589869441
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8335533142089844,
+        1.0440387725830078,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3402188907637354,
+        1.4323631582887625e-08,
+        -7.62328770346742e-08,
+        0.9403462693962727
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout083",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "85c0c7e58943615cefc48a4c377bdc005700e558ce3bd5f0709011fd4ecc2bdf",
+    "scene_sha256": "8c39fc855af7680a9684ba79eea1d2fb948e3d5f12643b7f08fbce38a43cc4c3",
+    "policy_seed": 202611283,
+    "environment_seed": 202611283
+  },
+  {
+    "id": "layout084",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout084/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.012687355062079079,
+      0.4149591632911262,
+      0.5723534816467948
+    ],
+    "pose": {
+      "position": [
+        2.7677814414460076,
+        1.0617982610431165,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3246957806112624,
+        0,
+        0,
+        0.9458185079883153
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.768090009689331,
+        1.0614023208618164,
+        0.8216757774353027
+      ],
+      "quaternion_wxyz": [
+        -0.32469539633862815,
+        0.0016182774133727156,
+        -0.004717490807101652,
+        0.9458054906032209
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout084",
+      "drift10_15_m": 5.331201499700045e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "657326c06dbf75362d30f49ab4c15902c23fe23c9158d2d7cdbd46c547cd4e47",
+    "scene_sha256": "410cb74a0fe5c1fa1b6123d632683b3a6f913cc09b50a43127821f654479e6b5",
+    "policy_seed": 202611284,
+    "environment_seed": 202611284
+  },
+  {
+    "id": "layout085",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout085/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.28078525072294225,
+      0.45715865245201753,
+      0.26205609682504033
+    ],
+    "pose": {
+      "position": [
+        2.747152767234491,
+        1.0828908443502048,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3229536954873017,
+        0,
+        0,
+        0.9464147666700342
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.746446371078491,
+        1.082275152206421,
+        0.8217080235481262
+      ],
+      "quaternion_wxyz": [
+        -0.3229375344284932,
+        -0.008661889164833908,
+        -0.003581934795227629,
+        0.9463738639018223
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout085",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "d97aa8227b21ba20639c7880b3bf61bbb797890cb726c4e0f2851fef5a56579c",
+    "scene_sha256": "884892d1400bb34437362ecfaa2fc96dcbdde3b5fe0a1b329dd4870ec14dab84",
+    "policy_seed": 202611285,
+    "environment_seed": 202611285
+  },
+  {
+    "id": "layout086",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout086/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.2916241948573583,
+      0.6139898076086692,
+      0.0943859975339725
+    ],
+    "pose": {
+      "position": [
+        2.843831958413139,
+        1.0601944429400862,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.31646982089811754,
+        0,
+        0,
+        0.9486025787761244
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8434977531433105,
+        1.0598974227905273,
+        0.8313983678817749
+      ],
+      "quaternion_wxyz": [
+        -0.3164358950615233,
+        -0.004071464403174133,
+        -0.0017164174584042191,
+        0.9486036060469805
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout086",
+      "drift10_15_m": 1.3328003749250113e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "014e46a4a57103c87dfa59e8db379bcc134522447194a33da25141477b39884b",
+    "scene_sha256": "00fe27eb0e13f1134f296fb7439bb172bbeaa656fde84336d4c33af25d0ea099",
+    "policy_seed": 202611286,
+    "environment_seed": 202611286
+  },
+  {
+    "id": "layout087",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout087/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.9768241801723194,
+      0.013249364553966476,
+      0.009926455273714132
+    ],
+    "pose": {
+      "position": [
+        2.7977588498940236,
+        1.085822741986009,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.3412232643170643,
+        0,
+        0,
+        0.9399822784972102
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7977583408355713,
+        1.0858228206634521,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.34122335428929274,
+        -8.781170885999077e-08,
+        -1.7710376237818087e-08,
+        0.939982245836354
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout087",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "639c284eef882f000dfac0c32ba599cc760a6dda06068c24b115d331aa766472",
+    "scene_sha256": "bad034dafb65348fb32f06f18002ca8e6583644a00b291155da1042e907592a0",
+    "policy_seed": 202611287,
+    "environment_seed": 202611287
+  },
+  {
+    "id": "layout088",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout088/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.9042026233518069,
+      0.05571241816388624,
+      0.040084958484307
+    ],
+    "pose": {
+      "position": [
+        2.829874520468601,
+        1.1056045743658458,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.339481080235278,
+        0,
+        0,
+        0.940612883264039
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.829874038696289,
+        1.105604648590088,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.33948115972601867,
+        -1.8007448295501565e-07,
+        -5.843186909535186e-09,
+        0.9406128545746358
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout088",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "679cf0186e7bb15240c47207f1b38f46dfc8ce12c675be12209ba49924553622",
+    "scene_sha256": "c59ee9c444739f8fd2c4b3e8bfc6579c580effcd59c441f81f3eccda13a24e3e",
+    "policy_seed": 202611288,
+    "environment_seed": 202611288
+  },
+  {
+    "id": "layout089",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout089/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.397657070394073,
+      0.3822196428903959,
+      0.22012328671553097
+    ],
+    "pose": {
+      "position": [
+        2.8482641171375436,
+        1.0674798720724186,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3260465799700071,
+        0,
+        0,
+        0.9453537050701508
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8482632637023926,
+        1.0674792528152466,
+        0.8314642906188965
+      ],
+      "quaternion_wxyz": [
+        -0.3260468306128,
+        2.671831487636662e-07,
+        2.739513520507115e-07,
+        0.9453536186249046
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout089",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "e9803ccc1cfee0fd9a4493aed3259a8d0cda99007364488b1eca88082c14d35f",
+    "scene_sha256": "22f223f991be47de742965e36e2a24ba08b6273e5b4425544261c0f4fe2bf1af",
+    "policy_seed": 202611289,
+    "environment_seed": 202611289
+  },
+  {
+    "id": "layout090",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout090-batch2/layout090/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.02426278136987096,
+      0.13691753462473857,
+      0.8388196840053905
+    ],
+    "pose": {
+      "position": [
+        2.7810729740639504,
+        1.0615186977165934,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.336146137468169,
+        0,
+        0,
+        0.941809839758128
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.781322717666626,
+        1.06121826171875,
+        0.821626603603363
+      ],
+      "quaternion_wxyz": [
+        -0.33612733093018277,
+        0.0013098129571326713,
+        -0.003669954948356072,
+        0.9418084907360127
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch3/layout090",
+      "drift10_15_m": 2.457562461863554e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "ac7e74ddf919425c77af477ff6ccc34a39c78f6438e29b48b1d5b0bf0cad58d1",
+    "scene_sha256": "f935c7781775ab97a91537d50b0ddea659fd46fc02a2ece0dfc756a2c5d1608b",
+    "policy_seed": 202611290,
+    "environment_seed": 202611290
+  },
+  {
+    "id": "layout091",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout091/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.15561464807545095,
+      0.004937583193911693,
+      0.8394477687306373
+    ],
+    "pose": {
+      "position": [
+        2.7787020225817654,
+        1.071203554750609,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.34156414512796435,
+        0,
+        0,
+        0.9398584652824078
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7790212631225586,
+        1.0708198547363281,
+        0.8216767311096191
+      ],
+      "quaternion_wxyz": [
+        -0.3415698620974479,
+        0.0017116456095605497,
+        -0.004706723706905158,
+        0.9398430434535252
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout091",
+      "drift10_15_m": 1.3328003749250113e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "bee036a562d14105cecccd16c6b29d7ba7d73e28eed3db8b6acc1f7d1d992412",
+    "scene_sha256": "63a2380c304482247244c4c67b91efce15a0803af4ab0f755c56d3d2b1e89fd3",
+    "policy_seed": 202611291,
+    "environment_seed": 202611291
+  },
+  {
+    "id": "layout092",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout092/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.2815402966269501,
+      0.48432836621774905,
+      0.23413133715530074
+    ],
+    "pose": {
+      "position": [
+        2.7457238573571736,
+        1.0830652947878403,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32183149182589577,
+        0,
+        0,
+        0.9467969639099602
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7450127601623535,
+        1.0824522972106934,
+        0.8216900825500488
+      ],
+      "quaternion_wxyz": [
+        -0.32180707142658854,
+        -0.008657760348014588,
+        -0.003592522578297163,
+        0.946758863569348
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout092",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "446b52da8cd75779be23ae61abe910ecb01770e4e1504b8872851d2e4429dc9d",
+    "scene_sha256": "6ba3e5d7c35468889bbf9f7fd4c33acfd3af01638bea327e1e315164e00dbf39",
+    "policy_seed": 202611292,
+    "environment_seed": 202611292
+  },
+  {
+    "id": "layout093",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout093-batch0/layout093/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.6359328334372186,
+      0.35953596576846253,
+      0.004531200794318895
+    ],
+    "pose": {
+      "position": [
+        2.727605985842686,
+        1.11017911828994,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32698209541219087,
+        0,
+        0,
+        0.9450305335172261
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.7276055812835693,
+        1.1101787090301514,
+        0.8217487931251526
+      ],
+      "quaternion_wxyz": [
+        -0.32698211658639625,
+        1.9987509386305632e-07,
+        1.62622377347677e-07,
+        0.9450305261908813
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout093",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "d285732d84d5b18522e2e1ca06c0207c2ccc75382f8040faaa078c90b0d8b238",
+    "scene_sha256": "50c85054aa4c3267b8b7c89e714477ce91ba10badb8873e8379fa0d5d6eceea3",
+    "policy_seed": 202611293,
+    "environment_seed": 202611293
+  },
+  {
+    "id": "layout094",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout094-batch0/layout094/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.17431045992429114,
+      0.3233785326184775,
+      0.5023110074572312
+    ],
+    "pose": {
+      "position": [
+        2.8373907689326945,
+        1.024541240528566,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.32847263006494704,
+        0,
+        0,
+        0.9445134892092417
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.837390661239624,
+        1.0245411396026611,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.3284735137042213,
+        -3.523700723918711e-07,
+        -7.035119006364891e-10,
+        0.9445131819062552
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout094",
+      "drift10_15_m": 3.5762786865234375e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "0154d6ecfece724f8876a2348184eeb788bebe7e85ea3d803c6d3311d7a32244",
+    "scene_sha256": "9939592b9eb559234dd9fac3676063074f227b0c0e9fbfd2795cb60131fb18be",
+    "policy_seed": 202611294,
+    "environment_seed": 202611294
+  },
+  {
+    "id": "layout095",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout095/trial.json",
+    "source": "pick--episode000",
+    "sample_weights": [
+      0.7982884760597805,
+      0.10258242139441164,
+      0.0991291025458078
+    ],
+    "pose": {
+      "position": [
+        2.805545128288207,
+        1.0722759092573735,
+        0.839063
+      ],
+      "quaternion_wxyz": [
+        -0.33755673394326524,
+        0,
+        0,
+        0.9413051850327585
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8055453300476074,
+        1.0722756385803223,
+        0.8385630249977112
+      ],
+      "quaternion_wxyz": [
+        -0.33755656795104066,
+        -9.454014574084636e-08,
+        -6.8764357945175e-08,
+        0.9413052445583743
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout095",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "33555f1b11809b083004558a6fca81d0c32ab1f58a127f2cab9a5455b8d010d1",
+    "scene_sha256": "2771dc650d4eafc42696b86d7f81974d0852a426cb93dd6a93a46f3417df01e4",
+    "policy_seed": 202611295,
+    "environment_seed": 202611295
+  },
+  {
+    "id": "layout096",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout096-batch0/layout096/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.35156174233796045,
+      0.32347487205987324,
+      0.3249633856021662
+    ],
+    "pose": {
+      "position": [
+        2.85442013777922,
+        1.0636343418706604,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.32846865970407496,
+        0,
+        0,
+        0.9445148699688156
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.8544201850891113,
+        1.0636342763900757,
+        0.8314642310142517
+      ],
+      "quaternion_wxyz": [
+        -0.32846893357188095,
+        -1.5970726349141316e-08,
+        1.5527159405254875e-08,
+        0.944514774727294
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout096",
+      "drift10_15_m": 5.960464477539063e-08,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "c052af565ab67ce288f726d84694a34a080c9e4df28be3fa82d87aaf0b178582",
+    "scene_sha256": "1a5b55ef8bf5e9e351d2c08e5b0800c011bc4c0b0027eb412d13720f3c5e6160",
+    "policy_seed": 202611296,
+    "environment_seed": 202611296
+  },
+  {
+    "id": "layout097",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout097/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.10358212413960227,
+      0.0032175354273881614,
+      0.8932003404330094
+    ],
+    "pose": {
+      "position": [
+        2.8877519824107694,
+        1.0429285155900017,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.3416346817111006,
+        0,
+        0,
+        0.9398328278221372
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.888028621673584,
+        1.0426026582717896,
+        0.8313587307929993
+      ],
+      "quaternion_wxyz": [
+        -0.341635824688128,
+        0.0014587736346257454,
+        -0.004009869129221549,
+        0.9398227259535237
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-probes/layout097",
+      "drift10_15_m": 0.0,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "3603393c5482ce9f0060c504b233ee8dc5830422edca630cfd122120e14dc6ae",
+    "scene_sha256": "4dc4df8a3442b12fd8105f2bb943771e5e31f89e40a95149c275e8b24f711ef7",
+    "policy_seed": 202611297,
+    "environment_seed": 202611297
+  },
+  {
+    "id": "layout098",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout098-batch2/layout098/trial.json",
+    "source": "pick--episode029",
+    "sample_weights": [
+      0.12680176821651987,
+      0.3320812144370229,
+      0.5411170173464573
+    ],
+    "pose": {
+      "position": [
+        2.764111061073199,
+        1.070347332647967,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.32811394994123655,
+        0,
+        0,
+        0.9446381507508362
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.764110565185547,
+        1.0703465938568115,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.32811388828340776,
+        3.038312504532653e-07,
+        1.506397889288257e-07,
+        0.9446381721672211
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch3/layout098",
+      "drift10_15_m": 5.960464477539062e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "203bec9cf9dd10b7bce4d8399ce7c169502fa1504d61b64e8510bf0fc408981b",
+    "scene_sha256": "aeffe1190959d1ab06384cbcdc3444276a5a1965c88d94ffdb9fd2b6762aa63b",
+    "policy_seed": 202611298,
+    "environment_seed": 202611298
+  },
+  {
+    "id": "layout099",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout099-batch0/layout099/trial.json",
+    "source": "pick--episode003",
+    "sample_weights": [
+      0.18451847958580797,
+      0.7985226870991786,
+      0.016958833315013352
+    ],
+    "pose": {
+      "position": [
+        2.8418675591828277,
+        1.0526244263859768,
+        0.8319642766269864
+      ],
+      "quaternion_wxyz": [
+        -0.308821719151277,
+        0,
+        0,
+        0.9511199428991329
+      ]
+    },
+    "accepted": true,
+    "source_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+    "packaging": "composed source sublayer with exact eraser transform override; primpaths and object/support/robot matrices verified",
+    "accepted_pose": {
+      "position_m": [
+        2.841590404510498,
+        1.0523827075958252,
+        0.8313620090484619
+      ],
+      "quaternion_wxyz": [
+        -0.30882064020626726,
+        -0.0033805335567853507,
+        -0.0014573888690046428,
+        0.951113168972624
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v14_replay7_step1800/rollouts/pick/r4-100-reset-replacements-batch1/layout099",
+      "drift10_15_m": 3.625608998714816e-07,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc",
+      "observations": [
+        10,
+        15
+      ]
+    },
+    "execution_lock_sha256": "9aeb6756384388010bc90b3626dbf4330ab0f6c0e04b0b89b3cfcf1dd5a8c20e",
+    "scene_sha256": "cfbd15d08a7e1a69bbc3477af3b20f6872158941488af08afbb1acdbd1d32625",
+    "policy_seed": 202611299,
+    "environment_seed": 202611299
+  }
+]

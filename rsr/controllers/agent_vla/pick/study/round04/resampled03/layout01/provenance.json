@@ -1,5 +1,0 @@
-{
-  "source": "/opt/zetta-rsr/code/rax/artifacts/pick-eraser-replay-20261117/episodes/000",
-  "checkpoint": "/opt/external/pi05-v18-replay-finetune/runs/rtc_v10_replay7/policies/1800",
-  "evaluator": "unscored"
-}

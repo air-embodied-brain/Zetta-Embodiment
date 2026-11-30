@@ -1,0 +1,27 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "stage": "C1 Contact",
+      "failure_stage": "C1 Contact and downstream R1 Release",
+      "risk": "VLA can close with the case outside the favorable forward, lateral or height relation in the gripper frame, causing edge contact or an unstable hold, resulting in Contact failure or case loss before Release.",
+      "status": "partially supported; refine check timing before physical closure",
+      "evidence_for": [
+        "Round2 corrected5 episodes:2 retained lifts and1 complete placement; matched pure episodes had0 retained lifts. Successful physical correction02 reduced7.8mm error to0.2mm and VLA then placed the case.",
+        "04 and07 checked in band and still missed grasp; position alone is insufficient.",
+        "09 second correction slid the case and consumed4 moves without converging; after-commit checks hold an already closing jaw command during translation."
+      ],
+      "evidence_against": [
+        "Three successful rule placements include2 episodes with no intervention; matched no-action trajectories also differ under renderer/RTC nuisance. Overall 3vs1 placements cannot all be attributed to correction.",
+        "Two corrections reached their feature target without retained grasp. Wrist orientation, closure and approach dynamics remain unresolved."
+      ],
+      "falsifier": "Prewrite open-jaw corrections reach their feature targets yet fail to improve Contact across diverse layouts; retire or replace positioning rather than further narrow a fitted target."
+    }
+  ],
+  "retired": [
+    {
+      "id": "H02",
+      "reason": "Round1 release translations lost the case in2/2 physical tests and disturbed the loaded phone in1; the hypothesized isolated release-pose mechanism is not supported over upstream hold quality."
+    }
+  ]
+}

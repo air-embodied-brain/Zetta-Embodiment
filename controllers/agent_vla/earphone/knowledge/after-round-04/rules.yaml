@@ -1,0 +1,52 @@
+{
+  "version": 5,
+  "parameters": {
+    "case_gripper_low_m": [
+      0.055,
+      -0.012,
+      -0.009
+    ],
+    "case_gripper_high_m": [
+      0.082,
+      0.002,
+      0.027
+    ],
+    "closing_lead": 0.12,
+    "open_jaw_max": -3.05,
+    "max_motions": 4,
+    "completion_error_m": 0.004,
+    "step_m": 0.01,
+    "interior_margin_m": 0.005
+  },
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "C1 Contact",
+      "hypotheses": [
+        "H01"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "ONLINE before each impending physical policy step: current committed state plus already available requested target; first requested closing lead>0.12 while measured jaw<-3.05, case distance<140mm and lift<15mm. Block the risk-bearing target before any physical write and retain the last open command. Rearm only after actual closure/reopening.",
+      "risk_criterion": "Same intrinsic bands x[55,82]mm,y[-12,2]mm,z[-9,27]mm from fresh favorable fitting evidence. Any component outside is a positive general risk; no episode-ID or score-based gate.",
+      "action": "Preserve every in-band case-in-gripper component, wrist orientation and last committed open-jaw command. For an out-of-band component, target5mm inside the nearest violated band edge, correcting all violated components together through stock10mm move_eef calls with fresh measured observations. The inherited4mm completion tolerance leaves at least1mm inside the edge; the inherited maximum4 motions is unchanged. Return fresh VLA ownership for Contact and downstream Release.",
+      "handback": "Resume fresh VLA from the measured corrected open-jaw state. A rejected request or incomplete correction returns to VLA with explicit receipts. Reached components and remaining risk are recorded.",
+      "implementation": "runtime/rule_v5.py"
+    }
+  ],
+  "stage_checks": [
+    {
+      "id": "S_R1",
+      "stage": "R1 Release",
+      "check_timing": "Retained closed-jaw case approaches the stand before opening; record current case/stand relation.",
+      "decision": "Explicit no-motion check. Release correction R02 is retired after2/2 unsuccessful executed tests; VLA retains Release ownership.",
+      "implementation": "runtime/rule_v5.py"
+    }
+  ],
+  "removed_rules": [
+    {
+      "id": "R02",
+      "reason": "No release improvement, case loss in2/2 physical executions, one phone regression, and wasted actions after hold loss."
+    }
+  ],
+  "revision_reason": "Retire slow full Contact ownership. Test a meaningful5mm interior margin instead of forcing violated components to a fixed median; preserve favorable progress coordinates. Prewrite online detection and fresh handback remain."
+}

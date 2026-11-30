@@ -1,0 +1,275 @@
+{
+  "sampling_seed": 20261117,
+  "layouts": [
+    {
+      "id": "layout-01",
+      "source_episode": "pourwater--episode004",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            0.00575,
+            -0.00761,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            -1.5944
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            -0.00456,
+            -0.00319,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-01",
+      "seal": "35b608c49c6a7f36546d0fcf70d17c303c0f91828630fe9ee12b9f56bbc58c48"
+    },
+    {
+      "id": "layout-02",
+      "source_episode": "pourwater--episode005",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            -0.00248,
+            -0.00703,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            2.3488
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            -0.00234,
+            -0.00345,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-02",
+      "seal": "d23ff917b667654940533805184a8a9e034791fb20a0ed0e19650be0b382d06b"
+    },
+    {
+      "id": "layout-03",
+      "source_episode": "pourwater--episode007",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            0.00331,
+            0.00675,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            1.406
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            -0.00046,
+            -0.00594,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-03",
+      "seal": "34c7404819b2de387d1ee1efe93842a62d1eae0bac6090a3c095309f5058565c"
+    },
+    {
+      "id": "layout-04",
+      "source_episode": "pourwater--episode012",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            0.00251,
+            0.00061,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            2.3545
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            0.00758,
+            0.00657,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-04",
+      "seal": "5723bf1070c0c3d9738acd8abe943f8024518823fc2c8027ebc64c37152c726f"
+    },
+    {
+      "id": "layout-05",
+      "source_episode": "pourwater--episode032",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            0.00175,
+            0.00663,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0.348
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            0.00132,
+            0.00302,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-05",
+      "seal": "ca81b3b49fcaa8acd89ac019703420f692fd6c84dc2f9b748dde50304edba78f"
+    },
+    {
+      "id": "layout-06",
+      "source_episode": "pourwater--episode058",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            0.00253,
+            0.00055,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            -2.2439
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            0.00184,
+            -0.0066,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-06",
+      "seal": "d1e5463a77857e359e59e33b26d92c44c3bfff7e5656d72e6cde871568844c03"
+    },
+    {
+      "id": "layout-07",
+      "source_episode": "pourwater--episode082",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            -0.00588,
+            -0.00519,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            -2.2773
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            0.00101,
+            0.00346,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-07",
+      "seal": "94f4e9b24d095d3ad3c5204f2e5a31642c48c6342186a1b1b3752bfef2c0e502"
+    },
+    {
+      "id": "layout-08",
+      "source_episode": "pourwater--episode108",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            0.00085,
+            -0.00536,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            -1.0306
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            -0.00683,
+            0.00511,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-08",
+      "seal": "cd4987c8f839854ca4b3d8cfa8c5b53880f6d01c90fa86a8a9c8de7d096e77a5"
+    },
+    {
+      "id": "layout-09",
+      "source_episode": "pourwater--episode136",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            0.00776,
+            -0.0024,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            -0.9229
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            -0.00396,
+            -0.00187,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-09",
+      "seal": "0a1ed177f9c137927c0d8237d012360c8c6deb4fa5d7ac3192a82ec306586a13"
+    },
+    {
+      "id": "layout-10",
+      "source_episode": "pourwater--episode160",
+      "changes": {
+        "kettle": {
+          "translation_m": [
+            0.00366,
+            -0.0017,
+            0
+          ],
+          "rotation_deg": [
+            0,
+            0,
+            0.6041
+          ]
+        },
+        "cup_red": {
+          "translation_m": [
+            0.00303,
+            -0.00019,
+            0
+          ]
+        }
+      },
+      "bundle": "/opt/zetta-rsr/controllers/agent_vla/water/runs/round-02/prepared/layout-10",
+      "seal": "a97193d9fc0734ca514e4821894b8e54be0f6e524a55ff98033e89cdc6517327"
+    }
+  ]
+}

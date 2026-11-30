@@ -1,0 +1,10 @@
+# Round4 full review
+Pure9/10, rule6/10;40 native motions executed, none after recorded stage onset. Full two-arm tables/ordered state evidence are TABLES.md/analysis.json. Unsupported reset probes were resampled before matching.
+
+Timing: corrected spatial/open-jaw cue excludes distant reset staging. All10 paired accepted reset poses are checked in the cohort. Stage ownership and fresh VLA handbacks work. Retain cue and measured preparation completion.
+
+Coverage and effect:00 is a failure-to-success pair;01/03/04/05 regress from pure success to rule failure. Six rule successes do not cancel these regressions. Fixed-target errors decrease by roughly9-11mm per call and eventually reach the band, including failed trials. Therefore the earlier moving-target bug is repaired, but the fixed object-frame XY hypothesis is insufficient. Extra correction magnitude toward the same already-achieved goal does not test a new mechanism.
+
+Revision: the successful fitting grasps show a consistent gripper-local eraser forward/lateral position, while vertical grasp coordinates vary substantially. Median gripper-local offsets from originals000/003/029 are forward66.29mm and lateral-3.56mm; the third coordinate is deliberately free. Revise H01/R01 to an orientation-conditioned finger capture plane. Solve only horizontal translation through current measured gripper rotation, preserving world height, rotation, jaw and VLA Contact ownership. Stock move_eef alone executes each positive decision; no motion feasibility filters, time windows or intervention-count caps are added. H02 retained. Prospective fitting-prefix audit precedes Round5 freeze.
+
+Robustness: current9/10 pure success and cumulative9/40 baseline failure22.5% do not qualify takeover. Regression after an achieved but wrongly specified entry target motivates changing pose coordinates rather than declaring VLA incapable. No separate viable stage-exit rollback warning is established. Round5 tests the revised contact-plane adjustment with the same checkpoint/physics/360-step budget.

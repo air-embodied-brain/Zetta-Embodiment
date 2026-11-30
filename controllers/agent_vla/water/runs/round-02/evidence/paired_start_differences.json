@@ -1,0 +1,192 @@
+{
+  "layout-01": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.3976779513888888
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.4843359375
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.8238932291666667
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.010599896311759949,
+    "first_requested_target_left_max_difference": 0.004806980490684509,
+    "first_requested_target_right_max_difference": 0.010599896311759949
+  },
+  "layout-02": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.4143836805555556
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.1756163194444444
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.8481640625
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.0063410066068172455,
+    "first_requested_target_left_max_difference": 0.0022577717900276184,
+    "first_requested_target_right_max_difference": 0.0063410066068172455
+  },
+  "layout-03": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.397734375
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.4809331597222222
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.3603732638888888
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.009853556752204895,
+    "first_requested_target_left_max_difference": 0.00608372688293457,
+    "first_requested_target_right_max_difference": 0.009853556752204895
+  },
+  "layout-04": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.5891362847222222
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.7406119791666667
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.5374913194444444
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.00572890043258667,
+    "first_requested_target_left_max_difference": 0.00572890043258667,
+    "first_requested_target_right_max_difference": 0.00376054213847965
+  },
+  "layout-05": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.3570095486111111
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.9640364583333333
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.5744140625
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.008115410804748535,
+    "first_requested_target_left_max_difference": 0.008115410804748535,
+    "first_requested_target_right_max_difference": 0.005232065916061401
+  },
+  "layout-06": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.8797873263888889
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.8591927083333334
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.8586067708333334
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.010166589170694351,
+    "first_requested_target_left_max_difference": 0.010166589170694351,
+    "first_requested_target_right_max_difference": 0.006555899977684021
+  },
+  "layout-07": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.4078819444444444
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.2979166666666666
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.8296527777777778
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.007597309537231922,
+    "first_requested_target_left_max_difference": 0.0037169456481933594,
+    "first_requested_target_right_max_difference": 0.007597309537231922
+  },
+  "layout-08": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.9332074652777778
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.6874869791666667
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.0860546875
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.006189450621604919,
+    "first_requested_target_left_max_difference": 0.006189450621604919,
+    "first_requested_target_right_max_difference": 0.0016918156761676073
+  },
+  "layout-09": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.623359375
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.4252604166666667
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 0.7162065972222222
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.009857043623924255,
+    "first_requested_target_left_max_difference": 0.00510918814688921,
+    "first_requested_target_right_max_difference": 0.009857043623924255
+  },
+  "layout-10": {
+    "reset_views": {
+      "front_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.3915277777777777
+      },
+      "left_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 1.081501736111111
+      },
+      "right_rgb": {
+        "matched_hash": false,
+        "mean_absolute_pixel_difference": 2.8245833333333334
+      }
+    },
+    "first_requested_target_max_abs_difference": 0.007904725149273872,
+    "first_requested_target_left_max_difference": 0.0032255947589874268,
+    "first_requested_target_right_max_difference": 0.007904725149273872
+  }
+}

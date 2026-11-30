@@ -1,0 +1,13 @@
+hypotheses:
+  - id: H02
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can keep sweeping near a spent mark while other ink remains, causing the active contact footprint to miss the remaining ink, resulting in incomplete coverage during Interaction."
+    desired: "The contact sweep reaches separated active ink patches until the board meets the success criterion."
+    evidence: "The camera sequences in both rounds retain whole separated marks after partial erasure. Round 2 L10 reached the second patch only in the rule arm and crossed the threshold, while L05 and L07 in both arms retained a separated mark."
+  - id: H03
+    stage: Interaction
+    failure_stage: Interaction
+    risk: "VLA can withdraw from or underpress the normal gap after reaching a viable pre-wipe pose, causing an incomplete contact sweep, resulting in no or limited erasure during Interaction."
+    desired: "The held eraser establishes and maintains physical board contact while its path crosses active ink."
+    revision: "All ten Round 2 adjustments reached 9 mm. Four ruled runs still never touched. In L01 and L08, clearance reopened to 127 mm and 72 mm within one second of fresh handback. L02 and L03 remained close but still did not touch. A viable pre-stage clearance alone does not ensure contact execution."

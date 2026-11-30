@@ -1,0 +1,32 @@
+{
+  "schema_version": "arx.scene_parameterization.v1",
+  "task_relevant_objects": [
+    "computer"
+  ],
+  "objects": {
+    "table": {
+      "prim_paths": [
+        "/Room/Room/desk"
+      ],
+      "translate_axes": [],
+      "rotate_axes": [],
+      "attached_objects": [
+        "computer"
+      ]
+    },
+    "computer": {
+      "prim_paths": [
+        "/PlacedRobot/Bodies/laptop_base",
+        "/PlacedRobot/Bodies/laptop_display"
+      ],
+      "translate_axes": [
+        "x",
+        "y"
+      ],
+      "rotate_axes": [
+        "z"
+      ],
+      "attached_objects": []
+    }
+  }
+}

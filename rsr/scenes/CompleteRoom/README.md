@@ -1,1 +1,0 @@
-Read RERENDER_GUIDE.md first. Use rerender_episode.py; do not restart VLA or physics for camera/light tuning. The baseline and tuned previews were tested. See motion_validation.json and MANIFEST.json.

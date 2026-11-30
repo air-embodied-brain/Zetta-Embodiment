@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/pen-episode002-canonical-corrected",
+  "executor": {
+    "kind": "codex",
+    "command": ["codex"],
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "sandbox": "danger-full-access",
+    "timeout_seconds": 43200,
+    "heartbeat_seconds": 30
+  },
+  "policy": {
+    "max_attempts": 3,
+    "retry_delay_seconds": 10,
+    "stop_on_failure": true
+  },
+  "acceptance": {
+    "required_files": [
+      "scene.blend",
+      "readme.md",
+      "frame_map.csv",
+      "verification.json",
+      "robot_bindings.json",
+      "fk_probe.json",
+      "real_rgb/front.mp4",
+      "real_rgb/left.mp4",
+      "real_rgb/right.mp4",
+      "sim_rgb/front.mp4",
+      "sim_rgb/left.mp4",
+      "sim_rgb/right.mp4",
+      "trajectory.npz",
+      "physics.json",
+      "dynamics.npz",
+      "portable_scene.zip"
+    ],
+    "required_checks": [
+      "robot_replay",
+      "video_alignment",
+      "visual_review",
+      "portable_bundle"
+    ],
+    "validator_command": [],
+    "validator_timeout_seconds": 300
+  },
+  "shared_context": "Run the canonical complete single-episode initialization for Pen episode002. Source is datasets/Pen/episode002 and normalized input is input_data/pen_generation/episode_002/generation.json. Reuse the verified reconstructed scene at runs/pen-episode002-initialization-v2/tasks/PenEpisode002/workspace/artifacts/scene.blend, but regenerate robot replay, dynamic rollout, all sim frames, and validation. Do not package the old static sim videos as episode output. Use Blender /opt/zetta-rsr/code/astra-real2sim-refinement/.runtime/blender-4.5.3-linux-x64/blender and Python /opt/zetta-rsr/code/astra-real2sim-refinement/.venv/bin/python. Official robot package is /opt/external/ARX_Model/AC one/URDF/extracted/acone; URDF is urdf/acone.urdf and meshes are meshes/*.STL. Camera conventions are in robot/arx_camera.md. Apply corrected T_BA_from_C0, measured T_GL_from_CL, and symmetry-derived T_GR_from_CR (right remains explicitly unvalidated). Full-robot arm joints map left SDK J1..6 to left_joint1..6 and right SDK J1..6 to right_joint11..16. The raw FK-vs-SDK ee_pose translation is a stable frame/tool convention offset, not an unresolved failure: FK minus SDK ee_pose is approximately [0.081734,0.249994,0.117500] m left and [0.079900,-0.250400,0.118474] m right; orientation residual is about 0.001 degrees. Use official whole-robot FK rooted at BA for placement/camera attachment, and record those offsets as diagnostics. SDK gripper maps linearly from 0 -> 0 m total jaw opening (closed) to 5 -> 0.044 m (open), clipping SDK values to [0,5]. The 0.145 m TCP offset is only the documented model TCP convention; do not conflate it with SDK ee_pose. Replay all 1,448 measured samples and all N-1 observed transitions in MuJoCo, producing a dynamic trajectory/physics cache and new full-length renders from the rollout in front/left/right views. Keep the robot visible. Check frame alignment using original per-camera frame timestamps; camera receipt timestamps are asynchronous. Report finite-state, actuator, contact, and penetration diagnostics. Insertion/contact success is not an initialization gate and must not cause the run to be blocked. Include evidence, provenance, and honest right-camera calibration caveat in the deliverable.",
+  "tasks": [
+    {
+      "id": "PenEpisode002Full",
+      "input_dir": "../input_data/pen_generation/episode_002",
+      "episode": 2,
+      "instruction": "Complete Pen episode002 initialization through measured robot replay, MuJoCo episode simulation, all-frame three-view rendering, visual/data checks, and portable packaging. Do not stop at static reconstruction, do not reuse existing static sim videos, and do not require successful pen insertion as an acceptance criterion. Maintain checkpoint.md by stage and report any physical or calibration limitations clearly."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "task": "ChargeEarphone",
+  "episode": "charge_earphone--episode074",
+  "scene": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode074/scene_charger_v7_phone160_case55_stock_lift29_fullclose",
+  "source_scene": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode074/scene_charger_v7_phone160_case55",
+  "dimensions_mm": {
+    "earphone": {
+      "body_width_without_loop": 54.999999701976776
+    },
+    "docked_phone": {
+      "body_length": 159.9999964237213
+    }
+  },
+  "pose_refit": {
+    "three_view_checks": {
+      "front": {
+        "frame_index": 0,
+        "status": "manual_silhouette_center",
+        "center_residual_px": [
+          -9.853547506444897,
+          -1.0663338156587656
+        ],
+        "iou": 0.46
+      },
+      "left": {
+        "frame_index": 0,
+        "status": "behind_view"
+      },
+      "right": {
+        "frame_index": 0,
+        "status": "matched",
+        "center_residual_px": [
+          7.87718075731911,
+          -12.303832628556279
+        ],
+        "iou": 0.5002664840575622
+      }
+    },
+    "grasp_time_s": 5.595432161,
+    "release_time_s": 9.286369894,
+    "original_release_center_charger_mm": [
+      31.53844212735546,
+      6.09856229913841,
+      55.30197475803489
+    ],
+    "decision": "multiview silhouette correction within existing grasp/release tolerance",
+    "pose_updates": {
+      "earphone": {
+        "xy_delta_mm": [
+          0.48761037680993485,
+          2.0320810419889432
+        ]
+      }
+    }
+  },
+  "preloaded_phone_support": {
+    "translation_charger_yz_mm": [
+      1.0730848000825037,
+      2.7954814781840644
+    ],
+    "gap_before_mm": {
+      "bottom_gap": 0.2500000000000141,
+      "back_gap": 0.19999999999990511,
+      "lip_gap": 0.5000000000000282
+    },
+    "gap_after_mm": {
+      "bottom_gap": 0.24999999999993083,
+      "back_gap": 0.19999999999987736,
+      "lip_gap": 0.5143568550401156
+    }
+  },
+  "scene_sha256": "333bf3be2a1798f6a87506875a086bcf2de1f7259bab0da76d567164a6101237",
+  "case_pose_adjustment_mm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 5.596269004,
+    "last_grasp_dispatch_s": 5.596269004,
+    "release_dispatch_s": 9.287053671,
+    "target_xy_adjustment_mm": [
+      0.9755734356572483,
+      0.7406158858487084
+    ],
+    "estimated_release_before_charger_mm": [
+      31.795953207111705,
+      -1.5073923341430984,
+      52.12026560199817
+    ],
+    "estimated_release_after_charger_mm": [
+      32.542595162083465,
+      -1.0003242385187017,
+      52.94831340026068
+    ],
+    "stock_grasp_point_above_table_mm": 19.61073585714268,
+    "right_hand_origin_above_table_before_mm": 206.52359224168015,
+    "right_hand_origin_above_table_after_mm": 196.5235924426838
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          -0.012239078,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "dispatched_gripper_commands",
+      "transitions": [
+        [
+          -0.01196007,
+          false
+        ],
+        [
+          5.596269004,
+          true
+        ],
+        [
+          9.287053671,
+          false
+        ]
+      ]
+    }
+  }
+}

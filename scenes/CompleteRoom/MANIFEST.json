@@ -1,0 +1,46 @@
+{
+  "scene.usdz": {
+    "sha256": "6bdc8f9851387c17d0c94a87a3ba3020aeec570b6f3190348941cd65a8097232",
+    "bytes": 46813793
+  },
+  "motion.npz": {
+    "sha256": "6a2b2871f8b85609d93a056629a48800db0345c537fc185f477c9f37a6faa67e",
+    "bytes": 1038516
+  },
+  "camera_trajectories.npz": {
+    "sha256": "5d71a1c643cda245bc89aed2f7a6739641344a9a01ba605b01bdcbb521449fa7",
+    "bytes": 115755
+  },
+  "video_alignment.npz": {
+    "sha256": "99c6810fbc5bfa5ff402635c255913dd038ddec352778dabedf66ffc4e2c63ae",
+    "bytes": 108730
+  },
+  "camera_intrinsics.json": {
+    "sha256": "2490fb62755ce99fa19b68edc0a7a5d7c7877e42506c416c9d4fa3f630029c0e",
+    "bytes": 12930
+  },
+  "pixel_to_optical_ray.npz": {
+    "sha256": "f8de7b50b5771147c9dd44789ce086bc8be611970772260c14f43f14caf759c4",
+    "bytes": 2996819
+  },
+  "rerender_episode.py": {
+    "sha256": "e561f508cc3bae2c4ba5be40e58a4f33dce40f5469cbb3ca95e43f7909b46370",
+    "bytes": 6928
+  },
+  "rerender_baseline.json": {
+    "sha256": "e135ca73a2708d386baf8368b36af7583f265392529fc24aabbbf117a02e3689",
+    "bytes": 767
+  },
+  "tuned_external.json": {
+    "sha256": "1a6eacc665d00ce5b1e7ed82c5433894654c7607d32ee7cf28267cbf270884f5",
+    "bytes": 864
+  },
+  "RERENDER_GUIDE.md": {
+    "sha256": "5fcc8c93b6420ecd8e1b2786589da600ce2f8dc0d23de9b1bc28cbd38db84e46",
+    "bytes": 9061
+  },
+  "motion_validation.json": {
+    "sha256": "72bc495fcd43200059cca0136a5fbf82c40a62c209fbd3e7619058569d94f9fd",
+    "bytes": 269
+  }
+}

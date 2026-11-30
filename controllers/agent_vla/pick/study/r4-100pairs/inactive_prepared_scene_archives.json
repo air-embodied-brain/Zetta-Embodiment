@@ -1,0 +1,496 @@
+{
+  "archives": [
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted00/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted00/episode_000000/scene.usd.gz",
+      "original_sha256": "7e31bfab2b4e8463980f43e314a144b35ebbc150a60005401d910a90fdb6c627",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176668,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted00/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted01/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted01/episode_000000/scene.usd.gz",
+      "original_sha256": "3a7a9e3a8095b63d5ce285a3740a0dbfd4b817f8b012669654918db6e2b9d7dc",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184957,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted01/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted02/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted02/episode_000000/scene.usd.gz",
+      "original_sha256": "63ff148f3008e81200875cbe723e4d59f4a8b79c6c7a0b8abd3b2fcb0e0defbb",
+      "original_bytes": 37867458,
+      "archive_bytes": 12176879,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted02/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted03/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted03/episode_000000/scene.usd.gz",
+      "original_sha256": "25b7c7ed02fd731ff1c04dbf461c520e8e401919fc29d195ae58d6eb69e45115",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184958,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted03/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted04/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted04/episode_000000/scene.usd.gz",
+      "original_sha256": "ba978bb8e4cb51e0cf0df18e119e2106f3241ee9ef334f73e88d37c40f944b0a",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184956,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted04/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted05/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted05/episode_000000/scene.usd.gz",
+      "original_sha256": "2ffbbf01729f1bb7bff77698f3e818554cc8d19aa70b1e3898c71264aab6c973",
+      "original_bytes": 37867458,
+      "archive_bytes": 12176879,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted05/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted06/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted06/episode_000000/scene.usd.gz",
+      "original_sha256": "a3c9ebd9608bb5bebadae6ba2a7dde63e019317180b0e6c39d641aeb5198c423",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176705,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted06/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted07/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted07/episode_000000/scene.usd.gz",
+      "original_sha256": "2ea2e280230c0730f1c35579f2e45597aebbb207e91ee6f05be0e4aea749f01f",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176702,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted07/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted08/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted08/episode_000000/scene.usd.gz",
+      "original_sha256": "31c0b27decd76dbd9693a8e8f63b5c6dc8303e874cbff70f34b86aebc5310e4e",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176704,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted08/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted09/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted09/episode_000000/scene.usd.gz",
+      "original_sha256": "bfc374748394b45b45192497e4ddb49dfe138db5af4b206fb7c752f8f067192f",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184991,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/accepted/accepted09/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-retry01/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-retry01/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-retry01/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-retry01-settled/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-retry01-settled/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-retry01-settled/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-settled/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-settled/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout00-settled/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout01/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout01/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout01/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02-retry01/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02-retry01/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02-retry01/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02-retry01-settled/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02-retry01-settled/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout02-retry01-settled/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout03/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout03/episode_000000/scene.usd.gz",
+      "original_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+      "original_bytes": 37908778,
+      "archive_bytes": 12184728,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout03/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout04/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout04/episode_000000/scene.usd.gz",
+      "original_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+      "original_bytes": 37861782,
+      "archive_bytes": 12176615,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout04/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout05/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout05/episode_000000/scene.usd.gz",
+      "original_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+      "original_bytes": 37908778,
+      "archive_bytes": 12184728,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout05/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout06/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout06/episode_000000/scene.usd.gz",
+      "original_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+      "original_bytes": 37908778,
+      "archive_bytes": 12184728,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout06/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout07/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout07/episode_000000/scene.usd.gz",
+      "original_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+      "original_bytes": 37861782,
+      "archive_bytes": 12176615,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout07/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout08/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout08/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout08/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout08-retry01/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout08-retry01/episode_000000/scene.usd.gz",
+      "original_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "original_bytes": 37860553,
+      "archive_bytes": 12176400,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout08-retry01/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout09/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout09/episode_000000/scene.usd.gz",
+      "original_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+      "original_bytes": 37908778,
+      "archive_bytes": 12184728,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout09/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout09-settled/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout09-settled/episode_000000/scene.usd.gz",
+      "original_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+      "original_bytes": 37908778,
+      "archive_bytes": 12184728,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round01/layout09-settled/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout00/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout00/episode_000000/scene.usd.gz",
+      "original_sha256": "56396a8da2625d8c0e72ff04ce62d00498ec93dbd90a26d1cb3b4289c9f52976",
+      "original_bytes": 37867458,
+      "archive_bytes": 12176880,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout00/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout01/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout01/episode_000000/scene.usd.gz",
+      "original_sha256": "34b8adb2f104a6dbb3896660eb0b0d849ed3b0eb967c2a35daea91340dd9339f",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184959,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout01/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout02/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout02/episode_000000/scene.usd.gz",
+      "original_sha256": "501d1c9c4857b41e226f9b1d647bf4ecd0317c77bbd13caa5a1b5c04fe76fd50",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176667,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout02/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout03/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout03/episode_000000/scene.usd.gz",
+      "original_sha256": "9310db01c9fb5b0ea433f167796bb6b4d45613adffdb16aedbcfbbe3d1f32507",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176667,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout03/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout04/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout04/episode_000000/scene.usd.gz",
+      "original_sha256": "6f27396cfc40451472c9ab9730b23326611d44ab0a224d1032b76ceaf6f84d80",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176667,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout04/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout05/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout05/episode_000000/scene.usd.gz",
+      "original_sha256": "75c1723a3c6930b8a5d2338731ad828c543db98f9635533d5bab58359027ecc5",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184958,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout05/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout06/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout06/episode_000000/scene.usd.gz",
+      "original_sha256": "284e218888ed403aa996765fb698cc2f9a0784a8e02642146c94fe2427c616c8",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184957,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout06/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout07/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout07/episode_000000/scene.usd.gz",
+      "original_sha256": "871e2347c6d75091929c89a05700498a866fff708245f245d692ce0834b60e5d",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184958,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout07/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout08/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout08/episode_000000/scene.usd.gz",
+      "original_sha256": "4af5284fabdd3e68d856c0c38ce9b8f53ef85582bed8a82d084574d1c576ce93",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184958,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout08/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout09/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout09/episode_000000/scene.usd.gz",
+      "original_sha256": "5f65df76f54f12482ab319cdbad9e9257b0adb17480dc9a5670e2b33699ba8a6",
+      "original_bytes": 37867458,
+      "archive_bytes": 12176881,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/layout09/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/resampled/layout02/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/resampled/layout02/episode_000000/scene.usd.gz",
+      "original_sha256": "9ff865f7f5b384a70a41a304a8b88a6d7ab3f1e9b76d146e89da4593be3c2748",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176667,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/resampled/layout02/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/resampled/layout09/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/resampled/layout09/episode_000000/scene.usd.gz",
+      "original_sha256": "dc8e2bf23866865bf9d80d3ed1dc312016ba123cb48b9a8657b7e17e04ca4b7f",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184959,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/resampled/layout09/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/settled/layout02/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round02/settled/layout02/episode_000000/scene.usd.gz",
+      "original_sha256": "501d1c9c4857b41e226f9b1d647bf4ecd0317c77bbd13caa5a1b5c04fe76fd50",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176667,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round02/settled/layout02/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout00/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout00/episode_000000/scene.usd.gz",
+      "original_sha256": "fa8f9dc6d4699496b21bf065072b38c7e983b355c9e0f4ffed0438c2f0b2abe1",
+      "original_bytes": 37867458,
+      "archive_bytes": 12176880,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout00/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout01/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout01/episode_000000/scene.usd.gz",
+      "original_sha256": "0a92bdfdcf9a9e1d474cd924a8a1a4e5ad0a782a613e37d862fc6e6096863375",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176669,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout01/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout02/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout02/episode_000000/scene.usd.gz",
+      "original_sha256": "14af90a7bd624d930a46f2e88a4e7fe4c46b2c76a1a89c6df5d7a21d11f555af",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176668,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout02/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout03/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout03/episode_000000/scene.usd.gz",
+      "original_sha256": "9bdd0ebd8836d8170f95071079fa6768167a3498a8bf59a86a4d6027e2742483",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176667,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout03/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout04/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout04/episode_000000/scene.usd.gz",
+      "original_sha256": "28bffc4403c64978a7abd42af02d03d4cc8db7c7c353126fb1da808e4435af21",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184957,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout04/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout05/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout05/episode_000000/scene.usd.gz",
+      "original_sha256": "995229f443cc99902f2855522c9bf9ea1554dd9fbf02f4fb36ec2b5cd5311070",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184959,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout05/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout06/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout06/episode_000000/scene.usd.gz",
+      "original_sha256": "5370e5119c0b815a6e36a64f02dcba4f6e83e547290623c3efd709bc919244c2",
+      "original_bytes": 37867458,
+      "archive_bytes": 12176882,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout06/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout07/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout07/episode_000000/scene.usd.gz",
+      "original_sha256": "936010108f3b4f2273fb87fda8ad46fe39cf35972bf74a4e25bc22622f6b3d06",
+      "original_bytes": 37914488,
+      "archive_bytes": 12184960,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout07/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    },
+    {
+      "original_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout08/episode_000000/scene.usd",
+      "archive_path": "/opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout08/episode_000000/scene.usd.gz",
+      "original_sha256": "211ab17bc217f4b6be3642dda57d2a65057b3fa7d7495d68ccdb04122dab548f",
+      "original_bytes": 37866259,
+      "archive_bytes": 12176667,
+      "restore_command": "python3 enter.py /usr/bin/python3 study/r4-100pairs/restore_prepared_scene.py /opt/zetta-rsr/controllers/agent_vla/pick/study/round03/layout08/episode_000000/scene.usd",
+      "frozen_snapshots_and_trial_locks_unchanged": true,
+      "active_collection_inputs_untouched": true
+    }
+  ],
+  "saved_bytes": 1259424020,
+  "accepted_manifest_sha256": "f6aca705167b2c4c89b4032394cf6a9c99ca37c11298a766febedad542ea38ce"
+}

@@ -1,0 +1,181 @@
+{
+  "status": "OFFLINE structural prefix check; no physical effect asserted",
+  "input": "Round4 pure committed geometry/state plus next already-requested jaw target only; stop at first counterfactual trigger",
+  "episodes": [
+    {
+      "episode": "layout-01-pure",
+      "first_trigger": 120,
+      "goal_m": [
+        0.06531235392211798,
+        -0.007,
+        0.022
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          -0.005216853910565648,
+          -0.00846005612473155,
+          0.0011008567764282905
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.01
+    },
+    {
+      "episode": "layout-02-pure",
+      "first_trigger": 110,
+      "goal_m": [
+        0.05953868414079964,
+        -0.007,
+        0.022
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          -0.009035830519694003,
+          -0.0034989149621240286,
+          0.0024721166855937583
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.010000000000000004
+    },
+    {
+      "episode": "layout-03-pure",
+      "first_trigger": null
+    },
+    {
+      "episode": "layout-04-pure",
+      "first_trigger": 135,
+      "goal_m": [
+        0.077,
+        -0.007,
+        -0.0002210076507662348
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          0.002771904022319378,
+          -0.004650695316002888,
+          0.008407590687513195
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.010000000000000007
+    },
+    {
+      "episode": "layout-05-pure",
+      "first_trigger": 100,
+      "goal_m": [
+        0.06727658687049803,
+        -0.003,
+        0.015899121689600358
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          -0.0014719567180582357,
+          0.00985403129182383,
+          -0.0008552255374578866
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.010000000000000005
+    },
+    {
+      "episode": "layout-06-pure",
+      "first_trigger": 84,
+      "goal_m": [
+        0.06426327369941741,
+        -0.011797237308387248,
+        0.022
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          -0.009573184548279547,
+          -0.0008380953009282605,
+          0.0027661767606470492
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.010000000000000005
+    },
+    {
+      "episode": "layout-07-pure",
+      "first_trigger": 85,
+      "goal_m": [
+        0.07528612611493705,
+        -0.003,
+        0.01663780820953044
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          0.0018443379951775783,
+          0.009596034474853502,
+          -0.0009420655461088506
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.009816972434319959
+    },
+    {
+      "episode": "layout-08-pure",
+      "first_trigger": 79,
+      "goal_m": [
+        0.06879074980036888,
+        5.284898540581975e-05,
+        0.022
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          -0.009441237273265905,
+          0.0019649571631968504,
+          0.0026461258656186536
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.010000000000000004
+    },
+    {
+      "episode": "layout-09-pure",
+      "first_trigger": 123,
+      "goal_m": [
+        0.077,
+        -0.0062603495298170385,
+        -0.003999999999999999
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          0.008503219565678517,
+          -0.002638111412401275,
+          0.004553638676225887
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.010000000000000004
+    },
+    {
+      "episode": "layout-10-pure",
+      "first_trigger": 94,
+      "goal_m": [
+        0.07858778382081291,
+        -0.007,
+        0.02495903004864241
+      ],
+      "motion": {
+        "delta_xyz_m": [
+          -0.0011281122373900468,
+          -0.009849356178694221,
+          0.0013105516567724095
+        ],
+        "frame": "world",
+        "speed_m_s": 0.03
+      },
+      "requested_norm_m": 0.010000000000000005
+    }
+  ]
+}

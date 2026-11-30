@@ -1,0 +1,41 @@
+{
+  "parameters": {
+    "contact_enabled": true,
+    "contact_limit_m": 0.025,
+    "release_enabled": true,
+    "release_y_m": [
+      -0.027,
+      0.008
+    ],
+    "release_x_m": 0.029,
+    "speed_m_s": 0.028,
+    "contact_short_limit_m": 0.014,
+    "tilt_limit_deg": 35
+  },
+  "hypotheses": {
+    "contact_end_load": {
+      "stage": "Contact",
+      "statement": "VLA can enter closure with the jaw midpoint laterally or longitudinally displaced in the phone frame, causing an edge-biased or one-sided contact, resulting in an uncaptured or unstable grasp for Release.",
+      "evidence": "R2 L02 moved from +26.8 to +16.6 mm laterally and lifted earlier than pure. Longitudinal error regrew at closure in L01/L03/L04.",
+      "check_timing": "Open, contact-free descent. Check lateral offset at 84\u2013108 mm normal height, and an axial-only offset at 78\u201394 mm.",
+      "criterion": "Absolute phone-local short-axis offset over 14 mm or long-axis offset over 25 mm.",
+      "adjustment": "Translate toward the phone centroid on the violated planar axes. Preserve jaw and orientation and resume VLA."
+    },
+    "release_edge_outside_tray": {
+      "stage": "Release",
+      "statement": "VLA can approach release with the phone's bottom edge off the charge pad's seating corridor, causing the edge to miss the retaining tray, resulting in an unretained phone.",
+      "evidence": "R2 L05 and L06 had 10 mm measured movement toward the pad and retained after pure failures.",
+      "check_timing": "Check a stable held approach descending through 55\u201378 mm lower-edge height or poised before opening.",
+      "criterion": "The held phone's near-upright lower edge lies outside the charger-local seating corridor.",
+      "adjustment": "Translate the phone toward the charger pad in the tray plane without changing jaw, orientation or height, then resume VLA."
+    },
+    "release_excessive_tilt": {
+      "stage": "Release",
+      "statement": "VLA can let a held phone approach opening at an excessive angle to vertical, causing the lower edge to move away from the tray or pivot against the stand, resulting in an unretained placement in Release.",
+      "evidence": "R2 L09 tilted from about 39 to 51 degrees and slid in the grasp during the translation, then failed release. This is a hypothesis because grip slip may precede tilt.",
+      "check_timing": "Check while the phone is steadily held before opening, using the same Release window.",
+      "criterion": "Phone long-axis tilt exceeds 35 degrees from charger vertical.",
+      "adjustment": "Rotate toward vertical by at most 0.099 rad, with any concurrently necessary tray-plane shift. Preserve jaw and resume VLA."
+    }
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": "arx.isaacsim.scene.v1",
+  "stage": "scene.usd",
+  "articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "joint_names": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    [
+      "left_joint7",
+      "left_joint8"
+    ],
+    "right_joint11",
+    "right_joint12",
+    "right_joint13",
+    "right_joint14",
+    "right_joint15",
+    "right_joint16",
+    [
+      "right_joint17",
+      "right_joint18"
+    ]
+  ],
+  "camera_prims": {
+    "front_rgb": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+    "left_rgb": "/PlacedRobot/Bodies/left_link6/left_rgb",
+    "right_rgb": "/PlacedRobot/Bodies/right_link16/right_rgb"
+  },
+  "camera_calibration": "calibration/lift_camera_baseline_v1.json",
+  "target_prim": "/PlacedRobot/Bodies/laptop_base",
+  "finger_prims": [
+    "/PlacedRobot/Bodies/right_link17",
+    "/PlacedRobot/Bodies/right_link18"
+  ],
+  "gripper_reference_prim": "/PlacedRobot/Bodies/right_link16",
+  "object_prims": [],
+  "task_object_prims": {
+    "base": "/PlacedRobot/Bodies/laptop_base",
+    "display": "/PlacedRobot/Bodies/laptop_display"
+  },
+  "task_articulations": [
+    {
+      "prim_path": "/PlacedRobot/Bodies/laptop_base",
+      "position": [
+        2.259021781411291,
+        -0.4453545784117007,
+        0.8265828693378126
+      ],
+      "quaternion_wxyz": [
+        0.7294513296220336,
+        2.1959274858893332e-21,
+        6.091897930079193e-21,
+        0.684032716843754
+      ],
+      "initial_joint_positions": {
+        "lid_hinge": -1.4377569277783706
+      }
+    }
+  ],
+  "initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_h_1": -0.00324249267578125,
+    "joint_h_2": 0.6219959259033203,
+    "left_joint1": 0.01926422119140625,
+    "left_joint2": 0.02460479736328125,
+    "left_joint3": 0.01964569091796875,
+    "left_joint4": -0.02079010009765625,
+    "left_joint5": 0.01125335693359375,
+    "left_joint6": -0.01049041748046875,
+    "left_joint7": -0.0001765441894531275,
+    "left_joint8": 0.0001765441894531275,
+    "right_joint11": 0.037575721740722656,
+    "right_joint12": -0.11768531799316406,
+    "right_joint13": 0.09975624084472656,
+    "right_joint14": -0.21839427947998047,
+    "right_joint15": -0.044442176818847656,
+    "right_joint16": 0.10471534729003906,
+    "right_joint17": -0.04270397267341613,
+    "right_joint18": 0.04270397267341613
+  },
+  "initial_object_poses": {},
+  "physics_dt": 0.0033333333333333335,
+  "rendering_dt": 0.016666666666666666,
+  "commands_per_action": 1,
+  "physics_steps_per_command": 15,
+  "finger_joint_signs": [
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ]
+  ],
+  "initial_robot_pose": {
+    "position_m": [
+      2.3919557627765657,
+      0.21612770896848532,
+      0.06706302261800445
+    ],
+    "quaternion_wxyz": [
+      0.7543800996008729,
+      6.776169761951903e-05,
+      -7.388186962923011e-05,
+      0.6564378533235258
+    ]
+  },
+  "reset_pose_frame": "world",
+  "arm_control": {
+    "stiffness_scale": 1.0,
+    "damping_scale": 1.0,
+    "effort_scale": 1.0,
+    "response_speed": 1.0,
+    "direct_targets": false
+  },
+  "robot_physics": {
+    "schema_version": "arx.lift.physics.v1",
+    "angular_drive": {
+      "stiffness_per_degree": 800.0,
+      "damping_per_degree_s": 70.0,
+      "max_effort_Nm": 2000.0
+    },
+    "finger_drive": {
+      "stiffness_N_m": 2500.0,
+      "damping_N_s_m": 70.0,
+      "max_effort_N": 2000.0
+    },
+    "lift_drive": {
+      "stiffness_N_m": 800.0,
+      "damping_N_s_m": 70.0,
+      "max_effort_N": 2000.0,
+      "support_effort_N": 436.15590230083495,
+      "lifted_mass_kg": 44.46033751964569
+    },
+    "rigid_body": {
+      "linear_damping": 0.15,
+      "angular_damping": 0.15,
+      "max_depenetration_velocity_m_s": 3.0,
+      "solver_position_iterations": 16,
+      "solver_velocity_iterations": 4
+    },
+    "articulation": {
+      "self_collision": false,
+      "solver_position_iterations": 16,
+      "solver_velocity_iterations": 4
+    },
+    "contact": {
+      "offset_m": 0.001,
+      "rest_offset_m": 0.0
+    },
+    "robot_material": {
+      "static_friction": 0.7,
+      "dynamic_friction": 0.7,
+      "restitution": 0.0
+    }
+  },
+  "camera_render_geometry": {
+    "front_rgb": {
+      "resolution": [
+        528,
+        398
+      ],
+      "K": [
+        [
+          325.70526123046875,
+          0,
+          264
+        ],
+        [
+          0,
+          325.70526123046875,
+          199
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "left_rgb": {
+      "resolution": [
+        528,
+        398
+      ],
+      "K": [
+        [
+          325.70526123046875,
+          0,
+          264
+        ],
+        [
+          0,
+          325.70526123046875,
+          199
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "right_rgb": {
+      "resolution": [
+        528,
+        398
+      ],
+      "K": [
+        [
+          325.70526123046875,
+          0,
+          264
+        ],
+        [
+          0,
+          325.70526123046875,
+          199
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "fixed_joint_positions": {
+    "joint_lift": 0.48843033199025415
+  },
+  "robot_profile_id": "laptop-v1",
+  "resolved_initial_robot_state": {
+    "lift_height_m": 0.5584303319902542,
+    "head_pose_rad": [
+      -0.00324249267578125,
+      0.6219959259033203
+    ],
+    "robot_pose": {
+      "position_m": [
+        2.3919557627765657,
+        0.21612770896848532,
+        0.06706302261800445
+      ],
+      "quaternion_wxyz": [
+        0.7543800996008729,
+        6.776169761951903e-05,
+        -7.388186962923011e-05,
+        0.6564378533235258
+      ]
+    },
+    "arms": {
+      "left": [
+        0.01926422119140625,
+        0.02460479736328125,
+        0.01964569091796875,
+        -0.02079010009765625,
+        0.01125335693359375,
+        -0.01049041748046875
+      ],
+      "right": [
+        0.037575721740722656,
+        -0.11768531799316406,
+        0.09975624084472656,
+        -0.21839427947998047,
+        -0.044442176818847656,
+        0.10471534729003906
+      ]
+    },
+    "grippers": {
+      "left": 0.003967285156250056,
+      "right": 0.9596398353576658
+    }
+  },
+  "fixed_parameterization_prims": [
+    "/Room/Room/desk"
+  ]
+}

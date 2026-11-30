@@ -1,0 +1,13 @@
+{
+  "source_scene": "/opt/external/robo_data/simulated/ChargeEarphone/charge_earphone--episode003/scene_charger_v7",
+  "variant": "support_v1",
+  "phone_translation_charger_local_mm": [
+    0.0,
+    18.343783137485325,
+    0.3126266731104804
+  ],
+  "phone_pad_translation_charger_local_y_mm": -12.167748812882218,
+  "phone_bottom_above_tray_mm": 0.2500000000000002,
+  "phone_ahead_of_inset_ridge_mm": -0.5000000000000004,
+  "back_clearance_mm": 0.2
+}

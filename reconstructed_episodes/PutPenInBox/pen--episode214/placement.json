@@ -1,0 +1,94 @@
+{
+  "source_episode": "/opt/external/robo_data/simulated/PutPenInBox/lerobot_new10/inputs/pen--episode214",
+  "pen_rack": {
+    "world_pose": {
+      "position_m": [
+        2.230741530384282,
+        -0.766504920143644,
+        0.8599993226552604
+      ],
+      "quaternion_wxyz": [
+        0.9982390129840392,
+        1.918833014439453e-06,
+        8.252246273630235e-07,
+        -0.05932008894369912
+      ]
+    }
+  },
+  "book": {
+    "world_pose": {
+      "position_m": [
+        2.0391323093454052,
+        -0.9673590890407647,
+        0.8152759051999492
+      ],
+      "quaternion_wxyz": [
+        0.9997154463825192,
+        1.941803372470876e-06,
+        7.680471542157784e-07,
+        -0.02385427131228385
+      ]
+    }
+  },
+  "loose_pens": [
+    {
+      "world_pose": {
+        "position_m": [
+          2.2602022739299215,
+          -1.0225521121762198,
+          0.8168461149399859
+        ],
+        "quaternion_wxyz": [
+          0.2712104694370677,
+          0.6530286976292498,
+          -0.2712113663243705,
+          0.6530258770652504
+        ]
+      }
+    }
+  ],
+  "book_clearance_m": [
+    -0.02630597675401442,
+    0.0006114759231053762
+  ],
+  "lift_correction_m": 0.0,
+  "rack_landmark_rms_px": 6.168444603974138,
+  "book_landmark_rms_px": 4.899229151182885,
+  "table_depth_offset_m": -0.028,
+  "measured_grasp": {
+    "sample_time_s": 3.3619063900000006,
+    "source": "observed jaw feedback threshold and RGB shaft",
+    "tool_center_world_m": [
+      2.2602022739299215,
+      -1.0225521121762198,
+      0.8166737089751352
+    ],
+    "visual_center_xy_m": [
+      2.243751938187088,
+      -1.0007406006597914
+    ],
+    "visual_pixels": [
+      [
+        297,
+        398
+      ],
+      [
+        413,
+        480
+      ]
+    ],
+    "release_time_s": 5.647839481
+  },
+  "rack_release_adjust_local_m": [
+    -0.019,
+    0.02657187903443498,
+    0.0
+  ],
+  "rack_pen_count": 2,
+  "release_point_world_m": [
+    2.180985127726568,
+    -0.7525142862984677,
+    1.005149514253363
+  ],
+  "fit_evidence": "head RGB annotations at LeRobot frame 3, accepted table calibration and measured wrist FK; no raw depth for these runs"
+}

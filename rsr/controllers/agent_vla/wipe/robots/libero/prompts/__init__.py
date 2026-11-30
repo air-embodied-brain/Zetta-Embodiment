@@ -1,1 +1,0 @@
-"""LIBERO prompt content fragments."""

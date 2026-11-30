@@ -1,0 +1,112 @@
+{
+  "task": "ChargePhone",
+  "episode": "charge_phone_3--episode014",
+  "scene": "/opt/zetta-rsr/reconstructed_episodes/ChargePhone/charge_phone_3--episode014",
+  "source_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode014/scene_charger_v7_phone160_case55_stock_lift29_fullclose_phonefit",
+  "dimensions_mm": {
+    "phone": {
+      "body_length": 159.9999964237213
+    }
+  },
+  "pose_refit": {
+    "three_view_checks": {
+      "front": {
+        "frame_index": 0,
+        "status": "cropped_or_outside"
+      },
+      "left": {
+        "frame_index": 0,
+        "status": "behind_view"
+      },
+      "right": {
+        "frame_index": 0,
+        "status": "behind_view"
+      }
+    },
+    "grasp_time_s": 8.91868767,
+    "release_time_s": 12.916330463,
+    "original_release_center_charger_mm": [
+      -46.3808633542242,
+      32.57529536794623,
+      99.769497606781
+    ],
+    "decision": "retained existing grasp-aligned center",
+    "pose_updates": {}
+  },
+  "scene_sha256": "2ed17b6528646e37c2fffb1bb7e4857e212b497bf2b3d393b23bf247f326edd9",
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 8.919391366,
+    "last_grasp_dispatch_s": 8.919391366,
+    "release_dispatch_s": 12.916947652,
+    "target_xy_adjustment_mm": [
+      0.4811540491617136,
+      0.23430746185002854
+    ],
+    "estimated_release_before_charger_mm": [
+      -45.81136873915304,
+      23.09524076027214,
+      92.90174814206986
+    ],
+    "estimated_release_after_charger_mm": [
+      -45.333057129132825,
+      23.195689242702656,
+      93.11977867158505
+    ],
+    "stock_grasp_point_above_table_mm": 13.84372943030765,
+    "right_hand_origin_above_table_before_mm": 205.36806103427963,
+    "right_hand_origin_above_table_after_mm": 195.36806123528328
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          -0.022660523,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "dispatched_gripper_commands",
+      "transitions": [
+        [
+          -0.020491502,
+          false
+        ],
+        [
+          8.919391366,
+          true
+        ],
+        [
+          12.916947652,
+          false
+        ]
+      ]
+    }
+  },
+  "stock_cad_fit": {
+    "two_finger_fit_found": true,
+    "approx_first_contact_per_finger_mm": [
+      38.5145613545348,
+      38.426670366150546
+    ],
+    "cost": 1.4835031695104333,
+    "source_pose_xy_adjustment_mm": [
+      -3,
+      0
+    ],
+    "source_pose_yaw_adjustment_deg": 0.0,
+    "estimated_release_charger_mm": [
+      -48.806477097834474,
+      22.926295964008748,
+      92.92974056200009
+    ]
+  },
+  "intermediate_stock_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode014/scene_charger_v7_phone160_case55_stock_lift29_fullclose",
+  "lift28_verification": {
+    "right_hand_origin_above_table_before_mm": 195.36806123528328,
+    "right_hand_origin_above_table_after_mm": 185.3680614362867,
+    "object_placement_change": null
+  }
+}

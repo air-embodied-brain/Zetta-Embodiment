@@ -1,0 +1,435 @@
+{
+  "schema_version": "arx.scene_adaptation.v1",
+  "source_archive_sha256": "6cbb2017367819ee3eb7ce8d5af80dc6b49ebb20c268a75fa593e61652074f38",
+  "source_scene": "runs/pen-episode000-physical-test/body-filter-lift-lock-tracked-full-no-gripper-pads/artifacts",
+  "T_world_from_execution": [
+    [
+      0.13817867853094112,
+      -0.9904073163566911,
+      -2.2507337693364787e-05,
+      2.3887173984288985
+    ],
+    [
+      0.9904072963312474,
+      0.13817868026470714,
+      -0.0001992338641965548,
+      0.19291645975799235
+    ],
+    [
+      0.0002004327109850245,
+      5.238440600793161e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "lift_change": {
+    "delta_m": 0.3,
+    "source_position_m": 0.17425230026245125,
+    "reset_position_m": 0.47425230026245124,
+    "already_applied": true
+  },
+  "floor_surface_z_m": 0.0171758446842432,
+  "table_surface_z_m": 0.8124458193778992,
+  "placement": "original non-chair side; same heading as close-computer",
+  "lighting_intensity_scale_from_original": 0.5,
+  "yaw_degrees": 82.05753209422488,
+  "removed_chairs": [],
+  "wheel_floor_gaps_m": [
+    -1.3877787807814457e-17,
+    0.0,
+    0.0
+  ],
+  "objects": {
+    "pen": {
+      "world_pose": {
+        "position_m": [
+          2.1009823641230074,
+          -0.4034744233313611,
+          0.8168461149399859
+        ],
+        "quaternion_wxyz": [
+          -0.6488388422669219,
+          0.28108112671002533,
+          0.6488416489085057,
+          0.28108018716166117
+        ]
+      },
+      "table_gap_m": 0.0
+    },
+    "book": {
+      "world_pose": {
+        "position_m": [
+          2.312593227116942,
+          -0.36578819911019833,
+          0.8152759051999492
+        ],
+        "quaternion_wxyz": [
+          0.08548198548066781,
+          -6.467930502079356e-07,
+          1.98548621718562e-06,
+          0.9963397162383534
+        ]
+      },
+      "table_gap_m": 0.0
+    },
+    "pen_rack": {
+      "world_pose": {
+        "position_m": [
+          2.203791789526235,
+          -0.5218645788433918,
+          0.8599991878336752
+        ],
+        "quaternion_wxyz": [
+          0.05304282747196737,
+          -8.372723287300355e-07,
+          1.913606770066408e-06,
+          0.998592238328246
+        ]
+      },
+      "table_gap_m": 0.0
+    }
+  },
+  "physics": "source fixed-base robot, original native object dynamics/contact shapes; room desktop/floor static, room background visual-only",
+  "lift_control": {
+    "joint_lift": {
+      "mode": "position_drive_plus_constant_effort",
+      "position_m": 0.47425230026245124,
+      "effort_N": 436.15590230083495,
+      "lifted_mass_kg": 44.46033751964569
+    }
+  },
+  "fluid_moved_with_kettle": false,
+  "source_table_removed": true,
+  "source_table_tilt_removed": true,
+  "support_material": "source task tabletop contact material retained on replacement desktop/floor",
+  "validation_tolerances": {
+    "angular_joint_drift_rad": 0.03,
+    "linear_joint_drift_m": 0.03,
+    "object_root_drift_m": 0.02,
+    "source": "room static hold tolerances"
+  },
+  "rack_pen_layout": {
+    "pen_rack_1": {
+      "world_pose": {
+        "position_m": [
+          2.2831769114398086,
+          -0.5447161536187421,
+          0.9077438281822566
+        ],
+        "quaternion_wxyz": [
+          0.052944008729356576,
+          0.060961762030136056,
+          -0.003236277112455294,
+          0.9967297136236575
+        ]
+      },
+      "rack_local_position_m": [
+        -0.08135931631304184,
+        0.014313398282343856,
+        0.04774443435257394
+      ],
+      "initial_table_clearance_m": 0.02
+    },
+    "pen_rack_2": {
+      "world_pose": {
+        "position_m": [
+          2.2691788184516546,
+          -0.5444850850249868,
+          0.9077438281822566
+        ],
+        "quaternion_wxyz": [
+          0.052944008729356576,
+          0.060961762030136056,
+          -0.003236277112455294,
+          0.9967297136236575
+        ]
+      },
+      "rack_local_position_m": [
+        -0.06741551320273347,
+        0.01556653627176086,
+        0.04774445582193518
+      ],
+      "initial_table_clearance_m": 0.02
+    }
+  },
+  "target_pen_position_source": "recorded gripper close and observed pen axis",
+  "target_pen_fingertip_offset_reference": "/opt/external/robo_data/archives/PutPenInBox/pen--episode000",
+  "table_right_world_axis": [
+    0.9904073169803667,
+    -0.13817867589375515,
+    0.0
+  ],
+  "table_robotward_world_axis": [
+    -0.13817867856594027,
+    -0.9904073166075514,
+    -0.0
+  ],
+  "rack_world_delta_m": [
+    -0.05782515542169131,
+    0.01940784287102726,
+    0.0
+  ],
+  "excluded_objects": [
+    "pen placed on the book in the source episode"
+  ],
+  "source_episode": "/opt/external/robo_data/archives/PutPenInBox/pen--episode082",
+  "initial_rack_pen_count": 2,
+  "target_pen_close_events": [
+    {
+      "close_event_index": 0,
+      "event_time_s": 4.844647662,
+      "nearest_state_delta_ms": -4.610038,
+      "right_joint_sdk_rad": [
+        0.054360389709472656,
+        2.0178146362304688,
+        1.1892499923706055,
+        -0.3198671340942383,
+        -0.00324249267578125,
+        -0.7413978576660156
+      ],
+      "right_arm_link6_world_m": [
+        2.454896550084627,
+        -0.9900461054906914,
+        0.9692782963554323
+      ],
+      "pen_center_before_table_projection_world_m": [
+        2.4438218621764083,
+        -0.9127257290062721,
+        0.8375739929000166
+      ]
+    }
+  ],
+  "target_pen_positions_world_m": [
+    [
+      2.4390628750648995,
+      -0.912202305692907,
+      0.8168461149399859
+    ]
+  ],
+  "placement_method": "Episode-specific furniture and loose pens, with the accepted rack-pen layout transformed with the rack.",
+  "placement_evidence": {
+    "source_episode": "/opt/external/robo_data/archives/PutPenInBox/pen--episode082",
+    "head_frame": 6,
+    "table_depth_offset_m": -0.03158814288642797,
+    "pen_rack": {
+      "world_pose": {
+        "position_m": [
+          2.3362534496616725,
+          -0.7938121501808763,
+          0.8599991878336751
+        ],
+        "quaternion_wxyz": [
+          0.998592238328246,
+          1.913606770067269e-06,
+          8.372723287329803e-07,
+          -0.053042827471967355
+        ]
+      },
+      "head_landmarks_px": [
+        [
+          313,
+          176
+        ],
+        [
+          394,
+          176
+        ],
+        [
+          469,
+          204
+        ],
+        [
+          315,
+          289
+        ],
+        [
+          480,
+          289
+        ]
+      ],
+      "rms_px": 6.560901169760533
+    },
+    "book": {
+      "world_pose": {
+        "position_m": [
+          2.2274520120709655,
+          -0.9498885299140698,
+          0.8152759051999492
+        ],
+        "quaternion_wxyz": [
+          0.9963397162383534,
+          1.985486217186383e-06,
+          6.467930502109047e-07,
+          -0.0854819854806678
+        ]
+      },
+      "head_landmarks_px": [
+        [
+          197,
+          300
+        ],
+        [
+          451,
+          308
+        ]
+      ],
+      "rms_px": 5.24015967697943
+    },
+    "loose_pens": [
+      {
+        "world_pose": {
+          "position_m": [
+            2.4390628750649,
+            -0.9122023056929071,
+            0.8168461149399859
+          ],
+          "quaternion_wxyz": [
+            -0.2810801871616613,
+            -0.6488416489085057,
+            0.28108112671002544,
+            -0.648838842266922
+          ]
+        },
+        "head_axis_px": [
+          [
+            589,
+            359
+          ],
+          [
+            469,
+            302
+          ]
+        ],
+        "center_from_close_fk_m": [
+          2.44505687133734,
+          -0.9116234878731544,
+          0.8351055259436859
+        ],
+        "head_center_m": [
+          2.4390628750649,
+          -0.9122023056929071
+        ]
+      }
+    ],
+    "release_tool_pen_xy_m": [
+      [
+        2.2949883705398606,
+        -0.7584276032058592
+      ]
+    ],
+    "tall_cup_center_m": [
+      2.287088599394648,
+      -0.7644386981177982,
+      0.9075993749353988
+    ],
+    "rack_release_adjustment_m": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "T_world_from_fitted_layout": [
+    [
+      -0.9999999999999994,
+      -6.076436944065687e-17,
+      5.751091354009997e-18,
+      4.540045239187906
+    ],
+    [
+      5.256137791825372e-17,
+      -0.9999999999999997,
+      -2.050305440365622e-18,
+      -1.3156767290242677
+    ],
+    [
+      5.828653669331665e-18,
+      -2.020438316484315e-18,
+      1.0,
+      -2.7755575615628914e-17
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "world_object_poses": {
+    "pen": {
+      "position_m": [
+        2.1009823641230074,
+        -0.4034744233313611,
+        0.8168461149399859
+      ],
+      "quaternion_wxyz": [
+        -0.6488388422669219,
+        0.28108112671002533,
+        0.6488416489085057,
+        0.28108018716166117
+      ]
+    },
+    "book": {
+      "position_m": [
+        2.312593227116942,
+        -0.36578819911019833,
+        0.8152759051999492
+      ],
+      "quaternion_wxyz": [
+        0.08548198548066781,
+        -6.467930502079356e-07,
+        1.98548621718562e-06,
+        0.9963397162383534
+      ]
+    },
+    "pen_rack": {
+      "position_m": [
+        2.203791789526235,
+        -0.5218645788433918,
+        0.8599991878336752
+      ],
+      "quaternion_wxyz": [
+        0.05304282747196737,
+        -8.372723287300355e-07,
+        1.913606770066408e-06,
+        0.998592238328246
+      ]
+    },
+    "pen_rack_1": {
+      "position_m": [
+        2.2831769114398086,
+        -0.5447161536187421,
+        0.9077438281822566
+      ],
+      "quaternion_wxyz": [
+        0.052944008729356576,
+        0.060961762030136056,
+        -0.003236277112455294,
+        0.9967297136236575
+      ]
+    },
+    "pen_rack_2": {
+      "position_m": [
+        2.2691788184516546,
+        -0.5444850850249868,
+        0.9077438281822566
+      ],
+      "quaternion_wxyz": [
+        0.052944008729356576,
+        0.060961762030136056,
+        -0.003236277112455294,
+        0.9967297136236575
+      ]
+    }
+  },
+  "source_fitted_bundle": "/opt/external/robo_data/simulated/PutPenInBox/pen--episode082/physical_replay_inputs_fitted",
+  "lift_arm_visuals": {
+    "asset": "packages/lift_arm_visuals/appearance.usda",
+    "sha256": "14afb419108da72f5aaaf9637ee93e6bde74519b6785393ebc79ae17c65ad183"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "zetta_arx_task_v1",
+  "task_id": 0,
+  "name": "close_laptop",
+  "display_name": "CloseLaptop",
+  "instruction": "Close the laptop",
+  "execution_steps": 30,
+  "max_steps": null,
+  "control": {
+    "lock_left_arm": false,
+    "lock_right_arm": false,
+    "lock_right_gripper": false,
+    "zero_left_model_state": false,
+    "zero_right_model_state": false,
+    "model_left_gripper": null,
+    "model_right_gripper": null,
+    "arm_filter_alpha": 0.35,
+    "gripper_filter_alpha": 0.35,
+    "max_joint_delta": 100.0,
+    "max_gripper_delta": 100.0,
+    "gripper_command_offsets": [
+      0,
+      0
+    ]
+  },
+  "starting_scenes": {
+    "selection": "explicit",
+    "default_scene_id": "close_computer_room_lift_plus_040m",
+    "allowed_scene_ids": [
+      "close_computer_room_lift_plus_040m"
+    ]
+  },
+  "start_state": [
+    0.01926422119140625,
+    0.02460479736328125,
+    0.01964569091796875,
+    -0.02079010009765625,
+    0.01125335693359375,
+    -0.01049041748046875,
+    -0.01348876953125019,
+    0.037575721740722656,
+    -0.11768531799316406,
+    0.09975624084472656,
+    -0.21839427947998047,
+    -0.044442176818847656,
+    0.10471534729003906,
+    -3.2627754402160636
+  ],
+  "success": {
+    "evaluator": "articulation_joint_and_support_v2",
+    "parameters": {
+      "articulation_prim": "/PlacedRobot/Bodies/laptop_base",
+      "joint_name": "lid_hinge",
+      "target_prim": "/PlacedRobot/Bodies/laptop_base",
+      "support_prim": "/Room/Room/desk",
+      "max_abs_joint_rad": 0.0872664626,
+      "support_max_gap_m": 0.01,
+      "support_max_penetration_m": 0.005,
+      "support_min_overlap_fraction": 0.5
+    }
+  },
+  "failure": {
+    "evaluator": "nonfinite_state",
+    "parameters": {}
+  },
+  "parameterization": "parameterization.json"
+}

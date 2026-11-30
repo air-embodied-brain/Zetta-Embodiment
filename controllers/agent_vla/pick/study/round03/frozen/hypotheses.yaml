@@ -1,0 +1,18 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "stage": "Contact",
+      "failure_stage": "Contact",
+      "risk": "VLA can arrive at an approach-height-dependent horizontal offset outside favorable open-jaw preparation, causing asymmetric or absent finger engagement, resulting in failed sustained Contact.",
+      "status": "suspected: round2 tests invalidly interrupt initial staging, so do not establish VLA capability or geometry mechanism"
+    },
+    {
+      "id": "H02",
+      "stage": "Contact",
+      "failure_stage": "Contact",
+      "risk": "VLA can begin jaw closure while laterally misaligned above the eraser, causing the jaws to close without capturing the object, resulting in failed Contact and an unaccompanied lift.",
+      "evidence": "Round1 accepted07 no finger touch and zero lift; early closure alone is insufficient because accepted00 succeeds at similar height."
+    }
+  ]
+}

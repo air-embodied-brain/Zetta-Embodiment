@@ -1,0 +1,22 @@
+{
+  "action_dim": 16,
+  "action_horizon": 50,
+  "action_hz": 20,
+  "action_semantic": "absolute_eef_training_frames",
+  "camera_sources": {
+    "head": "front_rgb",
+    "left_wrist": "left_rgb",
+    "right_wrist": "right_rgb"
+  },
+  "execution_config": "pi05_execution.json",
+  "execution_config_sha256": "0a2b017ff61c82ed1c885a7d673a8ad11188aaf503695489d445c458f06c5a6e",
+  "model": "pi05-lift-rtc-v10-replay7-1800",
+  "norm_stats_sha256": "7b476eb7190fe24ed78b8a81151b50615ab7cf0547025d838559e90611bb6034",
+  "params_metadata_sha256": "2912d15ba42fe0d742b5ac46e88804dacce69644369b4cf9b7405cf7d8fe7247",
+  "rtc_enabled": true,
+  "rtc_training_max_delay": 10,
+  "schema_version": "arx.pi05.backend.v1",
+  "state_dim": 17,
+  "state_profile": "lift-sdk-joints-737904eb0636",
+  "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+}

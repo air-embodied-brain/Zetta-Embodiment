@@ -1,0 +1,22 @@
+{
+  "right": {
+    "begins": 15,
+    "fresh": 2,
+    "continuations": 13
+  },
+  "left": {
+    "begins": 5,
+    "fresh": 2,
+    "continuations": 3
+  },
+  "replan": {
+    "begins": 7,
+    "fresh": 2,
+    "continuations": 5
+  },
+  "budget": {
+    "begins": 2,
+    "fresh": 2,
+    "continuations": 0
+  }
+}

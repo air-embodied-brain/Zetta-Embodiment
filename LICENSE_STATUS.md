@@ -1,0 +1,3 @@
+# Distribution status
+
+No blanket license was invented for this combined export. The source repositories did not provide a root LICENSE file although their metadata refers to one. Original copyright notices and third-party notices are preserved. OpenPI includes its upstream LICENSE and LICENSE_GEMMA.txt. Isaac Sim is an external NVIDIA dependency. Robot CAD, room/object textures and reconstructed meshes retain their source provenance and must be assigned appropriate redistribution terms by the owners before public publication. This assembled bundle is a release candidate; it is not a claim that all assets already carry an OSI-approved license.

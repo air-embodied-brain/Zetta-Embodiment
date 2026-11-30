@@ -1,0 +1,274 @@
+{
+  "schema_version": "arx.isaacsim.scene.v1",
+  "stage": "scene.usd",
+  "articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "joint_names": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    [
+      "left_joint7",
+      "left_joint8"
+    ],
+    "right_joint11",
+    "right_joint12",
+    "right_joint13",
+    "right_joint14",
+    "right_joint15",
+    "right_joint16",
+    [
+      "right_joint17",
+      "right_joint18"
+    ]
+  ],
+  "camera_prims": {
+    "front_rgb": "/PlacedRobot/Bodies/h_link2_1/front_rgb",
+    "left_rgb": "/PlacedRobot/Bodies/left_link6/left_rgb",
+    "right_rgb": "/PlacedRobot/Bodies/right_link16/right_rgb"
+  },
+  "camera_calibration": "calibration/lift_camera_v2.json",
+  "camera_render_geometry": {
+    "front_rgb": {
+      "resolution": [
+        528,
+        430
+      ],
+      "K": [
+        [
+          325.70526123046875,
+          0,
+          264
+        ],
+        [
+          0,
+          325.70526123046875,
+          215
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "left_rgb": {
+      "resolution": [
+        538,
+        400
+      ],
+      "K": [
+        [
+          325.1195068359375,
+          0,
+          269
+        ],
+        [
+          0,
+          325.1195068359375,
+          200
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "right_rgb": {
+      "resolution": [
+        530,
+        398
+      ],
+      "K": [
+        [
+          325.8920593261719,
+          0,
+          265
+        ],
+        [
+          0,
+          325.8920593261719,
+          199
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "target_prim": "/PlacedRobot/Bodies/earphone",
+  "finger_prims": [
+    "/PlacedRobot/Bodies/right_link17",
+    "/PlacedRobot/Bodies/right_link18"
+  ],
+  "gripper_reference_prim": "/PlacedRobot/Bodies/right_link16",
+  "object_prims": [
+    "/PlacedRobot/Bodies/earphone",
+    "/PlacedRobot/Bodies/spare_earphone",
+    "/PlacedRobot/Bodies/docked_phone"
+  ],
+  "task_object_prims": {
+    "earphone": "/PlacedRobot/Bodies/earphone",
+    "spare_earphone": "/PlacedRobot/Bodies/spare_earphone",
+    "docked_phone": "/PlacedRobot/Bodies/docked_phone",
+    "wireless_charger": "/PlacedRobot/Bodies/wireless_charger"
+  },
+  "task_articulations": [],
+  "initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_h_1": -0.00019073486328125,
+    "left_joint1": -0.00019073486328125,
+    "right_joint11": -0.024733906611800194,
+    "joint_h_2": 0.7974748611450195,
+    "left_joint2": 0.00095367431640625,
+    "right_joint12": -0.00629425048828125,
+    "left_joint3": 0.01850128173828125,
+    "right_joint13": 0.00896453857421875,
+    "left_joint4": -0.037194252014160156,
+    "right_joint14": -0.042916297912597656,
+    "left_joint5": -0.00858306884765625,
+    "right_joint15": -0.10318946838378906,
+    "left_joint6": -0.01926422119140625,
+    "right_joint16": -0.01811981201171875,
+    "left_joint7": -0.03026028722524643,
+    "left_joint8": 0.03026028722524643,
+    "right_joint17": -0.04360029101371765,
+    "right_joint18": 0.04360029101371765
+  },
+  "initial_object_poses": {
+    "/PlacedRobot/Bodies/earphone": {
+      "position": [
+        2.5449476242065434,
+        -0.9863775372505187,
+        0.8250370621681214
+      ],
+      "quaternion_wxyz": [
+        0.9762959938268827,
+        -2.0822364183241666e-20,
+        -2.946763166833708e-10,
+        -0.21643967389917157
+      ]
+    },
+    "/PlacedRobot/Bodies/spare_earphone": {
+      "position": [
+        2.1789999008178715,
+        -0.8269999623298645,
+        0.8250370621681213
+      ],
+      "quaternion_wxyz": [
+        0.996917331734747,
+        -5.820766632247093e-11,
+        3.3105610216699565e-10,
+        0.07845912111968055
+      ]
+    },
+    "/PlacedRobot/Bodies/docked_phone": {
+      "position": [
+        2.3224506378173833,
+        -0.7991929054260254,
+        0.9044451713562013
+      ],
+      "quaternion_wxyz": [
+        0.8233418184926332,
+        0.5658671212839024,
+        -0.02470628524149673,
+        -0.035947885065456056
+      ]
+    }
+  },
+  "physics_dt": 0.0033333333333333335,
+  "rendering_dt": 0.016666666666666666,
+  "commands_per_action": 1,
+  "physics_steps_per_command": 15,
+  "finger_joint_signs": [
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ]
+  ],
+  "initial_robot_pose": {
+    "position": [
+      2.151327840759007,
+      -1.5085931887822603,
+      0.06706302336306247
+    ],
+    "quaternion_wxyz": [
+      -0.6564378533235259,
+      7.388186962923164e-05,
+      6.776169761951636e-05,
+      0.7543800996008728
+    ]
+  },
+  "reset_pose_frame": "world",
+  "fixed_joint_positions": {
+    "joint_lift": 0.44858358383178715
+  },
+  "lift_adaptation": {
+    "delta_m": 0.28,
+    "source_position_m": 0.16858358383178712,
+    "reset_position_m": 0.44858358383178715,
+    "already_applied": true
+  },
+  "arm_control": {
+    "stiffness_scale": 1.0,
+    "damping_scale": 1.0,
+    "effort_scale": 1.0,
+    "response_speed": 1.0,
+    "direct_targets": false
+  },
+  "robot_physics": {
+    "schema_version": "arx.lift.physics.v1",
+    "angular_drive": {
+      "stiffness_per_degree": 3000.0,
+      "damping_per_degree_s": 70.0,
+      "passive_damping": 0.2,
+      "max_effort_Nm": 100.0
+    },
+    "finger_drive": {
+      "stiffness_N_m": 4000.0,
+      "damping_N_s_m": 6.0,
+      "passive_damping": 1.0,
+      "max_effort_N": 20.0
+    },
+    "gravity_compensation": true,
+    "lift_drive": {
+      "stiffness_N_m": 800.0,
+      "damping_N_s_m": 70.0,
+      "max_effort_N": 2000.0,
+      "support_effort_N": 436.15590230083495,
+      "lifted_mass_kg": 44.46033751964569
+    },
+    "rigid_body": {
+      "linear_damping": 0.15,
+      "angular_damping": 0.15,
+      "max_depenetration_velocity_m_s": 3.0,
+      "solver_position_iterations": 16,
+      "solver_velocity_iterations": 4
+    },
+    "articulation": {
+      "self_collision": false,
+      "solver_position_iterations": 16,
+      "solver_velocity_iterations": 4
+    },
+    "contact": {
+      "offset_m": 0.001,
+      "rest_offset_m": 0.0
+    },
+    "robot_material": {
+      "static_friction": 0.7,
+      "dynamic_friction": 0.7,
+      "restitution": 0.0
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layout": "000",
+  "scene": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/episode-000/exact/rtx_bundle/scene.usd",
+  "stage_sha256": "39144378dbc21a8b1b86a7427104b04718fb6a58facaf6f74bf446ba683569c8",
+  "demo": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickeraser-ten-ink-20261116/rtx/episode-000/three_view_real_vs_sim.mp4"
+}

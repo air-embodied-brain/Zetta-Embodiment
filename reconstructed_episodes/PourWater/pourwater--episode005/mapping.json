@@ -1,0 +1,177 @@
+{
+  "schema_version": "arx.portable_scene.v1",
+  "native_to_stage_joint": {
+    "joint_wheel1": "joint_wheel1",
+    "joint_wheel2": "joint_wheel2",
+    "joint_wheel3": "joint_wheel3",
+    "joint_lift": "joint_lift",
+    "joint_h_1": "joint_h_1",
+    "joint_h_2": "joint_h_2",
+    "left_catch_joint1": "left_catch_joint1",
+    "left_catch_joint2": "left_catch_joint2",
+    "left_arm_joint6": "left_arm_joint6",
+    "left_arm_joint5": "left_arm_joint5",
+    "left_arm_joint4": "left_arm_joint4",
+    "left_arm_joint3": "left_arm_joint3",
+    "left_arm_joint2": "left_arm_joint2",
+    "left_arm_joint1": "left_arm_joint1",
+    "right_catch_joint1": "right_catch_joint1",
+    "right_catch_joint2": "right_catch_joint2",
+    "right_arm_joint6": "right_arm_joint6",
+    "right_arm_joint5": "right_arm_joint5",
+    "right_arm_joint4": "right_arm_joint4",
+    "right_arm_joint3": "right_arm_joint3",
+    "right_arm_joint2": "right_arm_joint2",
+    "right_arm_joint1": "right_arm_joint1"
+  },
+  "link_prims": {
+    "base_link": "/PlacedRobot/Bodies/base_link",
+    "wheel_1": "/PlacedRobot/Bodies/wheel_1",
+    "wheel_2": "/PlacedRobot/Bodies/wheel_2",
+    "wheel_3": "/PlacedRobot/Bodies/wheel_3",
+    "lift_1": "/PlacedRobot/Bodies/lift_1",
+    "h_base_link": "/PlacedRobot/Bodies/h_base_link",
+    "h_link1_1": "/PlacedRobot/Bodies/h_link1_1",
+    "h_link2_1": "/PlacedRobot/Bodies/h_link2_1",
+    "left_arm_base_link": "/PlacedRobot/Bodies/left_arm_base_link",
+    "left_arm_left_catch": "/PlacedRobot/Bodies/left_arm_left_catch",
+    "left_arm_right_catch": "/PlacedRobot/Bodies/left_arm_right_catch",
+    "left_arm_link6": "/PlacedRobot/Bodies/left_arm_link6",
+    "left_arm_link5": "/PlacedRobot/Bodies/left_arm_link5",
+    "left_arm_link4": "/PlacedRobot/Bodies/left_arm_link4",
+    "left_arm_link3": "/PlacedRobot/Bodies/left_arm_link3",
+    "left_arm_link2": "/PlacedRobot/Bodies/left_arm_link2",
+    "left_arm_link1": "/PlacedRobot/Bodies/left_arm_link1",
+    "right_arm_base_link": "/PlacedRobot/Bodies/right_arm_base_link",
+    "right_arm_left_catch": "/PlacedRobot/Bodies/right_arm_left_catch",
+    "right_arm_right_catch": "/PlacedRobot/Bodies/right_arm_right_catch",
+    "right_arm_link6": "/PlacedRobot/Bodies/right_arm_link6",
+    "right_arm_link5": "/PlacedRobot/Bodies/right_arm_link5",
+    "right_arm_link4": "/PlacedRobot/Bodies/right_arm_link4",
+    "right_arm_link3": "/PlacedRobot/Bodies/right_arm_link3",
+    "right_arm_link2": "/PlacedRobot/Bodies/right_arm_link2",
+    "right_arm_link1": "/PlacedRobot/Bodies/right_arm_link1"
+  },
+  "target_prims": {
+    "kettle": "/PlacedRobot/Bodies/kettle",
+    "cup_red": "/PlacedRobot/Bodies/cup_red",
+    "cup_blue": "/PlacedRobot/Bodies/cup_blue"
+  },
+  "camera_sources": {
+    "front": "head",
+    "left": "left_wrist",
+    "right": "right_wrist"
+  },
+  "sdk_to_native": {
+    "updated_utc": "2026-10-25",
+    "status": "User instructed 2026-10-25: both arms use identical signs; negate J1, J2, J5 and J6 with zero offsets. Supersedes unchanged left-arm mapping; left-arm physical validation remains pending.",
+    "input": "Raw recorded SDK arm angles in radians, native J1..J6 order; do not apply again to an already converted cache",
+    "equation": "q_sim[j](t) = sign[j] * q_sdk[j](t) + offset_rad[j]",
+    "left_signs": [
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "left_offset_rad": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "right_signs": [
+      -1,
+      -1,
+      1,
+      1,
+      -1,
+      -1
+    ],
+    "right_offset_rad_episode002": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "right_initial_sdk_j1_rad": 0.041008949279785156,
+    "right_j1": {
+      "normalized_joint": "right_joint11",
+      "formula": "q_sim_J1(t) = -q_sdk_J1(t)",
+      "meaning": "Direct angle negation, including initial angle; no episode anchoring offset",
+      "scope": "User-confirmed SDK-to-URDF direction convention; zero offsets"
+    },
+    "right_j2": {
+      "normalized_joint": "right_joint12",
+      "formula": "q_sim_J2(t) = -q_sdk_J2(t)",
+      "evidence": "Earlier SDK end-effector pose comparison favors this sign inversion"
+    },
+    "right_j6": {
+      "normalized_joint": "right_joint16",
+      "formula": "q_sim_J6(t) = -q_sdk_J6(t)",
+      "initial_sdk_rad": -0.3496227264404297,
+      "initial_sim_rad": 0.3496227264404297,
+      "initial_sim_deg": 20.031906646893557,
+      "meaning": "Negate full trajectory, no leveling offset"
+    },
+    "initial_frame": "t=0 denotes first recorded state, not zero joint angles or horizontal grippers; URDF geometry is posed with recorded angles after conversion",
+    "rejected_trial": "Constant +19.46115365 degree J6 leveling offset was explicitly reverted; do not combine with J6 sign inversion; earlier J1 initial-angle-preserving offset 0.08201789855957031 rad is superseded by direct J1 negation",
+    "integration_rules": [
+      "Apply order, units, signs and zero offsets exactly once before FK; preserve raw source states",
+      "qvel_sim = sign * qvel_sdk; qacc_sim = sign * qacc_sdk; no position offsets on derivatives",
+      "Transform both attached wrist cameras through corrected link FK; retain local extrinsics unless separately calibrated",
+      "User instructed identical left/right signs on 2026-10-25; apply left_signs and right_signs exactly once to raw SDK trajectories, never reuse old converted caches",
+      "SDK end-effector pose conventions are separate from joint conversion; verify quaternion order, handedness, frame and TCP interpretation independently",
+      "Use direct negation on raw SDK J1/J2/J5/J6 with zero offsets; do not retain the former J1 episode anchor"
+    ],
+    "validation_limits": {
+      "diagnostics": "Prior trials were diagnostic kinematic renders; the new run regenerates object dynamics and the full delivery",
+      "j1_only_original_residuals": {
+        "position_distance_rms_m": 0.0010896633666553164,
+        "relative_rotation_angle_rms_rad": 4.260905360085501e-06
+      },
+      "j1_only_reversed_residuals": {
+        "position_distance_rms_m": 0.002948726051793077,
+        "relative_rotation_angle_rms_rad": 0.11455430156642578
+      },
+      "comparison_scope": "Historical residuals apply to earlier J2-only / anchored J1+J2 trials, not the confirmed J1/J2/J5/J6 convention",
+      "interpretation": "Visual motion favors reversal but SDK orientation-angle agreement degrades in J1-only test. Cause unresolved; do not claim SDK pose convention error proven. Pairwise rotation-angle agreement is weaker than full orientation agreement; position-distance comparison can depend on TCP offset."
+    },
+    "right_j5": {
+      "normalized_joint": "right_joint15",
+      "formula": "q_sim_J5(t) = -q_sdk_J5(t)",
+      "evidence": "User confirmed along with J1/J2/J6"
+    },
+    "historical_evidence": {
+      "latest_directory": "runs/pen-episode002-lift/artifacts/diagnosis_j1_j6_reversed",
+      "videos": [
+        "side_front.mp4",
+        "right_wrist.mp4"
+      ],
+      "reproduce": ".venv/bin/python runs/pen-episode002-lift/artifacts/scripts/render_j1_j6_trial.py",
+      "render": "968 frames/view, 30 fps; side_front 960x720, right_wrist 640x480; nearest-cache sampling",
+      "original_j2_check": "runs/pen-episode002-lift/artifacts/right_arm_mapping_check.json",
+      "j1_only_comparison": "runs/pen-episode002-lift/artifacts/external_diagnosis_base_reversed/sdk_invariant_comparison.json"
+    },
+    "evidence": {
+      "run_directory": "runs/pen-episode002-lift-j1j2j5j6",
+      "status": "full pipeline rerun requested; see run verification for completion",
+      "reproduce": "bash runs/pen-episode002-lift-j1j2j5j6/artifacts/scripts/run_lift.sh"
+    }
+  },
+  "gripper": {
+    "jaw_width_m": "clip(sdk_position,0,5) * 0.089 / 5",
+    "native_catch_qpos": "first catch = -width/2, second catch = +width/2 on both arms",
+    "maximum_total_opening_m": 0.089,
+    "maximum_per_catch_travel_m": 0.0445,
+    "open_state": "SDK position 5 (or a larger value after clipping) is the 8.9 cm total-opening state, with 4.45 cm travel per catch, and is expected for initially open grippers",
+    "native_limit_note": "Matches the source LIFT URDF limits: first catch [-0.0445, 0] m and second catch [0, 0.0445] m. Do not halve this total width again.",
+    "status": "User-corrected 2026-10-21: 8.9 cm total opening (4.45 cm per catch). The earlier conversion treated 4.4 cm total opening as though it were per-catch travel, producing an incorrect 2.2 cm per catch. This remains a linear approximation, not a hardware jaw calibration."
+  },
+  "conversion_application": "Exactly once to raw states in physical_replay/runtime/source/modeling_agent/isaac_replay/trajectory.py; reset and cache are already converted."
+}

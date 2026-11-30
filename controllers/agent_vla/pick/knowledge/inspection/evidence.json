@@ -1,0 +1,85 @@
+{
+  "episodes": [
+    {
+      "episode": "000",
+      "onset": 102,
+      "pre_step": 101,
+      "pre_delta_world_m": [
+        -0.056408176367840124,
+        -0.03966808745687733,
+        0.025823619163513167
+      ],
+      "final_step": 124,
+      "success": true,
+      "max_lift_m": 0.05540001455762622,
+      "held_out": false,
+      "first_touch": 110,
+      "first_jaw_closing": 102
+    },
+    {
+      "episode": "003",
+      "onset": 79,
+      "pre_step": 78,
+      "pre_delta_world_m": [
+        -0.06649291362200804,
+        -0.0372446696696449,
+        0.08172547439384459
+      ],
+      "final_step": 121,
+      "success": true,
+      "max_lift_m": 0.04712844192083043,
+      "held_out": false,
+      "first_touch": 79,
+      "first_jaw_closing": 99
+    },
+    {
+      "episode": "029",
+      "onset": 68,
+      "pre_step": 67,
+      "pre_delta_world_m": [
+        -0.054990650357397364,
+        -0.048486411636078364,
+        0.19601052621650705
+      ],
+      "final_step": 125,
+      "success": true,
+      "max_lift_m": 0.04697587863602637,
+      "held_out": false,
+      "first_touch": 83,
+      "first_jaw_closing": 68
+    },
+    {
+      "episode": "069",
+      "onset": 65,
+      "pre_step": 64,
+      "pre_delta_world_m": [
+        -0.058094971822115316,
+        -0.0913085275483767,
+        0.3028499744300843
+      ],
+      "final_step": 360,
+      "success": false,
+      "max_lift_m": 0.0,
+      "held_out": true,
+      "first_touch": 106,
+      "first_jaw_closing": 65
+    }
+  ],
+  "fit_pre_stage_relative_poses_m": [
+    [
+      0.07438855810019779,
+      -0.004506922963387005,
+      0.10239121786656726
+    ],
+    [
+      0.07593718900541922,
+      -0.006067345303224783,
+      0.09974730491772715
+    ],
+    [
+      0.06062619133427885,
+      -0.00888605447395454,
+      0.09979263441554546
+    ]
+  ]
+}

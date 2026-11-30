@@ -1,12 +1,10 @@
-* text=auto eol=lf
-
-*.gif binary
-*.jpeg binary
-*.jpg binary
-*.mp4 binary
-*.npy binary
-*.npz binary
-*.png binary
-*.pt binary
-*.safetensors binary
-*.zip binary
+* -text
+*.usd -text
+*.usdc -text
+*.usdz -text
+*.npz -text
+*.npy -text
+*.mp4 -text
+*.png -text
+*.jpg -text
+*.zip -text

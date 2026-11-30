@@ -1,0 +1,18 @@
+{
+  "schema_version": "arx.pi05.model_profile.v1",
+  "profile_id": "pi05-lift-rtc-v2-7000",
+  "model": "pi05-lift-rtc-v2-7000",
+  "camera_sources": {
+    "head": "front_rgb",
+    "left_wrist": "left_rgb",
+    "right_wrist": "right_rgb"
+  },
+  "norm_stats_sha256": "e7b80834caba0e6aec456de71e9f683c05077f8d0c6b2d287c9f743351cd1bb4",
+  "params_metadata_sha256": "303a4e354814928e1d29b75e310f2c1ac7e7e29b62f48395b631045ca1cffc73",
+  "tokenizer_sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6",
+  "action_horizon": 50,
+  "state_dim": 17,
+  "action_dim": 16,
+  "action_hz": 20,
+  "action_semantic": "absolute_eef_training_frames"
+}

@@ -1,0 +1,5 @@
+{
+  "status": "ready",
+  "bundle": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-128-draw-00/episode_000000",
+  "execution_lock_sha256": "40d86d9ce914457783ec03ca282e46a4329e02aef486a6ff4dd025f6856c8241"
+}

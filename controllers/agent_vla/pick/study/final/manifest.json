@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "id": "pick--episode000",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/final/originals/pick--episode000/trial.json",
+      "held_out": false,
+      "original_source": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode000",
+      "source_scene_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be",
+      "final_scene_usd_sha256": "9216f81731127c61e0ed1f164cc169c4dbaca783fdb86762b497df5e023f78be"
+    },
+    {
+      "id": "pick--episode003",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/final/originals/pick--episode003/trial.json",
+      "held_out": false,
+      "original_source": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode003",
+      "source_scene_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d",
+      "final_scene_usd_sha256": "65f2dfe69dbbf4b21b15e442e871f9f701236ff37c416f25024e371b7c46848d"
+    },
+    {
+      "id": "pick--episode029",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/final/originals/pick--episode029/trial.json",
+      "held_out": false,
+      "original_source": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029",
+      "source_scene_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "final_scene_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049"
+    },
+    {
+      "id": "pick--episode069",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/final/originals/pick--episode069/trial.json",
+      "held_out": true,
+      "original_source": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode069",
+      "source_scene_usd_sha256": "33563dafa6f22117926cf2c8b7389afeba325ae757412c7e32743e9fa2f50520",
+      "final_scene_usd_sha256": "33563dafa6f22117926cf2c8b7389afeba325ae757412c7e32743e9fa2f50520"
+    }
+  ],
+  "scene_placements_physics_cameras_unchanged": true,
+  "steps": 360,
+  "policy_seed": 42,
+  "rule": "study.rules_v06:factory",
+  "selection": "explicit no-motion; see round05/REVIEW.md",
+  "evaluation_scope": "four authorized originals",
+  "selected_frozen": "study/selected/frozen",
+  "evaluation_scope_reason": "Four authorized original scenes; generic ten-original guidance adapted, no invented sources or extra seeds."
+}

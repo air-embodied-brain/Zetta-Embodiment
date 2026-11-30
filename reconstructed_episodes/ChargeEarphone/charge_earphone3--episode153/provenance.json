@@ -1,0 +1,268 @@
+{
+  "scene": "/opt/zetta-rsr/reconstructed_episodes/ChargeEarphone/charge_earphone3--episode153",
+  "source_input": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode153/input",
+  "source_episode": "charge_earphone3/episode153",
+  "lerobot_episode_index": 183,
+  "task": "ChargeEarphone",
+  "annotations": {
+    "target": [
+      162,
+      135
+    ],
+    "target_axis": [
+      [
+        150,
+        140
+      ],
+      [
+        171,
+        131
+      ]
+    ],
+    "yaw": 0,
+    "dock": {
+      "front": [
+        126,
+        75
+      ],
+      "right": [
+        41,
+        101
+      ]
+    },
+    "release_weight": 0.96
+  },
+  "gripper_phases": {
+    "left": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          0.0,
+          false
+        ]
+      ]
+    },
+    "right": {
+      "source": "measured_gap_hysteresis",
+      "transitions": [
+        [
+          0.0,
+          false
+        ],
+        [
+          3.160806882,
+          true
+        ],
+        [
+          5.716963662,
+          false
+        ]
+      ]
+    }
+  },
+  "grasp_time_s": 3.160806882,
+  "release_time_s": 5.716963662,
+  "duration_s": 7.963283114,
+  "grasp_hand_world": [
+    [
+      0.054109947384764503,
+      0.9947117327125314,
+      0.08729651996529977,
+      2.305268353563839
+    ],
+    [
+      0.28387969056382434,
+      0.06849280201889822,
+      -0.9564105067161212,
+      -1.0568897677655134
+    ],
+    [
+      -0.9573319355789847,
+      0.07653303127169325,
+      -0.278672316969161,
+      0.9624700092722991
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "release_hand_world": [
+    [
+      0.23681222545826794,
+      0.956173888172214,
+      -0.17219600881301994,
+      2.307191075221685
+    ],
+    [
+      0.9298344778107851,
+      -0.27443552173292435,
+      -0.24513871233553342,
+      -0.9320723893018479
+    ],
+    [
+      -0.2816519372343252,
+      -0.10206194192160375,
+      -0.9540731346512925,
+      0.9125697432654452
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "target_world": [
+    [
+      0.9603431404902698,
+      -0.2788208251068864,
+      -3.3881317890172014e-21,
+      2.304300583041672
+    ],
+    [
+      0.27882082510688644,
+      0.9603431404902701,
+      0.0,
+      -1.0412339296342499
+    ],
+    [
+      1.3552527156068805e-20,
+      -2.710505431213761e-20,
+      0.9999999999999999,
+      0.8251458193778989
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "charger_world": [
+    [
+      0.9961946980917451,
+      0.08715574274765808,
+      -3.3881317890172014e-21,
+      2.2868302091340924
+    ],
+    [
+      -0.08715574274765814,
+      0.9961946980917458,
+      -2.710505431213761e-20,
+      -0.8167058034513578
+    ],
+    [
+      1.1011428314305904e-20,
+      -2.710505431213761e-20,
+      1.0000000000000002,
+      0.812445819377899
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "charger_visual_xy": [
+    2.275365600665481,
+    -0.7979265403028796
+  ],
+  "charger_release_xy": [
+    2.277868810751115,
+    -0.7727103649474931
+  ],
+  "template": "/opt/zetta-rsr/reconstructed_episodes/ChargeEarphone/charge_earphone--episode003",
+  "fit_candidates": 105,
+  "camera_serials": {
+    "front": "218622277430",
+    "left": "315122270885",
+    "right": "230422272728"
+  },
+  "replay": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode153/replay_production1",
+  "video": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/comparisons/production1/charge_earphone3--episode153-camera-v2.mp4",
+  "video_sha256": "2d8c3d909cf68db11f2ad7ce6a4c05a17135e8649969de4c27d3387b0b4dcbd3",
+  "comparison_frames": 160,
+  "comparison_fps": 20,
+  "max_sync_error_s": 0.03204624999999961,
+  "camera_alignment": {
+    "front": {
+      "count": 181,
+      "end_s": 7.947773905,
+      "max_capture_error_s": 0.0033282930000000377
+    },
+    "left": {
+      "count": 181,
+      "end_s": 7.96953856,
+      "max_capture_error_s": 0.0023317926666666933
+    },
+    "right": {
+      "count": 181,
+      "end_s": 7.965697309,
+      "max_capture_error_s": 0.002926904
+    }
+  },
+  "physical_success": false,
+  "task_audit": {
+    "physics_gate": false,
+    "physics_reporting_error": "Physical replay acceptance gates failed; see physics.json",
+    "target": "earphone",
+    "duration_s": 7.970000000000001,
+    "maximum_lift_m": 0.11500918865203869,
+    "final_charger_local_position_m": [
+      0.024166511225623744,
+      -0.0428120625906917,
+      0.025301814079285
+    ],
+    "final_charger_local_orientation_euler_xyz_deg": [
+      0.4538829628921774,
+      -57.03872773838275,
+      89.79475952472575
+    ],
+    "final_collider_bottom_above_table_m": -0.00144606488255683,
+    "last_second_drift_m": 3.816559456422177e-07,
+    "contact_pair_samples": {
+      "/PlacedRobot/Bodies/earphone / /Supports/Table": 6141,
+      "/PlacedRobot/Bodies/right_link17 / /PlacedRobot/Bodies/earphone": 4149,
+      "/PlacedRobot/Bodies/right_link18 / /PlacedRobot/Bodies/earphone": 2005,
+      "/PlacedRobot/Bodies/earphone / /PlacedRobot/Bodies/wireless_charger/inset_tray_contact": 2159
+    },
+    "final_supported_on_charger": false
+  },
+  "preloaded_phone": {
+    "first_second_drift_mm": 0.40719674652137827,
+    "final_drift_mm": 5.9604644775390625e-05,
+    "final_center_above_table_mm": 91.69691801071178,
+    "final_tilt_from_vertical_deg": 21.01342826503117,
+    "touched_table": false,
+    "touched_charger": true,
+    "finished_upright_on_charger": true
+  },
+  "placement_v2": {
+    "previous_scene": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode153/scene_production1",
+    "previous_replay": "/opt/external/robo_data/simulated/Charging/lerobot_new30_v1/ChargeEarphone/charge_earphone3--episode153/replay_production1",
+    "label": "clear",
+    "target_translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_yaw_change_deg": 0.0,
+    "charger_translation_mm": [
+      9.06152678640293,
+      -42.986791489649235,
+      0.0
+    ],
+    "evidence": {
+      "release_local_mm": [
+        67.7735906818499,
+        -33.033449672467135,
+        38.674592971802085
+      ],
+      "release_time_s": 5.416666666666667
+    }
+  }
+}

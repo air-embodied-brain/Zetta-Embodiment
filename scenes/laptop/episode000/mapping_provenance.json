@@ -1,0 +1,79 @@
+{
+  "policy_control_channels": 14,
+  "native_policy_joint_count": 16,
+  "finger_range_semantic": "per-catch nonnegative magnitude; native pair [-magnitude,+magnitude]",
+  "native_finger_joint_ranges_m": {
+    "left_joint7": [
+      -0.0445,
+      0
+    ],
+    "left_joint8": [
+      0,
+      0.0445
+    ],
+    "right_joint17": [
+      -0.0445,
+      0
+    ],
+    "right_joint18": [
+      0,
+      0.0445
+    ]
+  },
+  "state_dim": 17,
+  "action_dim": 16,
+  "observation_order": [
+    "left_xyz3",
+    "left_euler_xyz3",
+    "left_per_catch_m",
+    "right_xyz3",
+    "right_euler_xyz3",
+    "right_per_catch_m",
+    "head_yaw_rad",
+    "head_pitch_rad",
+    "lift_m"
+  ],
+  "action_order": [
+    "left_xyz3",
+    "left_euler_xyz3",
+    "left_per_catch_m",
+    "right_xyz3",
+    "right_euler_xyz3",
+    "right_per_catch_m",
+    "head_yaw_rad",
+    "head_pitch_rad"
+  ],
+  "EEF_frame": "native arm-base frames and link6 origin, Euler XYZ; training TCP/frame transfer not certified",
+  "policy_transfer_validated": false,
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "a168efe9d22dc1505425e051efaa54781c406cc07a890351813fbe678dabb5d4",
+  "calibration_version": 1,
+  "camera_extrinsics": "unmodified transferred baseline v1, not independently measured for episode009",
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_total_opening_m": 0.089,
+  "maximum_per_catch_m": 0.0445
+}

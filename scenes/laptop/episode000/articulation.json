@@ -1,0 +1,85 @@
+{
+  "schema_version": "arx.articulation.v1",
+  "robot": "LIFT",
+  "root_body": "base_link",
+  "isaac_articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "controllable_joints": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    "left_joint7",
+    "left_joint8",
+    "right_joint11",
+    "right_joint12",
+    "right_joint13",
+    "right_joint14",
+    "right_joint15",
+    "right_joint16",
+    "right_joint17",
+    "right_joint18"
+  ],
+  "non_robot_joints": [
+    "joint_wheel1",
+    "joint_wheel2",
+    "joint_wheel3",
+    "joint_lift",
+    "joint_h_1",
+    "joint_h_2"
+  ],
+  "non_robot_joints_note": "legacy field name means auxiliary non-policy ROBOT DOFs; not task objects",
+  "auxiliary_robot_joints": [
+    "joint_wheel1",
+    "joint_wheel2",
+    "joint_wheel3",
+    "joint_lift",
+    "joint_h_1",
+    "joint_h_2"
+  ],
+  "task_object_joints": [
+    "lid_hinge"
+  ],
+  "task_free_root": "/PlacedRobot/Bodies/laptop_base",
+  "native_links": 26,
+  "native_joints": 25,
+  "units": {
+    "revolute": "rad",
+    "prismatic": "m"
+  },
+  "head_visual_omissions": [
+    "h_link2_1 camera housing render-only; full mesh retained invisible"
+  ],
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "a168efe9d22dc1505425e051efaa54781c406cc07a890351813fbe678dabb5d4",
+  "calibration_version": 1,
+  "camera_extrinsics": "unmodified transferred baseline v1, not independently measured for episode009",
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_total_opening_m": 0.089,
+  "maximum_per_catch_m": 0.0445
+}

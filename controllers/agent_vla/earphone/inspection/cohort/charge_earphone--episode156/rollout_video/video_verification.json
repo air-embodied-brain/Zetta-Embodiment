@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "expected_observations": 346,
+  "streams": {
+    "front_rgb": {
+      "width": 320,
+      "height": 240,
+      "duration": "17.300000",
+      "nb_read_frames": "346"
+    },
+    "left_rgb": {
+      "width": 320,
+      "height": 240,
+      "duration": "17.300000",
+      "nb_read_frames": "346"
+    },
+    "right_rgb": {
+      "width": 320,
+      "height": 240,
+      "duration": "17.300000",
+      "nb_read_frames": "346"
+    },
+    "three_view": {
+      "width": 960,
+      "height": 240,
+      "duration": "17.300000",
+      "nb_read_frames": "346"
+    },
+    "external_side_front": {
+      "width": 1280,
+      "height": 720,
+      "duration": "17.300000",
+      "nb_read_frames": "346"
+    }
+  },
+  "policy_source": "recorded original camera images; no physics rerun"
+}

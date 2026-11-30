@@ -1,9 +1,0 @@
-{
-  "source": "existing same-host native online qualification and reviewed Round4 execution",
-  "round4_executed_motions": 40,
-  "qualification_log": "study/qualification.log",
-  "qualification_log_sha256": "af4accbddbf37b9ccc0f3cb8de186c7e6602a3c33957f29f9302a81a98e85e12",
-  "generic_native_runner": "scripts/deployment/run_arx_heartbeat_rollout.py",
-  "no_motion_adapter": true,
-  "fresh_inference_required": true
-}

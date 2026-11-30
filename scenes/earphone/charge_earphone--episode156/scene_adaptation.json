@@ -1,0 +1,170 @@
+{
+  "T_world_from_execution": [
+    [
+      -0.13817867853094112,
+      0.9904073163566914,
+      2.2507337693370534e-05,
+      2.1513278407590084
+    ],
+    [
+      -0.9904072963312477,
+      -0.13817868026470714,
+      0.0001992338641965528,
+      -1.5085931887822606
+    ],
+    [
+      0.00020043271098502333,
+      5.238440600787117e-06,
+      0.9999999798996434,
+      0.06706302336306251
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "placement": "opposite/chair side; yaw +180 degrees relative to close-computer",
+  "table_surface_z_m": 0.8124458193778992,
+  "source_episode": "/opt/external/robo_data/archives/ChargeEarphone/charge_earphone--episode156",
+  "object_fit": {
+    "earphone": [
+      2.377210828057546,
+      -1.03057396563345,
+      5.7068728097092105
+    ],
+    "charger": [
+      2.2865313753052283,
+      -0.8045610489775842,
+      -0.3897832447329961
+    ]
+  },
+  "lift_change": {
+    "delta_m": 0.28,
+    "source_position_m": 0.16921087147076358,
+    "reset_position_m": 0.4492108714707636,
+    "already_applied": true
+  },
+  "room_source": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/pickuppens-room-v2/artifacts/scene.usd",
+  "chair_side": true,
+  "stock_gripper_refit": {
+    "method": "bounded stock jaw midpoint and recorded release fit",
+    "grasp_dispatch_s": 7.202684293,
+    "last_grasp_dispatch_s": 10.621617711,
+    "release_dispatch_s": 13.818422086,
+    "target_xy_adjustment_mm": [
+      -0.3638820385757278,
+      1.8040477814014464
+    ],
+    "estimated_release_before_charger_mm": [
+      18.68004431209025,
+      -51.00519867380737,
+      -20.44614419327872
+    ],
+    "estimated_release_after_charger_mm": [
+      17.98515483901797,
+      -50.14902687706102,
+      -18.972679904520334
+    ],
+    "stock_grasp_point_above_table_mm": 10.948069891859147,
+    "right_hand_origin_above_table_before_mm": 202.62018343762466,
+    "right_hand_origin_above_table_after_mm": 192.6201836386283
+  },
+  "lift28_verification": {
+    "right_hand_origin_above_table_before_mm": 192.6201836386283,
+    "right_hand_origin_above_table_after_mm": 182.62018383963152,
+    "object_placement_change": null
+  },
+  "placement_pass": {
+    "label": "charger_visual",
+    "evidence": {
+      "release_time_s": 13.818422086,
+      "case_held_at_final_release": false,
+      "release_charger_local_before_mm": [
+        114.65057332662323,
+        -195.4508892288438,
+        11.853575706481937
+      ],
+      "release_charger_local_after_mm": [
+        121.65057332662323,
+        -197.4508892288438,
+        11.853575706481937
+      ],
+      "front_projected_pixel_shift": [
+        -6.933200780371806,
+        -0.483086563762285
+      ],
+      "anchors": {
+        "front": {
+          "real_minus_sim_reset_px": [
+            -14.285714285714286,
+            -5.714285714285714
+          ],
+          "world_to_pixel_local_jacobian_px_per_mm": [
+            [
+              0.9204323422929406,
+              -0.2450871921606108
+            ],
+            [
+              -0.046689757425568246,
+              -0.40495743287063135
+            ]
+          ],
+          "residual_after_shift_px": [
+            -7.352513505342481,
+            -5.231199150523429
+          ]
+        },
+        "right": {
+          "real_minus_sim_reset_px": [
+            20.0,
+            28.571428571428573
+          ],
+          "world_to_pixel_local_jacobian_px_per_mm": [
+            [
+              0.9395452082493989,
+              0.17603970181232853
+            ],
+            [
+              -0.06405227998754981,
+              -0.36169000009661545
+            ]
+          ],
+          "residual_after_shift_px": [
+            26.224737054121135,
+            28.846442611708955
+          ]
+        }
+      },
+      "finger_and_case_min_clearance_before_mm": [
+        1.952654478703953,
+        172.8790664411905
+      ],
+      "finger_and_case_min_clearance_after_mm": [
+        8.281978518271686,
+        178.09488109844946
+      ],
+      "preloaded_phone_support_gaps_m": {
+        "bottom_gap": 0.00024999999999968103,
+        "back_gap": 0.0001999999999999294,
+        "lip_gap": 0.0005143568550400393
+      }
+    },
+    "phone_or_case_shift_world_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "charger_shift_world_mm": [
+      -6.986232120715918,
+      2.0475743589615236,
+      0.0
+    ],
+    "charger_shift_local_mm": [
+      -6.999999999999972,
+      1.99999999999996,
+      0.0
+    ]
+  }
+}

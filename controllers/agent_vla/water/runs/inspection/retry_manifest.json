@@ -1,0 +1,32 @@
+{
+  "model": "/opt/zetta-rsr/controllers/agent_vla/water/runs/pi05_multitask900_pen_physics_v1/pi05-lift-rtc-v4-sim-pen20-water15-phone7-900",
+  "jobs": [
+    {
+      "id": "pourwater--episode004",
+      "gpu": 2,
+      "vla_port": 39611,
+      "gateway_port": 39893,
+      "task_sha256": "ba3a322f913b7c33e11de535a3745e97358e005429187ce4a2c8dc5b8e083441",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode005",
+      "gpu": 2,
+      "vla_port": 39611,
+      "gateway_port": 49479,
+      "task_sha256": "08c47a0873bef9e9b615d409724c7d6a93fb2f33c391da2d4524799c5a6b3a71",
+      "reset_seed": 0,
+      "inference_seed": 42
+    },
+    {
+      "id": "pourwater--episode007",
+      "gpu": 2,
+      "vla_port": 39611,
+      "gateway_port": 54627,
+      "task_sha256": "e1a4ef46a1f658cd0984f214fd54c31f5d76a40cad294179c50e8ccc64b33db0",
+      "reset_seed": 0,
+      "inference_seed": 42
+    }
+  ]
+}

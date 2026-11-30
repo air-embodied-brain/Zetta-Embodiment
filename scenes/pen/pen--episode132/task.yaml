@@ -1,0 +1,74 @@
+{
+  "control": {
+    "arm_filter_alpha": 0.35,
+    "gripper_command_offsets": [
+      0,
+      0
+    ],
+    "gripper_filter_alpha": 0.35,
+    "lock_left_arm": false,
+    "lock_right_arm": false,
+    "lock_right_gripper": false,
+    "max_gripper_delta": 100.0,
+    "max_gripper_step": 0.32,
+    "max_joint_delta": 100.0,
+    "max_joint_step": 0.0,
+    "model_left_gripper": null,
+    "model_right_gripper": null,
+    "zero_left_model_state": false,
+    "zero_right_model_state": false
+  },
+  "display_name": "PutPensInRack",
+  "execution_steps": 30,
+  "failure": {
+    "evaluator": "nonfinite_state",
+    "parameters": {}
+  },
+  "instruction": "Pick up the pen and place it in the pen box.",
+  "max_steps": 360,
+  "name": "put_pens_in_rack",
+  "schema_version": "zetta_arx_task_v1",
+  "start_state": [
+    -0.00095367431640625,
+    -0.00057220458984375,
+    0.01430511474609375,
+    -0.036049842834472656,
+    -0.01544952392578125,
+    0.004068467766046524,
+    -0.10246439271847183,
+    0.00057220458984375,
+    -0.00629425048828125,
+    0.00629425048828125,
+    -0.050545692443847656,
+    0.02613067626953125,
+    0.08258914947509766,
+    -3.327885906348068
+  ],
+  "starting_scenes": {
+    "allowed_scene_ids": [
+      "pen--episode132"
+    ],
+    "default_scene_id": "pen--episode132",
+    "selection": "explicit"
+  },
+  "success": {
+    "evaluator": "pen_tall_cup_progress_v2",
+    "parameters": {
+      "cup_depth_m": 0.0928,
+      "cup_half_xy_m": [
+        0.0502,
+        0.0219
+      ],
+      "cup_origin_m": [
+        -0.0514,
+        0.0231,
+        0.0476
+      ],
+      "lift_height_m": 0.05,
+      "pen_half_length_m": 0.0754,
+      "pen_prim": "/PlacedRobot/Bodies/pen",
+      "rack_prim": "/PlacedRobot/Bodies/pen_rack"
+    }
+  },
+  "task_id": 0
+}

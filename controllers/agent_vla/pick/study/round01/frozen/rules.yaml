@@ -1,0 +1,17 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "Contact",
+      "hypotheses": [
+        "H01"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "each committed descending approach at or below 100 mm above eraser, before first measured finger contact; 100 mm is the fitted successful preparation height",
+      "risk_criterion": "horizontal object-frame error exceeds 8 mm from median successful fitting preparation",
+      "action": "translate 10 mm or full remaining error if smaller toward median successful horizontal object-relative target; preserve height, orientation and jaw",
+      "handback": "stock native move_eef completes then fresh VLA inference",
+      "implementation": "study/rules_v01.py"
+    }
+  ]
+}

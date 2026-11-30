@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/pen-astra",
+  "executor": {
+    "kind": "codex",
+    "command": ["codex"],
+    "model": "gpt-6-astra",
+    "reasoning_effort": "high",
+    "sandbox": "danger-full-access",
+    "timeout_seconds": 43200,
+    "heartbeat_seconds": 30
+  },
+  "policy": {"max_attempts": 3, "retry_delay_seconds": 10, "stop_on_failure": true},
+  "acceptance": {
+    "required_files": ["scene.blend", "readme.md", "verification.json", "portable_scene.zip"],
+    "required_checks": ["video_alignment", "visual_review", "physics", "portable_bundle"],
+    "validator_command": [],
+    "validator_timeout_seconds": 300
+  },
+  "shared_context": "Input uses chenfu-lift-episode-v3. Use host timestamps and RGB-D streams from head, left_wrist, and right_wrist. Model only the table, book, pens, and pen rack; simplify or omit background. The task is to put a pen into the rack. Camera-to-robot extrinsics are unavailable and gripper values are SDK positions, so report those limitations and do not invent calibration. Render sim videos from the editable Blender scene; never copy or re-encode real videos.",
+  "tasks": [
+    {"id": "PenEpisode002", "input_dir": "../input_data/pen_generation/episode_002", "episode": 2},
+    {"id": "PenEpisode003", "input_dir": "../input_data/pen_generation/episode_003", "episode": 3},
+    {"id": "PenEpisode004", "input_dir": "../input_data/pen_generation/episode_004", "episode": 4},
+    {"id": "PenEpisode005", "input_dir": "../input_data/pen_generation/episode_005", "episode": 5},
+    {"id": "PenEpisode006", "input_dir": "../input_data/pen_generation/episode_006", "episode": 6}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "workers": 1,
+  "jobs": [
+    {
+      "id": "runtime-smoke-003",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode003/trial.json"
+    }
+  ]
+}

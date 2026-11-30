@@ -1,0 +1,274 @@
+"""Observation-only controller for the ChargeEarphone batch layouts."""
+import argparse
+import base64
+from io import BytesIO
+import json
+import math
+import time
+
+import cv2
+import numpy as np
+from PIL import Image
+
+from api.runtime import Context
+
+
+PICK_WRIST = np.array([0.39435672, 0.67354326, 0.50866722, -0.36342799])
+CARRY_WRIST = np.array([0.32346272, 0.69789712, 0.61527633, -0.17247179])
+UPRIGHT_WRIST = np.array([-0.05413380, 0.74295496, 0.66581725, 0.04212904])
+
+
+class Checkpoint(Exception):
+    pass
+
+
+def quaternion_product(q, r):
+    w, v = q[0], q[1:]
+    s, u = r[0], r[1:]
+    return np.r_[w * s - v @ u, w * u + s * v + np.cross(v, u)]
+
+
+def rotation_delta(current, target):
+    relative = quaternion_product(target, current * [1, -1, -1, -1])
+    if relative[0] < 0:
+        relative = -relative
+    length = np.linalg.norm(relative[1:])
+    return relative[1:] * (2 * math.atan2(length, relative[0]) / max(length, 1e-12))
+
+
+class Episode:
+    def __init__(self, ctx, review_all=False):
+        self.ctx = ctx
+        self.review_all = review_all
+        self.frames = []
+        self.gemini_calls = 0
+        self.step = "observe"
+        self.empty_rack_rgb = None
+        self.shelf_pixel = None
+
+    def observe(self):
+        result = self.ctx.call("arx_observe")
+        self.state = json.loads(next(x["text"] for x in result["content"] if x["type"] == "text"))
+        self.images = dict(zip(self.state["rgb_cameras"], self.ctx.images(result)))
+        self.frames.append(self.state["frame_id"])
+        self.pose = self.state["robot_state"]["eef"]["right"]["pose_world"]
+        self.wrist = np.array(self.pose["position_m"])
+        self.q = np.array(self.pose["quaternion_wxyz"])
+
+    def query(self, camera, prompt):
+        self.gemini_calls += 1
+        result = self.ctx.value("gemini_generate", messages=[{"role": "user", "content": [
+            {"type": "text", "text": prompt}, self.images[camera],
+        ]}], max_tokens=4096, reasoning={"effort": "minimal"})
+        if result["finish_reason"] != "stop":
+            raise Checkpoint("Gemini response did not finish")
+        response = result["message"]["content"]
+        if not isinstance(response, str):
+            raise Checkpoint("Gemini did not return a text answer")
+        return response.strip()
+
+    def rgb(self, camera):
+        return np.asarray(Image.open(BytesIO(base64.b64decode(self.images[camera]["data"]))).convert("RGB"), dtype=int)
+
+    def depth(self, camera, pixels, frame_id=None):
+        result = self.ctx.value("arx_pixel_to_position", frame_id=frame_id or self.frames[-1], camera=camera,
+                                pixels=[list(map(int, pixel)) for pixel in pixels], radius=1, output_frame="world")
+        points = [item["position_m"] for item in result["points"]
+                  if item["valid"] and item["depth_spread_m"] < 0.013]
+        if not points:
+            raise Checkpoint(f"No consistent calibrated depth for {camera}, pixels {pixels}")
+        return np.array(points)
+
+    def case(self, camera="right_rgb"):
+        image = self.rgb(camera)
+        r, g, b = np.moveaxis(image, -1, 0)
+        mask = (g - r > 9) & (b - r > 8) & (g < 118) & (r < 77) & (abs(g - b) < 26)
+        if camera == "right_rgb":
+            mask[:100, :] = False
+        else:
+            px, py = self.shelf_pixel
+            mask[:max(0, py - 32), :] = False
+            mask[min(mask.shape[0], py + 5):, :] = False
+            mask[:, :max(0, px - 32)] = False
+            mask[:, min(mask.shape[1], px + 32):] = False
+        y, x = np.nonzero(mask)
+        if len(x) < 75:
+            raise Checkpoint(f"Teal case mask too sparse in {camera}: {len(x)} pixels")
+        center = np.array([np.median(x), np.median(y)], dtype=int)
+        distances = (x - center[0]) ** 2 + (y - center[1]) ** 2
+        indices = np.argsort(distances)[[0, 5, 15, 25, 35]]
+        position = np.median(self.depth(camera, np.c_[x[indices], y[indices]]), axis=0)
+        print("case", camera, self.frames[-1], center.tolist(), len(x), position.tolist(), flush=True)
+        return position
+
+    def move(self, delta, target=None, speed=0.055, translation_tolerance=0.032):
+        delta = np.asarray(delta, dtype=float)
+        rotation = rotation_delta(self.q, target) if target is not None else np.zeros(3)
+        if np.linalg.norm(delta) > 0.23 or np.linalg.norm(rotation) > 1.22:
+            raise Checkpoint(f"Motion outside tested limits: {delta.tolist()}, {rotation.tolist()}")
+        old = self.wrist.copy()
+        result = self.ctx.value("arx_move_eef", arm="right", frame="world",
+                                delta_xyz_m=delta.tolist(), delta_rotvec_rad=rotation.tolist(),
+                                speed_m_s=speed, based_on_frame_id=self.frames[-1])
+        print(self.step, "move", result.get("provenance"), flush=True)
+        self.observe()
+        error = np.linalg.norm(self.wrist - old - delta)
+        if error > translation_tolerance:
+            raise Checkpoint(f"Measured wrist translation differs by {error:.3f} m")
+
+    def gripper(self, opening):
+        result = self.ctx.value("arx_gripper", arm="right", opening=opening, based_on_frame_id=self.frames[-1])
+        print(self.step, "gripper", result.get("provenance"), flush=True)
+        self.observe()
+        return self.state["robot_state"]["grippers"]["right"]["joint_separation_m"]
+
+    def review(self, prompt):
+        if self.review_all:
+            raise Checkpoint(prompt)
+
+    def pickup(self):
+        self.step = "locate_target"
+        self.observe()
+        answer = self.query("right_rgb", "Is there a single teal/dark turquoise earphone charging case on the desk in the lower half, in front of the open jaws? Answer only YES, NO or UNSURE.")
+        if answer.upper().rstrip(".") != "YES":
+            raise Checkpoint(f"Target identity uncertain: {answer}")
+        self.observe()
+        case = self.case()
+        self.review("Review teal case identity and depth before approach.")
+        self.step = "high_pitch"
+        wrist_target = case + [-0.024, -0.067, 0.184]
+        if np.linalg.norm(wrist_target - self.wrist) > 0.23:
+            safe_approach = wrist_target - self.wrist
+            self.move([safe_approach[0] * 0.5, safe_approach[1] * 0.5, max(safe_approach[2], 0.0)],
+                      target=PICK_WRIST)
+        self.move(wrist_target - self.wrist, target=PICK_WRIST)
+        self.step = "advance_above_case"
+        self.move(case + [-0.023, -0.049, 0.184] - self.wrist, speed=0.043)
+        self.step = "straddle"
+        self.move(case + [-0.023, -0.049, 0.127] - self.wrist, speed=0.045)
+        case = self.case()
+        grasp_center = np.mean(self.depth("right_rgb", [[94, 148], [262, 155]]), axis=0)
+        if np.linalg.norm((case - grasp_center)[:2]) > 0.024 or not 0.0 < case[2] - grasp_center[2] < 0.022:
+            raise Checkpoint(f"Jaw tips do not straddle case at contact height: case={case}, jaws={grasp_center}")
+        self.review("Review measured jaw-to-case alignment before closing.")
+        self.step = "close_and_lift"
+        separation = self.gripper(0)
+        if not 0.050 < separation < 0.075:
+            raise Checkpoint(f"Unexpected measured grasp separation {separation:.4f} m")
+        self.move([0, 0, 0.07])
+        held = self.case()
+        if held[2] - case[2] < 0.045:
+            raise Checkpoint("Case did not follow lift by at least 45 mm")
+        self.review("Review depth-confirmed pickup before carrying.")
+
+    def place(self, resume_alignment=False, shelf_frame=None):
+        self.step = "locate_shelf"
+        if shelf_frame is not None:
+            if shelf_frame.split(":")[0] != self.frames[-1].split(":")[0]:
+                raise Checkpoint("Saved shelf frame belongs to a different episode")
+            archive = self.ctx.call("arx_recording", frame_id=shelf_frame, cameras=["front_rgb"])
+            self.images["front_rgb"] = self.ctx.images(archive)[0]
+        self.empty_rack_rgb = self.rgb("front_rgb")
+        r, g, b = np.moveaxis(self.empty_rack_rgb, -1, 0)
+        fabric = (g - r > 11) & (b - r > 12) & (g < 120) & (r > 48)
+        fabric[:25, :] = False
+        fabric[91:, :] = False
+        count, labels, stats, _ = cv2.connectedComponentsWithStats(fabric.astype(np.uint8), 8)
+        candidates = [i for i in range(1, count) if 15 <= stats[i, 2] <= 45
+                      and 15 <= stats[i, 3] <= 44 and stats[i, 4] >= 200]
+        if len(candidates) != 1:
+            raise Checkpoint(f"Expected one grey fabric component, got {len(candidates)}")
+        y, x = np.nonzero(labels == candidates[0])
+        px = int(np.median(x))
+        py = int(np.percentile(y, 95)) + 29
+        self.shelf_pixel = (px, py)
+        print("rack fabric and shelf", px, py, len(x), flush=True)
+        target = np.median(self.depth("front_rgb", [[px, py], [px - 2, py], [px + 2, py]], frame_id=shelf_frame), axis=0)
+        if not 0.817 < target[2] < 0.841:
+            raise Checkpoint(f"Shelf height inconsistent with expected visible tray: {target}")
+        if not resume_alignment:
+            self.step = "carry_and_rotate"
+            # Start transit above the table and split long lateral transfers.
+            lateral = np.clip((target[0] - self.wrist[0]) * 0.44, -0.10, 0.045)
+            self.move([lateral, 0.022, -0.025], target=CARRY_WRIST)
+            lateral = np.clip((target[0] - self.wrist[0]) * 0.38, -0.075, 0.04)
+            self.move([lateral, 0.03, -0.026],
+                      target=np.array([0.03460136, 0.72872768, 0.67744034, -0.09398565]))
+            self.step = "set_down"
+            self.move(target + [0.001, -0.132, 0.024] - self.wrist, target=UPRIGHT_WRIST)
+        self.step = "align_above_tray"
+        case = self.case()
+        offset = case - target
+        if 0.053 <= offset[2] < 0.086 and np.linalg.norm(offset[:2]) < 0.032:
+            correction = np.array([0.10, -0.23, 0.0])
+            half_angle = np.linalg.norm(correction) / 2
+            adjustment = np.r_[math.cos(half_angle), correction * math.sin(half_angle) / (2 * half_angle)]
+            self.move([np.clip(-offset[0], -0.012, 0.012), -0.010, 0.035 - offset[2]],
+                      target=quaternion_product(adjustment, self.q), speed=0.030)
+            case = self.case()
+        offset = case - target
+        if 0.051 < offset[2] < 0.073 and np.linalg.norm(offset[:2]) < 0.031:
+            self.move([np.clip(-offset[0], -0.008, 0.008), -0.008, 0.031 - offset[2]], speed=0.025)
+            case = self.case()
+        if not 0.014 < case[2] - target[2] < 0.053 or np.linalg.norm((case - target)[:2]) > 0.032:
+            raise Checkpoint(f"Held case and tray are not aligned: case={case}, tray={target}")
+        self.review("Review measured upright case position before release.")
+        self.step = "release_and_withdraw"
+        self.gripper(1)
+        before_withdrawal = self.wrist.copy()
+        self.move([0.018, -0.091, 0.022], translation_tolerance=0.060)
+        if before_withdrawal[1] - self.wrist[1] < 0.065:
+            raise Checkpoint("Gripper did not withdraw by the expected distance")
+        separation = self.state["robot_state"]["grippers"]["right"]["joint_separation_m"]
+        first = self.case("front_rgb")
+        first_time = self.state["simulation_time_s"]
+        answer = self.query("front_rgb", "The grey fabric panel is behind a silver tray on the right of the upright phone. Is a teal case visibly resting on that lower silver tray with the robot gripper clear of it? Answer only YES, NO or UNSURE.")
+        self.observe()
+        for _ in range(24):
+            if self.state["simulation_time_s"] - first_time >= 1.0:
+                break
+            time.sleep(0.8)
+            self.observe()
+        else:
+            raise Checkpoint("Could not observe one second of continuing simulation")
+        second = self.case("front_rgb")
+        if (answer.upper().rstrip(".") != "YES" or separation < 0.082
+                or np.linalg.norm(first - second) > 0.008
+                or np.linalg.norm((second - target)[:2]) > 0.041):
+            raise Checkpoint("Post-release observations did not jointly establish stable placement and separation.")
+
+
+def main(ctx, review_all=False, pickup_only=False, resume_place=False, resume_alignment=False, shelf_frame=None):
+    episode = Episode(ctx, review_all)
+    try:
+        if resume_place or resume_alignment:
+            episode.observe()
+            held = episode.case()
+            jaw = episode.state["robot_state"]["grippers"]["right"]["joint_separation_m"]
+            if not 0.043 < jaw < 0.075 or held[2] < 0.88:
+                raise Checkpoint("Cannot confirm elevated case in the jaws for placement resume")
+        else:
+            episode.pickup()
+        if not pickup_only:
+            episode.place(resume_alignment=resume_alignment, shelf_frame=shelf_frame)
+        result = {"status": "pickup_verified" if pickup_only else "completion_claim"}
+    except Checkpoint as exc:
+        result = {"status": "needs_agent", "why": str(exc), "resume_step": episode.step}
+    except (ConnectionError, RuntimeError) as exc:
+        result = {"status": "blocked", "why": str(exc), "resume_step": episode.step}
+    result.update(frames=episode.frames, gemini_calls=episode.gemini_calls)
+    ctx.write_text("output/charge-earphone-controller-" + result.get("resume_step", episode.step) + ".json", json.dumps(result, indent=2) + "\n")
+    print(json.dumps(result), flush=True)
+    return result
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--review-all", action="store_true")
+    parser.add_argument("--pickup-only", action="store_true")
+    parser.add_argument("--resume-place", action="store_true")
+    parser.add_argument("--resume-alignment", action="store_true")
+    parser.add_argument("--shelf-frame")
+    args = parser.parse_args()
+    with Context() as ctx:
+        main(ctx, review_all=args.review_all, pickup_only=args.pickup_only, resume_place=args.resume_place, resume_alignment=args.resume_alignment, shelf_frame=args.shelf_frame)

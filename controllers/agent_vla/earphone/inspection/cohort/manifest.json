@@ -1,0 +1,42 @@
+{
+  "workers": 7,
+  "gpu_start": 1,
+  "jobs": [
+    {
+      "id": "charge_earphone--episode029",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode029/trial.json"
+    },
+    {
+      "id": "charge_earphone--episode053",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode053/trial.json"
+    },
+    {
+      "id": "charge_earphone--episode074",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode074/trial.json"
+    },
+    {
+      "id": "charge_earphone--episode095",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode095/trial.json"
+    },
+    {
+      "id": "charge_earphone--episode115",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode115/trial.json"
+    },
+    {
+      "id": "charge_earphone--episode135",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode135/trial.json"
+    },
+    {
+      "id": "charge_earphone--episode156",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode156/trial.json"
+    },
+    {
+      "id": "charge_earphone--episode177",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode177/trial.json"
+    },
+    {
+      "id": "charge_earphone--episode199",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/earphone/fresh/charge_earphone--episode199/trial.json"
+    }
+  ]
+}

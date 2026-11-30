@@ -1,0 +1,34 @@
+{
+  "units": {
+    "head_yaw": "rad",
+    "head_pitch": "rad; recorded = -SDK.getHeadPitch()",
+    "height": "SDK axis position; not calibrated meters"
+  },
+  "method": "Equal-episode median of first 0.5 seconds of state-valid observations within each initial-pose mode. These are measured training-state constants, not UI degree targets.",
+  "tasks": {
+    "CloseLaptop-A": {
+      "height": 19.024757385253906,
+      "head_yaw": -0.00057220458984375,
+      "head_pitch": 0.2992677688598633,
+      "episodes": 108
+    },
+    "CloseLaptop-B": {
+      "height": 18.91756248474121,
+      "head_yaw": -0.0036239624023437504,
+      "head_pitch": 0.628605455160141,
+      "episodes": 84
+    },
+    "PutPenInBox": {
+      "height": 17.731555938720703,
+      "head_yaw": -0.00324249267578125,
+      "head_pitch": 0.6662473678588867,
+      "episodes": 207
+    },
+    "CloseBook": {
+      "height": 12.109124183654785,
+      "head_yaw": -0.00324249267578125,
+      "head_pitch": 0.6738767623901368,
+      "episodes": 115
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "id": "R01",
+      "stage": "Contact",
+      "hypotheses": [
+        "H01"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "Check during descent in the 84 to 108 mm phone local normal band while the jaw is open and contact-free.",
+      "risk_criterion": "Absolute phone-local short-axis offset over 14 mm or long-axis offset over 25 mm.",
+      "action": "Translate toward center in the violated plane components, preserving height, orientation, and jaw. Hand motion is bounded to 9.9 mm.",
+      "handback": "Fresh VLA inference from the final committed pose after bound arx.move_eef completes.",
+      "implementation": "rules_round_02.py"
+    },
+    {
+      "id": "R02",
+      "stage": "Release",
+      "hypotheses": [
+        "H02"
+      ],
+      "intervention_type": "adjustment",
+      "check_timing": "Check the held, nearly upright phone while descending 39 to 58 mm above the charger origin, while poised just over the tray, or at the leading edge of opening.",
+      "risk_criterion": "Lower edge beyond charger Y (-27.0, 8.0) mm or more than 29 mm from phone-pad X center.",
+      "action": "Translate the phone toward the charger pad in the tray plane without changing jaw, orientation or height, then resume VLA.",
+      "handback": "Fresh VLA inference from the final committed pose after bound arx.move_eef completes.",
+      "implementation": "rules_round_02.py"
+    }
+  ]
+}

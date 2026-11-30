@@ -1,0 +1,18 @@
+{
+  "source_scene": "/opt/external/robo_data/simulated/ChargePhone/charge_phone_3--episode036/scene_v5",
+  "charger_profile": "v7",
+  "removed_phone_gripper_prims": [
+    "/PlacedRobot/Bodies/right_link17/charge_rubber_tip",
+    "/PlacedRobot/Bodies/right_link17/charge_rubber_collision",
+    "/PlacedRobot/Bodies/right_link18/charge_rubber_tip",
+    "/PlacedRobot/Bodies/right_link18/charge_rubber_collision"
+  ],
+  "front_edge_y_m": -0.033,
+  "rear_edge_y_m": 0.058,
+  "puck_center_m": [
+    0.104,
+    0.022,
+    0.092
+  ],
+  "task_reset_preserved": true
+}

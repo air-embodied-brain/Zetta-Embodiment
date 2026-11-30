@@ -1,9 +1,0 @@
-{
-    "schema_version": "arx.scene_sweep.v1",
-    "grid": [
-      {"object": "computer", "field": "translation_m", "axis": "x", "values": [-0.03, 0.0, 0.03, 0.06]},
-      {"object": "computer", "field": "translation_m", "axis": "y", "values": [-0.03, 0.0, 0.03]},
-      {"object": "computer", "field": "rotation_deg", "axis": "z", "values": [-5.0, 0.0, 5.0]}
-    ]
-}
-  

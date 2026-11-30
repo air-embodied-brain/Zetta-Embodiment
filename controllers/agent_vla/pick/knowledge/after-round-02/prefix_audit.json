@@ -1,0 +1,56 @@
+[
+  {
+    "source": "000",
+    "version": 2,
+    "first_proposal": 1,
+    "proposals": 57,
+    "onset": 102,
+    "late": 0,
+    "scope": "offline recorded-prefix timing only; no simulated intervention feedback or physical action"
+  },
+  {
+    "source": "000",
+    "version": 3,
+    "first_proposal": 62,
+    "proposals": 29,
+    "onset": 102,
+    "late": 0,
+    "scope": "offline recorded-prefix timing only; no simulated intervention feedback or physical action"
+  },
+  {
+    "source": "003",
+    "version": 2,
+    "first_proposal": 16,
+    "proposals": 23,
+    "onset": 79,
+    "late": 0,
+    "scope": "offline recorded-prefix timing only; no simulated intervention feedback or physical action"
+  },
+  {
+    "source": "003",
+    "version": 3,
+    "first_proposal": 64,
+    "proposals": 9,
+    "onset": 79,
+    "late": 0,
+    "scope": "offline recorded-prefix timing only; no simulated intervention feedback or physical action"
+  },
+  {
+    "source": "029",
+    "version": 2,
+    "first_proposal": 1,
+    "proposals": 30,
+    "onset": 68,
+    "late": 0,
+    "scope": "offline recorded-prefix timing only; no simulated intervention feedback or physical action"
+  },
+  {
+    "source": "029",
+    "version": 3,
+    "first_proposal": 67,
+    "proposals": 1,
+    "onset": 68,
+    "late": 0,
+    "scope": "offline recorded-prefix timing only; no simulated intervention feedback or physical action"
+  }
+]

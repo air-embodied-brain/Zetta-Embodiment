@@ -1,0 +1,2409 @@
+{
+  "layouts": [
+    {
+      "id": "layout000",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout000/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.24839077362103487,
+        0.7007942099068079,
+        0.050815016472157255
+      ],
+      "pose": {
+        "position": [
+          2.737040625732893,
+          1.0814000784038582,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.312874673595627,
+          0,
+          0,
+          0.9497944191362834
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout001",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout001/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.5132391146160723,
+        0.4624127139707816,
+        0.024348171413146304
+      ],
+      "pose": {
+        "position": [
+          2.8069698971801724,
+          1.0515708498874192,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.32273671982590457,
+          0,
+          0,
+          0.9464887794770815
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout002",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout002/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.24425096919332323,
+        0.4490308157577938,
+        0.306718215048883
+      ],
+      "pose": {
+        "position": [
+          2.7500843479848442,
+          1.0800064019774396,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3232893152797955,
+          0,
+          0,
+          0.9463001736372666
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout003",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout003/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.08644237036502778,
+        0.769871774388661,
+        0.1436858552463113
+      ],
+      "pose": {
+        "position": [
+          2.850083576846013,
+          1.0448520987135794,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.31001050290624665,
+          0,
+          0,
+          0.9507331318975983
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout004",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout004/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.029219982412381308,
+        0.3219776520062146,
+        0.648802365581404
+      ],
+      "pose": {
+        "position": [
+          2.7713530920113305,
+          1.062692446741435,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.32853036278898595,
+          0,
+          0,
+          0.9444934095724211
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout005",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout005/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.03160486699193923,
+        0.28011163741365414,
+        0.6882834955944066
+      ],
+      "pose": {
+        "position": [
+          2.7733101876505577,
+          1.06270042481308,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3302551665364884,
+          0,
+          0,
+          0.9438916913374946
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout006",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout006/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.6238620697053948,
+        0.3093089081358379,
+        0.06682902215876714
+      ],
+      "pose": {
+        "position": [
+          2.836357971142429,
+          1.084815015845505,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3290524079655866,
+          0,
+          0,
+          0.9443116608472275
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout007",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout007/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.8548535727921321,
+        0.14249472543210345,
+        0.002651701775764368
+      ],
+      "pose": {
+        "position": [
+          2.828880302871043,
+          1.1021241621414857,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.33591693728603805,
+          0,
+          0,
+          0.9418916133209638
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout008",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout008/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.43750649498837235,
+        0.5552264599620287,
+        0.007267045049598893
+      ],
+      "pose": {
+        "position": [
+          2.836748590892764,
+          1.0713241436119292,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3189010279202254,
+          0,
+          0,
+          0.9477880218653449
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout009",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout009/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.07901502410545798,
+        0.879922018864769,
+        0.04106295702977328
+      ],
+      "pose": {
+        "position": [
+          2.739644775622897,
+          1.0689496692680112,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.30544167061514327,
+          0,
+          0,
+          0.9522107885609311
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout010",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout010/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.15949479566663824,
+        0.18241243473503324,
+        0.6580927695983284
+      ],
+      "pose": {
+        "position": [
+          2.769440809139107,
+          1.0722610275759679,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.33427589956742115,
+          0,
+          0,
+          0.9424752638496097
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout011",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout011/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.6331081371721735,
+        0.3189498430506229,
+        0.0479420197772037
+      ],
+      "pose": {
+        "position": [
+          2.7298575172827713,
+          1.1097861638061763,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3286551398629584,
+          0,
+          0,
+          0.9444499981691244
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout012",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout012/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.20647885005352506,
+        0.039663704906935965,
+        0.753857445039539
+      ],
+      "pose": {
+        "position": [
+          2.8495495358200205,
+          1.0258439134367823,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3401396679079286,
+          0,
+          0,
+          0.9403749285872546
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout013",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout013/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.002864716785598924,
+        0.9813316266337998,
+        0.015803656580601257
+      ],
+      "pose": {
+        "position": [
+          2.7397577452646473,
+          1.0634408216119378,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3012253244416185,
+          0,
+          0,
+          0.9535529895685093
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout014",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout014/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.09607589375104944,
+        0.5413615144889964,
+        0.36256259175995414
+      ],
+      "pose": {
+        "position": [
+          2.7556248052652106,
+          1.0688406140728703,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3194743550961923,
+          0,
+          0,
+          0.94759492212436
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout015",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout015/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.0806580964466098,
+        0.006117616841682856,
+        0.9132242867117073
+      ],
+      "pose": {
+        "position": [
+          2.889186045968607,
+          1.041152649503836,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3415157526024354,
+          0,
+          0,
+          0.9398760507239198
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout016",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout016/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.5500307995906719,
+        0.013613668098309413,
+        0.4363555323110188
+      ],
+      "pose": {
+        "position": [
+          2.85643444375326,
+          1.0777981801494176,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3412083225592875,
+          0,
+          0,
+          0.9399877023750243
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout017",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout017/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.8060592498379717,
+        0.18032293938279706,
+        0.01361781077923109
+      ],
+      "pose": {
+        "position": [
+          2.801069661926298,
+          1.0732127024926794,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3343618249993316,
+          0,
+          0,
+          0.9424447835194996
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout018",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout018/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.026129956030495026,
+        0.19406511900699655,
+        0.7798049249625084
+      ],
+      "pose": {
+        "position": [
+          2.7780482225484597,
+          1.0619073960988406,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3337966602345728,
+          0,
+          0,
+          0.9426451026851225
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout019",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout019/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.03816291160331647,
+        0.7465048704685336,
+        0.21533221792814985
+      ],
+      "pose": {
+        "position": [
+          2.854597445643924,
+          1.0409866562735044,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3109796839348862,
+          0,
+          0,
+          0.9504165592937437
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout020",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout020/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.05502988468986436,
+        0.8640654664350955,
+        0.08090464887504002
+      ],
+      "pose": {
+        "position": [
+          2.818217801341878,
+          1.017536240085894,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3061004060298623,
+          0,
+          0,
+          0.9519992339431548
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout021",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout021/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.35397713923194296,
+        0.29958283114370093,
+        0.3464400296243562
+      ],
+      "pose": {
+        "position": [
+          2.855464290939585,
+          1.0637211433247264,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3294531254629984,
+          0,
+          0,
+          0.9441719325009942
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout022",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout022/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.5304613140743581,
+        0.37059757069196814,
+        0.09894111523367367
+      ],
+      "pose": {
+        "position": [
+          2.839693815679497,
+          1.07778990417767,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3265259349867843,
+          0,
+          0,
+          0.9451882425109859
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout023",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout023/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.07054827002528999,
+        0.8480323072810957,
+        0.08141942269361434
+      ],
+      "pose": {
+        "position": [
+          2.847218947136271,
+          1.043944688055591,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3067663293071297,
+          0,
+          0,
+          0.9517848597258887
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout024",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout024/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.07498118920097378,
+        0.7067507356088737,
+        0.21826807519015254
+      ],
+      "pose": {
+        "position": [
+          2.8540727157496555,
+          1.0436896100237392,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3126278091216309,
+          0,
+          0,
+          0.949875703954896
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout025",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout025/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.19426079715654904,
+        0.2575372245563907,
+        0.5482019782870602
+      ],
+      "pose": {
+        "position": [
+          2.839351366241011,
+          1.025817453577407,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.33118473437488194,
+          0,
+          0,
+          0.9435659339532341
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout026",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout026/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.3951243303690723,
+        0.3859713490501013,
+        0.21890432058082646
+      ],
+      "pose": {
+        "position": [
+          2.8482486762011043,
+          1.0672982604281709,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.32589182208672257,
+          0,
+          0,
+          0.9454070659229261
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout027",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout027/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.15354541465771995,
+        0.5428919763986372,
+        0.30356260894364284
+      ],
+      "pose": {
+        "position": [
+          2.827698965264718,
+          1.0238550428924298,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3194110749440201,
+          0,
+          0,
+          0.9476162541889547
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout028",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout028/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.3432485695095142,
+        0.4821773991273303,
+        0.17457403136315547
+      ],
+      "pose": {
+        "position": [
+          2.8469511691464553,
+          1.063660830065512,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.32192035075407355,
+          0,
+          0,
+          0.946766754681624
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout029",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout029/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.9287674522836923,
+        0.05151539529437404,
+        0.01971715242193366
+      ],
+      "pose": {
+        "position": [
+          2.799134084447913,
+          1.0822367984576398,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3396533286683834,
+          0,
+          0,
+          0.9405506984338947
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout030",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout030/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.010024326346331684,
+        0.2035066777109053,
+        0.786468995942763
+      ],
+      "pose": {
+        "position": [
+          2.8547958219478846,
+          1.0112162047603475,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.33340829445679104,
+          0,
+          0,
+          0.9427825354700912
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout031",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout031/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.3505381576249883,
+        0.14059205279108253,
+        0.5088697895839291
+      ],
+      "pose": {
+        "position": [
+          2.8637583904147474,
+          1.0627766965761416,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3359951317397141,
+          0,
+          0,
+          0.9418637223331261
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout032",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout032/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.3325585568752763,
+        0.3310336430410393,
+        0.3364078000836844
+      ],
+      "pose": {
+        "position": [
+          2.7499734952886006,
+          1.0863930374415827,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3281571279928639,
+          0,
+          0,
+          0.9446231520280853
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout033",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout033/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.24027103409799627,
+        0.2906412795717924,
+        0.4690876863302113
+      ],
+      "pose": {
+        "position": [
+          2.8637594999661693,
+          1.054813413938842,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.32982146791467243,
+          0,
+          0,
+          0.9440433249076076
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout034",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout034/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.039925830567610995,
+        0.5833583889654299,
+        0.37671578046695914
+      ],
+      "pose": {
+        "position": [
+          2.8334844393117997,
+          1.0151641945414513,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3177373905219197,
+          0,
+          0,
+          0.9481787545944705
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout035",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout035/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.500395578823963,
+        0.3313354736377166,
+        0.16826894753832042
+      ],
+      "pose": {
+        "position": [
+          2.8144980813663536,
+          1.050011512426603,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3281446874246292,
+          0,
+          0,
+          0.9446274737244267
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout036",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout036/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.34188694368562667,
+        0.454122570418975,
+        0.20399048589539848
+      ],
+      "pose": {
+        "position": [
+          2.8484667672235666,
+          1.0634352986699769,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3230790680687804,
+          0,
+          0,
+          0.9463719753753322
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout037",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout037/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.4102090995155642,
+        0.05334639310960548,
+        0.5364445073748303
+      ],
+      "pose": {
+        "position": [
+          2.8640642074881244,
+          1.0670603024048526,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3395781847777926,
+          0,
+          0,
+          0.940577831135212
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout038",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout038/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.47358598705160165,
+        0.034546027305636405,
+        0.49186798564276196
+      ],
+      "pose": {
+        "position": [
+          2.8313870081559793,
+          1.046657972360816,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3403496459096719,
+          0,
+          0,
+          0.9402989516792842
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout039",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout039/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.4454033929740732,
+        0.06419141055423387,
+        0.49040519647169284
+      ],
+      "pose": {
+        "position": [
+          2.861087348959392,
+          1.0698517745063751,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3391330623781704,
+          0,
+          0,
+          0.9407384152898212
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout040",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout040/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.04029502183960278,
+        0.16969393053533943,
+        0.7900110476250578
+      ],
+      "pose": {
+        "position": [
+          2.883680516682582,
+          1.0386997974509675,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.33479887418296755,
+          0,
+          0,
+          0.9422896125108339
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout041",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout041/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.24258909959126998,
+        0.3123486068479719,
+        0.44506229356075816
+      ],
+      "pose": {
+        "position": [
+          2.7571253880182613,
+          1.079295458006716,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3289271592436983,
+          0,
+          0,
+          0.9443552953798008
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout042",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout042/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.09545906471964492,
+        0.8984686527526434,
+        0.006072282527711478
+      ],
+      "pose": {
+        "position": [
+          2.7375708037357045,
+          1.0703112735692673,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3046709945170566,
+          0,
+          0,
+          0.952457655279219
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout043",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout043/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.08204675830961099,
+        0.7057034358910174,
+        0.21224980579937172
+      ],
+      "pose": {
+        "position": [
+          2.8243795567383594,
+          1.018970191456854,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.31267121533252096,
+          0,
+          0,
+          0.9498614167879882
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout044",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout044/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.037926399018219994,
+        0.13181746598828623,
+        0.8302561349934937
+      ],
+      "pose": {
+        "position": [
+          2.8857632806291234,
+          1.0383539433696367,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.33635571241745466,
+          0,
+          0,
+          0.9417350130074524
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout045",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout045/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.29179185665914165,
+        0.25731863864061133,
+        0.45088950470024713
+      ],
+      "pose": {
+        "position": [
+          2.8618948452331905,
+          1.0586906001077472,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.33119373372353866,
+          0,
+          0,
+          0.9435627751995421
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout046",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout046/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.6678732378056104,
+        0.23459492845038962,
+        0.09753183374400008
+      ],
+      "pose": {
+        "position": [
+          2.80784983252995,
+          1.0626642528481436,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3321291216655415,
+          0,
+          0,
+          0.9432339299143537
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout047",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout047/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.027441437291503536,
+        0.02531817747944262,
+        0.9472403852290538
+      ],
+      "pose": {
+        "position": [
+          2.786509089053867,
+          1.0612920186251964,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3407282211324407,
+          0,
+          0,
+          0.9401618367727561
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout048",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout048/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.3132533679742111,
+        0.3989899280102724,
+        0.28775670401551645
+      ],
+      "pose": {
+        "position": [
+          2.8239765056634094,
+          1.0357011258522923,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3253547379863507,
+          0,
+          0,
+          0.9455920338443176
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout049",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout049/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.33892910036600504,
+        0.5378824128863592,
+        0.12318848674763581
+      ],
+      "pose": {
+        "position": [
+          2.7390519892792757,
+          1.0877697020147195,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3196182005357468,
+          0,
+          0,
+          0.9475464135789292
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout050",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout050/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.2245935799271466,
+        0.6963620904562943,
+        0.07904432961655916
+      ],
+      "pose": {
+        "position": [
+          2.738906472007492,
+          1.0795249167442231,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.31305834629558044,
+          0,
+          0,
+          0.9497338952647085
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout051",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout051/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.000278286601535454,
+        0.6333941885177267,
+        0.3663275248807378
+      ],
+      "pose": {
+        "position": [
+          2.8336832709369513,
+          1.012284270356189,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3156665486761833,
+          0,
+          0,
+          0.9488701860881007
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout052",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout052/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.6474298763041728,
+        0.18854441742306133,
+        0.1640257062727657
+      ],
+      "pose": {
+        "position": [
+          2.7354781199834584,
+          1.1103487242835415,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.33402372060245494,
+          0,
+          0,
+          0.9425646683781931
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout053",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout053/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.17269430561351634,
+        0.07423776111066488,
+        0.7530679332758188
+      ],
+      "pose": {
+        "position": [
+          2.879386469999287,
+          1.0486216943031443,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.338720652667206,
+          0,
+          0,
+          0.9408869854858776
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout054",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout054/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.2813359749136537,
+        0.33482608934687924,
+        0.383837935739467
+      ],
+      "pose": {
+        "position": [
+          2.8586882471900132,
+          1.058204622825622,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.328000810391166,
+          0,
+          0,
+          0.944677441449058
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout055",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout055/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.5088433910975416,
+        0.47392520277180994,
+        0.017231406130648403
+      ],
+      "pose": {
+        "position": [
+          2.730574382366632,
+          1.100751940523871,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.32226123217623637,
+          0,
+          0,
+          0.9466507794515641
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout056",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout056/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.6325037073130798,
+        0.08423708911588447,
+        0.28325920357103557
+      ],
+      "pose": {
+        "position": [
+          2.847167575857024,
+          1.0845318813156921,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.33831010863413336,
+          0,
+          0,
+          0.9410346807615333
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout057",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout057/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.0407719979158931,
+        0.7745172071301568,
+        0.1847107949539502
+      ],
+      "pose": {
+        "position": [
+          2.823739033351199,
+          1.0160431981042553,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3098177874575399,
+          0,
+          0,
+          0.9507959500202525
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout058",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout058/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.11828951840769615,
+        0.4726049650317333,
+        0.40910551656057054
+      ],
+      "pose": {
+        "position": [
+          2.8336923185685237,
+          1.0208059588190903,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.32231576463224887,
+          0,
+          0,
+          0.9466322136233949
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout059",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout059/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.7532495139830512,
+        0.023115802108108874,
+        0.2236346839088401
+      ],
+      "pose": {
+        "position": [
+          2.841937313670309,
+          1.093690769068333,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3408185660597961,
+          0,
+          0,
+          0.9401290895557611
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout060",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout060/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.7716086452370925,
+        0.22013023941189166,
+        0.008261115351015778
+      ],
+      "pose": {
+        "position": [
+          2.7253131241747908,
+          1.1201696850029004,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.33272436919731435,
+          0,
+          0,
+          0.9430241217181293
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout061",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout061/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.2750774201486009,
+        0.18805858975455486,
+        0.5368639900968444
+      ],
+      "pose": {
+        "position": [
+          2.8665573878262696,
+          1.0570922194442782,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3340437012310082,
+          0,
+          0,
+          0.942557587454416
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout062",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout062/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.05334127290513768,
+        0.6876938872218996,
+        0.25896483987296265
+      ],
+      "pose": {
+        "position": [
+          2.827271960000725,
+          1.0166544113093146,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.31341753387951404,
+          0,
+          0,
+          0.9496154218718669
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout063",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout063/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.28937196693348294,
+        0.32406661394342356,
+        0.38656141912309333
+      ],
+      "pose": {
+        "position": [
+          2.8294203282462402,
+          1.0335195967250732,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.32844427258856,
+          0,
+          0,
+          0.9445233505868299
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout064",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout064/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.6803540896878121,
+        0.030286829147145502,
+        0.28935908116504244
+      ],
+      "pose": {
+        "position": [
+          2.7412271648111948,
+          1.1122439248084848,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.34052438761290743,
+          0,
+          0,
+          0.940235683986124
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout065",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout065/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.20023264878641372,
+        0.3195248694142091,
+        0.4802424817993772
+      ],
+      "pose": {
+        "position": [
+          2.835798251065723,
+          1.0265469240798821,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3286314432650831,
+          0,
+          0,
+          0.9444582439142074
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout066",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout066/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.3152466145152757,
+        0.04771383864797221,
+        0.637039546836752
+      ],
+      "pose": {
+        "position": [
+          2.870899020196629,
+          1.0596287515366125,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.33980933709010147,
+          0,
+          0,
+          0.9404943457705558
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout067",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout067/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.7264247450114499,
+        0.04210554376816897,
+        0.2314697112203811
+      ],
+      "pose": {
+        "position": [
+          2.8428250541003095,
+          1.0916790530036387,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3400394734299756,
+          0,
+          0,
+          0.9404111635393664
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout068",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout068/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.2507241985255327,
+        0.38380944340134415,
+        0.36546635807312317
+      ],
+      "pose": {
+        "position": [
+          2.8583172323054944,
+          1.056025062113905,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3259810017636643,
+          0,
+          0,
+          0.9453763200382999
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout069",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout069/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.4253755798435784,
+        0.5090665804340264,
+        0.06555783972239512
+      ],
+      "pose": {
+        "position": [
+          2.810665474174369,
+          1.0449154301302304,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3208093241096673,
+          0,
+          0,
+          0.9471437998341637
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout070",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout070/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.15814193486145947,
+        0.10936919262034694,
+        0.7324888725181935
+      ],
+      "pose": {
+        "position": [
+          2.878609820207058,
+          1.0476359432909805,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.33727797161080336,
+          0,
+          0,
+          0.9414051040153235
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout071",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout071/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.21613930329446648,
+        0.771603225756935,
+        0.012257470948598543
+      ],
+      "pose": {
+        "position": [
+          2.811791953110679,
+          1.0297104183814958,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.30993867525721935,
+          0,
+          0,
+          0.9507565501114362
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout072",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout072/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.02399019963410734,
+        0.7400471644420712,
+        0.23596263592382138
+      ],
+      "pose": {
+        "position": [
+          2.855902157223433,
+          1.0398536422597526,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.311247471012117,
+          0,
+          0,
+          0.9503288966397694
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout073",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout073/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.049812326566199834,
+        0.19863090408349784,
+        0.7515567693503022
+      ],
+      "pose": {
+        "position": [
+          2.776183521849741,
+          1.0637741694006972,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.333608859895684,
+          0,
+          0,
+          0.9427115829346226
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout074",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout074/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.08683424896099197,
+        0.3009175739450073,
+        0.6122481770940007
+      ],
+      "pose": {
+        "position": [
+          2.8738209861299224,
+          1.0428882066389926,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.32939813714165084,
+          0,
+          0,
+          0.9441911179669136
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout075",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout075/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.3714113893783515,
+        0.28819124250287104,
+        0.34039736811877747
+      ],
+      "pose": {
+        "position": [
+          2.8255802247061585,
+          1.0397665446241335,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3299223871256128,
+          0,
+          0,
+          0.9440080605976504
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout076",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout076/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.09434122565880065,
+        0.7676598142541442,
+        0.13799896008705523
+      ],
+      "pose": {
+        "position": [
+          2.8496508998553485,
+          1.045458845369683,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.31010226144017705,
+          0,
+          0,
+          0.9507032068157171
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout077",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout077/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.14017156341608297,
+        0.48390293783658067,
+        0.37592549874733655
+      ],
+      "pose": {
+        "position": [
+          2.755495347039761,
+          1.0720359474563343,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.32184906698729104,
+          0,
+          0,
+          0.9467909896484071
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout078",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout078/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.3140651633401787,
+        0.1280401559221845,
+        0.5578946807376369
+      ],
+      "pose": {
+        "position": [
+          2.866909935270221,
+          1.0598782194310479,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3365109210758066,
+          0,
+          0,
+          0.9416795633317696
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout079",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout079/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.391617619595575,
+        0.5622070937399722,
+        0.046175286664452704
+      ],
+      "pose": {
+        "position": [
+          2.7341855003019173,
+          1.0919831488205969,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3186123286451793,
+          0,
+          0,
+          0.9478851112003481
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout080",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout080/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.33000739673784635,
+        0.32206374037057883,
+        0.3479288628915749
+      ],
+      "pose": {
+        "position": [
+          2.7506039972247027,
+          1.0861558839644965,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.32852681497330954,
+          0,
+          0,
+          0.9444946436287994
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout081",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout081/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.15880827119239338,
+        0.3136961914339161,
+        0.5274955373736905
+      ],
+      "pose": {
+        "position": [
+          2.838950581619884,
+          1.0232908056587768,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.32887163108431916,
+          0,
+          0,
+          0.9443746344899039
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout082",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout082/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.6152264003282242,
+        0.20203264388482153,
+        0.1827409557869543
+      ],
+      "pose": {
+        "position": [
+          2.7370156109613393,
+          1.1078940415904353,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3334689305784367,
+          0,
+          0,
+          0.9427610897458983
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout083",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout083/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.4398386596139446,
+        0.03772546112095484,
+        0.5224358792651006
+      ],
+      "pose": {
+        "position": [
+          2.833553377688689,
+          1.0440390175073975,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3402191959288908,
+          0,
+          0,
+          0.9403461589869441
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout084",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout084/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.012687355062079079,
+        0.4149591632911262,
+        0.5723534816467948
+      ],
+      "pose": {
+        "position": [
+          2.7677814414460076,
+          1.0617982610431165,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3246957806112624,
+          0,
+          0,
+          0.9458185079883153
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout085",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout085/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.28078525072294225,
+        0.45715865245201753,
+        0.26205609682504033
+      ],
+      "pose": {
+        "position": [
+          2.747152767234491,
+          1.0828908443502048,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3229536954873017,
+          0,
+          0,
+          0.9464147666700342
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout086",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout086/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.2916241948573583,
+        0.6139898076086692,
+        0.0943859975339725
+      ],
+      "pose": {
+        "position": [
+          2.843831958413139,
+          1.0601944429400862,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.31646982089811754,
+          0,
+          0,
+          0.9486025787761244
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout087",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout087/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.9768241801723194,
+        0.013249364553966476,
+        0.009926455273714132
+      ],
+      "pose": {
+        "position": [
+          2.7977588498940236,
+          1.085822741986009,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3412232643170643,
+          0,
+          0,
+          0.9399822784972102
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout088",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout088/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.9042026233518069,
+        0.05571241816388624,
+        0.040084958484307
+      ],
+      "pose": {
+        "position": [
+          2.829874520468601,
+          1.1056045743658458,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.339481080235278,
+          0,
+          0,
+          0.940612883264039
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout089",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout089/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.397657070394073,
+        0.3822196428903959,
+        0.22012328671553097
+      ],
+      "pose": {
+        "position": [
+          2.8482641171375436,
+          1.0674798720724186,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3260465799700071,
+          0,
+          0,
+          0.9453537050701508
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout090",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout090/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.41512167704926795,
+        0.46807700948537323,
+        0.11680131346535877
+      ],
+      "pose": {
+        "position": [
+          2.8134498286643717,
+          1.0439412408509723,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.32250278383423553,
+          0,
+          0,
+          0.9465685154383534
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout091",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout091/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.15561464807545095,
+        0.004937583193911693,
+        0.8394477687306373
+      ],
+      "pose": {
+        "position": [
+          2.7787020225817654,
+          1.071203554750609,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.34156414512796435,
+          0,
+          0,
+          0.9398584652824078
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout092",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout092/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.2815402966269501,
+        0.48432836621774905,
+        0.23413133715530074
+      ],
+      "pose": {
+        "position": [
+          2.7457238573571736,
+          1.0830652947878403,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.32183149182589577,
+          0,
+          0,
+          0.9467969639099602
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout093",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout093/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.10374400786162341,
+        0.06739824355197249,
+        0.828857748586404
+      ],
+      "pose": {
+        "position": [
+          2.855229502713147,
+          1.0179479861432845,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.33900142671952593,
+          0,
+          0,
+          0.9407858590997878
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout094",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout094/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.08630123852366338,
+        0.6437079172457025,
+        0.2699908442306342
+      ],
+      "pose": {
+        "position": [
+          2.8272277803879566,
+          1.019038397542844,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3152395049210761,
+          0,
+          0,
+          0.9490121466752229
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout095",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout095/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.7982884760597805,
+        0.10258242139441164,
+        0.0991291025458078
+      ],
+      "pose": {
+        "position": [
+          2.805545128288207,
+          1.0722759092573735,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.33755673394326524,
+          0,
+          0,
+          0.9413051850327585
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout096",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout096/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.021005071242537282,
+        0.8673489022622823,
+        0.11164602649518035
+      ],
+      "pose": {
+        "position": [
+          2.744282758605605,
+          1.0643711007646939,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.3059640128956708,
+          0,
+          0,
+          0.9520430782337413
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout097",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout097/trial.json",
+      "source": "pick--episode003",
+      "sample_weights": [
+        0.10358212413960227,
+        0.0032175354273881614,
+        0.8932003404330094
+      ],
+      "pose": {
+        "position": [
+          2.8877519824107694,
+          1.0429285155900017,
+          0.8319642766269864
+        ],
+        "quaternion_wxyz": [
+          -0.3416346817111006,
+          0,
+          0,
+          0.9398328278221372
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout098",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout098/trial.json",
+      "source": "pick--episode029",
+      "sample_weights": [
+        0.12444740982662142,
+        0.8276974235311746,
+        0.047855166642203996
+      ],
+      "pose": {
+        "position": [
+          2.7391578926117823,
+          1.0722715339551623,
+          0.8222488476266185
+        ],
+        "quaternion_wxyz": [
+          -0.30761070496014614,
+          0,
+          0,
+          0.9515122984985123
+        ]
+      },
+      "accepted": false
+    },
+    {
+      "id": "layout099",
+      "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/candidates/layout099/trial.json",
+      "source": "pick--episode000",
+      "sample_weights": [
+        0.15736969049597685,
+        0.6466266886693403,
+        0.19600362083468295
+      ],
+      "pose": {
+        "position": [
+          2.822178415411901,
+          1.0245945408307027,
+          0.839063
+        ],
+        "quaternion_wxyz": [
+          -0.3151186405161804,
+          0,
+          0,
+          0.9490522864411814
+        ]
+      },
+      "accepted": false
+    }
+  ],
+  "sampling": "Convex combinations of fitting tray-relative XY/yaw, transformed into sampled source tray; source Z unchanged; matching USD/config transforms;069 excluded",
+  "hypotheses": "study/round04/frozen",
+  "code": "study/rules_v04.py",
+  "collection": "100 randomized paired trials using frozen Round4 rule",
+  "frozen_rule": "study/round04/frozen"
+}

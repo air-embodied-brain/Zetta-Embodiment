@@ -1,0 +1,601 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="pen_episode000_cropped_foundationpose">
+  <compiler angle="radian" meshdir="." autolimits="true" balanceinertia="true" fusestatic="false" inertiafromgeom="false" />
+  <option timestep="0.0033333333333333335" gravity="0 0 -9.81" integrator="implicitfast" iterations="80" cone="elliptic" />
+  <visual>
+    <global offwidth="640" offheight="480" />
+    <quality shadowsize="2048" />
+  </visual>
+  <default>
+    <geom condim="4" friction="0.7 0.005 0.0001" solref="0.007 1" solimp="0.95 0.99 0.001" contype="0" conaffinity="0" />
+    <joint damping="1" armature="0.01" />
+  </default>
+  <asset>
+    <mesh name="base_link_mesh" file="robot/meshes/base_link.obj" />
+    <mesh name="wheel_1_mesh" file="robot/meshes/wheel_1.obj" />
+    <mesh name="wheel_2_mesh" file="robot/meshes/wheel_2.obj" />
+    <mesh name="wheel_3_mesh" file="robot/meshes/wheel_3.obj" />
+    <mesh name="lift_1_mesh" file="robot/meshes/lift_1.obj" />
+    <mesh name="h_base_link_mesh" file="robot/meshes/h_base_link.obj" />
+    <mesh name="h_link1_1_mesh" file="robot/meshes/h_link1_1.obj" />
+    <mesh name="h_link2_1_mesh" file="robot/meshes/h_link2_1.obj" />
+    <mesh name="left_base_link_mesh" file="robot/meshes/left_base_link.obj" />
+    <mesh name="left_link7_mesh" file="robot/meshes/left_link7.obj" />
+    <mesh name="left_link8_mesh" file="robot/meshes/left_link8.obj" />
+    <mesh name="left_link6_mesh" file="robot/meshes/left_link6.obj" />
+    <mesh name="left_link5_mesh" file="robot/meshes/left_link5.obj" />
+    <mesh name="left_link4_mesh" file="robot/meshes/left_link4.obj" />
+    <mesh name="left_link3_mesh" file="robot/meshes/left_link3.obj" />
+    <mesh name="left_link2_mesh" file="robot/meshes/left_link2.obj" />
+    <mesh name="left_link1_mesh" file="robot/meshes/left_link1.obj" />
+    <mesh name="right_base_link_mesh" file="robot/meshes/right_base_link.obj" />
+    <mesh name="right_link17_mesh" file="robot/meshes/right_link17.obj" />
+    <mesh name="right_link18_mesh" file="robot/meshes/right_link18.obj" />
+    <mesh name="right_link16_mesh" file="robot/meshes/right_link16.obj" />
+    <mesh name="right_link15_mesh" file="robot/meshes/right_link15.obj" />
+    <mesh name="right_link14_mesh" file="robot/meshes/right_link14.obj" />
+    <mesh name="right_link13_mesh" file="robot/meshes/right_link13.obj" />
+    <mesh name="right_link12_mesh" file="robot/meshes/right_link12.obj" />
+    <mesh name="right_link11_mesh" file="robot/meshes/right_link11.obj" />
+  </asset>
+  <worldbody>
+    <light pos="-1 -2 3" dir="0 0 -1" diffuse=".8 .8 .8" />
+    <body name="base_link" gravcomp="1">
+      <inertial pos="0.0153000752504 -0.00397127911489 0.216857831676" mass="67.7696558151508" fullinertia="7.900786 8.068966 2.254894 -0.021075 0.25289 0.12408" />
+      <geom name="base_link_visual" type="mesh" mesh="base_link_mesh" rgba=".63 .65 .68 1" group="1" />
+      <body name="wheel_1" gravcomp="1" pos="-0.182349 0.315838 0.03" quat="1 0 0 0">
+        <inertial pos="-0.00130522059163 0.00225986717553 1.31897037611e-07" mass="4.24803000494366" fullinertia="0.008031 0.010834 0.006629 -0.002428 0 0" />
+        <joint name="joint_wheel1" type="hinge" axis="-0.500000174844 0.866025302838 0" />
+        <geom name="wheel_1_visual" type="mesh" mesh="wheel_1_mesh" rgba=".63 .65 .68 1" group="1" />
+      </body>
+      <body name="wheel_2" gravcomp="1" pos="-0.182349 -0.315838 0.03" quat="1 0 0 0">
+        <inertial pos="-0.00130522059162 -0.00225986717553 -1.31897035727e-07" mass="4.24803000494366" fullinertia="0.008031 0.010834 0.006629 0.002428 0 0" />
+        <joint name="joint_wheel2" type="hinge" axis="-0.500000174844 -0.866025302838 0" />
+        <geom name="wheel_2_visual" type="mesh" mesh="wheel_2_mesh" rgba=".63 .65 .68 1" group="1" />
+      </body>
+      <body name="wheel_3" gravcomp="1" pos="0.364699 0 0.03" quat="1 0 0 0">
+        <inertial pos="0.00260894415947 -1.31897035534e-07 2.86956807261e-07" mass="4.24803000494366" fullinertia="0.012235 0.006629 0.006629 0 0 0" />
+        <joint name="joint_wheel3" type="hinge" axis="1 0 -0" />
+        <geom name="wheel_3_visual" type="mesh" mesh="wheel_3_mesh" rgba=".63 .65 .68 1" group="1" />
+      </body>
+      <body name="lift_1" gravcomp="1" pos="0.022199 0.07 0.233" quat="1 0 0 0">
+        <inertial pos="-0.139568999161 -0.0706171781853 0.0732379889148" mass="17.38744536890084" fullinertia="0.187458 0.178157 0.29708 -0.000206 0.023942 -0.000153" />
+        <joint name="joint_lift" type="slide" axis="0 0 1" range="0.0 0.86" limited="true" />
+        <geom name="lift_1_visual" type="mesh" mesh="lift_1_mesh" rgba=".63 .65 .68 1" group="1" />
+        <body name="h_base_link" gravcomp="1" pos="-0.258786 -0.07 0.220008" quat="2.6794896585e-08 0 1 0">
+          <inertial pos="-0.00207430767385 -1.53078816458e-08 -0.024619861717" mass="0.9930933606993821" fullinertia="0.000391 0.000452 0.000532 0 1.7e-05 0" />
+          <geom name="h_base_link_visual" type="mesh" mesh="h_base_link_mesh" rgba=".63 .65 .68 1" group="1" />
+          <body name="h_link1_1" gravcomp="1" pos="0 0 -0.046" quat="1 0 0 0">
+            <inertial pos="-1.31215124955e-08 -0.00179566015363 -0.0404485568834" mass="1.1585686692835446" fullinertia="0.000714 0.000677 0.000524 0 0 3.4e-05" />
+            <joint name="joint_h_1" type="hinge" axis="0 -0 1" />
+            <geom name="h_link1_1_visual" type="mesh" mesh="h_link1_1_mesh" rgba=".63 .65 .68 1" group="1" />
+            <body name="h_link2_1" gravcomp="1" pos="0 0.025 -0.047" quat="1 0 0 0">
+              <inertial pos="0.0308159359758 -0.0225047114936 -0.0659240377971" mass="1.5752562353484625" fullinertia="0.004555 0.004541 0.00636 0.000214 0.000252 -0.000299" />
+              <joint name="joint_h_2" type="hinge" axis="-0 -1 0" />
+              <geom name="h_link2_1_visual" type="mesh" mesh="h_link2_1_mesh" rgba=".63 .65 .68 1" group="1" />
+              <camera name="front" pos="0.0594590828555 -0.0323026529292 -0.0776449800846" quat="0.501900599889 -0.491624744954 -0.494378333141 0.511850526717" fovy="73.73979529168804" />
+            </body>
+          </body>
+        </body>
+        <body name="left_base_link" gravcomp="1" pos="-0.193501 -0.32 0.083998" quat="2.6794896585e-08 0 1 0">
+          <inertial pos="-0.000145605015003 -7.27180071589e-05 -0.0315935434073" mass="1.1276471378072246" fullinertia="0.000524 0.000527 0.000538 -1e-06 2e-06 -2e-06" />
+          <geom name="left_base_link_visual" type="mesh" mesh="left_base_link_mesh" rgba=".63 .65 .68 1" group="1" />
+          <body name="left_link1" gravcomp="1" pos="0 0 -0.0565" quat="0.999048221582 0 0 0.0436193873655">
+            <inertial pos="0.00569502902885 0.00727196583325 -0.0208969538728" mass="0.2814477837021216" fullinertia="0.000303 0.000139 0.00028 -3e-05 3.9e-05 2.9e-05" />
+            <joint name="left_joint1" type="hinge" axis="-0 -0 1" />
+            <geom name="left_link1_visual" type="mesh" mesh="left_link1_mesh" rgba=".63 .65 .68 1" group="1" />
+            <body name="left_link2" gravcomp="1" pos="0.022299 0.025403 -0.047" quat="1 0 0 0">
+              <inertial pos="-0.131521631052 -0.0147958289802 3.90937789995e-05" mass="3.2738322976375356" fullinertia="0.002162 0.043867 0.044191 0.003924 -4e-06 0" />
+              <joint name="left_joint2" type="hinge" axis="0.0871559718329 0.996194678049 0" />
+              <geom name="left_link2_visual" type="mesh" mesh="left_link2_mesh" rgba=".63 .65 .68 1" group="1" />
+              <body name="left_link3" gravcomp="1" pos="-0.262996 0.023009 0" quat="1 0 0 0">
+                <inertial pos="0.146409757478 -0.0395033503897 -0.0551563320174" mass="2.8273308884294726" fullinertia="0.002779 0.026162 0.025936 0.001761 0.002033 -0.000192" />
+                <joint name="left_joint3" type="hinge" axis="0.0871559718329 0.996194678049 0" />
+                <geom name="left_link3_visual" type="mesh" mesh="left_link3_mesh" rgba=".63 .65 .68 1" group="1" />
+                <body name="left_link4" gravcomp="1" pos="0.244067 -0.021403 -0.06" quat="1 0 0 0">
+                  <inertial pos="0.0396900324567 -0.0253820859398 -0.0333698109171" mass="0.3614635103426687" fullinertia="0.000648 0.000701 0.000483 6.6e-05 0.000254 -8.5e-05" />
+                  <joint name="left_joint4" type="hinge" axis="0.0871559718329 0.996194678049 0" />
+                  <geom name="left_link4_visual" type="mesh" mesh="left_link4_mesh" rgba=".63 .65 .68 1" group="1" />
+                  <body name="left_link5" gravcomp="1" pos="0.067612 -0.033219 -0.0845" quat="1 0 0 0">
+                    <inertial pos="0.00351149517398 -0.00032438367384 0.0533976931668" mass="1.682735565009155" fullinertia="0.002208 0.002158 0.000703 -3e-06 -0.000168 1.4e-05" />
+                    <joint name="left_joint5" type="hinge" axis="0 0 -1" />
+                    <geom name="left_link5_visual" type="mesh" mesh="left_link5_mesh" rgba=".63 .65 .68 1" group="1" />
+                    <body name="left_link6" gravcomp="1" pos="0.02884 -0.002523 0.0845" quat="1 0 0 0">
+                      <inertial pos="0.0460615112304 -0.00403375833743 -0.0202984492295" mass="1.6175866280512115" fullinertia="0.002554 0.002684 0.001423 1e-05 0.000717 -5.6e-05" />
+                      <joint name="left_joint6" type="hinge" axis="-0.996194678049 0.0871559718329 0" />
+                      <geom name="left_link6_visual" type="mesh" mesh="left_link6_mesh" rgba=".16 .17 .19 1" group="1" />
+                      <geom name="left_link6_palm_collision_0" type="box" pos="0.005915885 -0.00059732 0" size="0.007352065 0.01885231 0.01732051" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="left_link6_palm_collision_1" type="box" pos="0.07453554 -0.006519485 -0.0005" size="0.01064587 0.084959805 0.0045" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="left_link6_palm_collision_2" type="box" pos="0.03438844 -0.00299701 -0.0005" size="0.02491617 0.03034239 0.0284949" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="left_link6_palm_collision_3" type="box" pos="0.071228895 -0.00623194 -0.0005" size="0.012887335 0.00607042 0.03" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="left_link6_palm_collision_5" type="box" pos="0.06656885 -0.00623804 -0.001402395" size="0.01231145 0.08666894 0.029402395" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="left_link6_palm_collision_6" type="box" pos="0.007254825 -0.000903885 -0.0005" size="0.007181765 0.028533835 0.0285" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <body name="left_link7" gravcomp="1" pos="0.067534 -0.091232 -0.005" quat="1 0 0 0">
+                        <inertial pos="0.0226963710001 0.0675585174697 0.00838166191085" mass="0.25047156301061513" fullinertia="9.7e-05 0.000157 0.000137 -1.6e-05 9e-06 -3e-06" />
+                        <joint name="left_joint7" type="slide" axis="0.0871559718329 0.996194678049 0" range="-0.0445 0.0" limited="true" />
+                        <geom name="left_link7_visual" type="mesh" mesh="left_link7_mesh" rgba=".16 .17 .19 1" group="1" />
+                        <geom name="left_link7_collision_0" type="box" pos="0.00270448420506 0.0918344943006 0.0101999910237" size="0.00578214395951 0.0447392238903 0.018799987793" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link7_collision_1" type="box" pos="0.0142687721241 0.0612590685517 0.00449997500193" size="0.00578214395951 0.0147784950834 0.0305000038147" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link7_collision_4" type="box" pos="0.0489616358811 0.0676501126124 0.00753407458079" size="0.00578214395951 0.0005 0.0147159194946" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link7_collision_6" type="box" pos="0.0720902117192 0.077303453059 0.00580029848827" size="0.00578214395951 0.00150427686948 0.00916395950317" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link7_collision_7" type="box" pos="0.0836544996382 0.0762059125574 0.00449997881663" size="0.00578214395951 0.0012944812298 0.005" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link7_tape_pad" type="box" pos="0.105436643598 0.0762059125574 0.00449997881663" size="0.016 0.005 0.0075" rgba=".025 .028 .03 1" contype="1" conaffinity="2" friction="1.4 .005 .0001" />
+                      </body>
+                      <body name="left_link8" gravcomp="1" pos="0.08235 0.078122 -0.005" quat="1 0 0 0">
+                        <inertial pos="0.0106206499604 -0.0704739510881 0.0022902966101" mass="0.2504715624632503" fullinertia="0.000107 0.000152 0.000137 2.5e-05 -1.9e-05 3e-06" />
+                        <joint name="left_joint8" type="slide" axis="0.0871559718329 0.996194678049 0" range="0.0 0.0445" limited="true" />
+                        <geom name="left_link8_visual" type="mesh" mesh="left_link8_mesh" rgba=".16 .17 .19 1" group="1" />
+                        <geom name="left_link8_collision_0" type="box" pos="-0.0132573088035 -0.0912046227292 -0.00119998571167" size="0.00586724730045 0.0443784929263 0.0187999873161" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link8_collision_1" type="box" pos="-0.00152281420263 -0.0620682939111 0.00450002852192" size="0.00586724730045 0.0147436333183 0.0305000013113" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link8_collision_2" type="box" pos="0.0102116803983 -0.0628962734672 0.00450002852192" size="0.00586724730045 0.0144385882187 0.0305000013113" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link8_collision_3" type="box" pos="0.0219461749992 -0.0720589550344 -0.00868850776444" size="0.00586724730045 0.00887903865513 0.0023114643097" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link8_collision_5" type="box" pos="0.045415164201 -0.0759024338808 0.00753412559737" size="0.00586724730045 0.0005 0.0147159156799" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link8_collision_6" type="box" pos="0.0571496588019 -0.0890619763418 0.00580035236586" size="0.00586724730045 0.0014843085547 0.00916396045685" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link8_collision_7" type="box" pos="0.0688841534028 -0.0901595168433 0.00450002983321" size="0.00586724730045 0.00169410419437 0.005" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="left_link8_tape_pad" type="box" pos="0.0907514007033 -0.0901595168433 0.00450002983321" size="0.016 0.005 0.0075" rgba=".025 .028 .03 1" contype="1" conaffinity="2" friction="1.4 .005 .0001" />
+                      </body>
+                      <camera name="left" pos="0.0841376285309 -0.0205724146879 -0.0641534069369" quat="-0.343902108334 0.654261607909 0.580080375159 -0.342315419834" fovy="73.73979529168804" />
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="right_base_link" gravcomp="1" pos="-0.193501 0.18 0.083998" quat="2.6794896585e-08 0 1 0">
+          <inertial pos="-0.000145605015003 -7.27180071589e-05 -0.0315935434073" mass="1.1276471378072246" fullinertia="0.000524 0.000527 0.000538 -1e-06 2e-06 -2e-06" />
+          <geom name="right_base_link_visual" type="mesh" mesh="right_base_link_mesh" rgba=".63 .65 .68 1" group="1" />
+          <body name="right_link11" gravcomp="1" pos="0 0 -0.0565" quat="0.999048221582 0 0 0.0436193873655">
+            <inertial pos="0.00569502902885 0.00727196583325 -0.0208969538728" mass="0.2814477837021216" fullinertia="0.000303 0.000139 0.00028 -3e-05 3.9e-05 2.9e-05" />
+            <joint name="right_joint11" type="hinge" axis="-0 -0 1" />
+            <geom name="right_link11_visual" type="mesh" mesh="right_link11_mesh" rgba=".63 .65 .68 1" group="1" />
+            <body name="right_link12" gravcomp="1" pos="0.022299 0.025403 -0.047" quat="1 0 0 0">
+              <inertial pos="-0.131521631052 -0.0147958289802 3.90937789995e-05" mass="3.2738322976375356" fullinertia="0.002162 0.043867 0.044191 0.003924 -4e-06 0" />
+              <joint name="right_joint12" type="hinge" axis="0.0871559718329 0.996194678049 0" />
+              <geom name="right_link12_visual" type="mesh" mesh="right_link12_mesh" rgba=".63 .65 .68 1" group="1" />
+              <body name="right_link13" gravcomp="1" pos="-0.262996 0.023009 0" quat="1 0 0 0">
+                <inertial pos="0.146409757478 -0.0395033503897 -0.0551563320174" mass="2.8273308884294726" fullinertia="0.002779 0.026162 0.025936 0.001761 0.002033 -0.000192" />
+                <joint name="right_joint13" type="hinge" axis="0.0871559718329 0.996194678049 0" />
+                <geom name="right_link13_visual" type="mesh" mesh="right_link13_mesh" rgba=".63 .65 .68 1" group="1" />
+                <body name="right_link14" gravcomp="1" pos="0.244067 -0.021403 -0.06" quat="1 0 0 0">
+                  <inertial pos="0.0396900324567 -0.0253820859398 -0.0333698109171" mass="0.3614635103426687" fullinertia="0.000648 0.000701 0.000483 6.6e-05 0.000254 -8.5e-05" />
+                  <joint name="right_joint14" type="hinge" axis="0.0871559718329 0.996194678049 0" />
+                  <geom name="right_link14_visual" type="mesh" mesh="right_link14_mesh" rgba=".63 .65 .68 1" group="1" />
+                  <body name="right_link15" gravcomp="1" pos="0.067612 -0.033219 -0.0845" quat="1 0 0 0">
+                    <inertial pos="0.00351149517398 -0.00032438367384 0.0533976931668" mass="1.682735565009155" fullinertia="0.002208 0.002158 0.000703 -3e-06 -0.000168 1.4e-05" />
+                    <joint name="right_joint15" type="hinge" axis="0 0 -1" />
+                    <geom name="right_link15_visual" type="mesh" mesh="right_link15_mesh" rgba=".63 .65 .68 1" group="1" />
+                    <body name="right_link16" gravcomp="1" pos="0.02884 -0.002523 0.0845" quat="1 0 0 0">
+                      <inertial pos="0.0460615112304 -0.00403375833743 -0.0202984492295" mass="1.6175866280512115" fullinertia="0.002554 0.002684 0.001423 1e-05 0.000717 -5.6e-05" />
+                      <joint name="right_joint16" type="hinge" axis="-0.996194678049 0.0871559718329 0" />
+                      <geom name="right_link16_visual" type="mesh" mesh="right_link16_mesh" rgba=".16 .17 .19 1" group="1" />
+                      <geom name="right_link16_palm_collision_0" type="box" pos="0.005915885 -0.00059732 0" size="0.007352065 0.01885231 0.01732051" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="right_link16_palm_collision_1" type="box" pos="0.07453554 -0.006519485 -0.0005" size="0.01064587 0.084959805 0.0045" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="right_link16_palm_collision_2" type="box" pos="0.03438844 -0.00299701 -0.0005" size="0.02491617 0.03034239 0.0284949" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="right_link16_palm_collision_3" type="box" pos="0.071228895 -0.00623194 -0.0005" size="0.012887335 0.00607042 0.03" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="right_link16_palm_collision_5" type="box" pos="0.06656885 -0.00623804 -0.001402395" size="0.01231145 0.08666894 0.029402395" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <geom name="right_link16_palm_collision_6" type="box" pos="0.007254825 -0.000903885 -0.0005" size="0.007181765 0.028533835 0.0285" group="3" rgba="0 0 0 0" contype="1" conaffinity="2" />
+                      <body name="right_link17" gravcomp="1" pos="0.067534 -0.091232 -0.005" quat="1 0 0 0">
+                        <inertial pos="0.0226963710001 0.0675585174697 0.00838166191085" mass="0.25047156301061513" fullinertia="9.7e-05 0.000157 0.000137 -1.6e-05 9e-06 -3e-06" />
+                        <joint name="right_joint17" type="slide" axis="0.0871559718329 0.996194678049 0" range="-0.0445 0.0" limited="true" />
+                        <geom name="right_link17_visual" type="mesh" mesh="right_link17_mesh" rgba=".16 .17 .19 1" group="1" />
+                        <geom name="right_link17_collision_0" type="box" pos="0.00270448420506 0.0918344943006 0.0101999910237" size="0.00578214395951 0.0447392238903 0.018799987793" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link17_collision_1" type="box" pos="0.0142687721241 0.0612590685517 0.00449997500193" size="0.00578214395951 0.0147784950834 0.0305000038147" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link17_collision_4" type="box" pos="0.0489616358811 0.0676501126124 0.00753407458079" size="0.00578214395951 0.0005 0.0147159194946" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link17_collision_6" type="box" pos="0.0720902117192 0.077303453059 0.00580029848827" size="0.00578214395951 0.00150427686948 0.00916395950317" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link17_collision_7" type="box" pos="0.0836544996382 0.0762059125574 0.00449997881663" size="0.00578214395951 0.0012944812298 0.005" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link17_tape_pad" type="box" pos="0.105436643598 0.0762059125574 0.00449997881663" size="0.016 0.005 0.0075" rgba=".025 .028 .03 1" contype="1" conaffinity="2" friction="1.4 .005 .0001" />
+                      </body>
+                      <body name="right_link18" gravcomp="1" pos="0.08235 0.078122 -0.005" quat="1 0 0 0">
+                        <inertial pos="0.0106206499604 -0.0704739510881 0.0022902966101" mass="0.2504715624632503" fullinertia="0.000107 0.000152 0.000137 2.5e-05 -1.9e-05 3e-06" />
+                        <joint name="right_joint18" type="slide" axis="0.0871559718329 0.996194678049 0" range="0.0 0.0445" limited="true" />
+                        <geom name="right_link18_visual" type="mesh" mesh="right_link18_mesh" rgba=".16 .17 .19 1" group="1" />
+                        <geom name="right_link18_collision_0" type="box" pos="-0.0132573088035 -0.0912046227292 -0.00119998571167" size="0.00586724730045 0.0443784929263 0.0187999873161" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link18_collision_1" type="box" pos="-0.00152281420263 -0.0620682939111 0.00450002852192" size="0.00586724730045 0.0147436333183 0.0305000013113" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link18_collision_2" type="box" pos="0.0102116803983 -0.0628962734672 0.00450002852192" size="0.00586724730045 0.0144385882187 0.0305000013113" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link18_collision_3" type="box" pos="0.0219461749992 -0.0720589550344 -0.00868850776444" size="0.00586724730045 0.00887903865513 0.0023114643097" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link18_collision_5" type="box" pos="0.045415164201 -0.0759024338808 0.00753412559737" size="0.00586724730045 0.0005 0.0147159156799" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link18_collision_6" type="box" pos="0.0571496588019 -0.0890619763418 0.00580035236586" size="0.00586724730045 0.0014843085547 0.00916396045685" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link18_collision_7" type="box" pos="0.0688841534028 -0.0901595168433 0.00450002983321" size="0.00586724730045 0.00169410419437 0.005" rgba=".1 .1 .1 0" group="3" contype="1" conaffinity="2" />
+                        <geom name="right_link18_tape_pad" type="box" pos="0.0907514007033 -0.0901595168433 0.00450002983321" size="0.016 0.005 0.0075" rgba=".025 .028 .03 1" contype="1" conaffinity="2" friction="1.4 .005 .0001" />
+                      </body>
+                      <camera name="right" pos="0.069384266062 -0.0171241216935 -0.0718512854262" quat="-0.361964655656 0.650402514919 0.570732615612 -0.346731074637" fovy="73.73979529168804" />
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <camera name="side" pos="0.55 -1.45 1.2" xyaxes=".72 .69 0 -.28 .29 .916" fovy="55" />
+    <body name="table" pos="-0.649715223136 0.000160878617268 0.396447433838" quat="0.999956329312 0.0045964283041 -0.00813700908333 3.74028122679e-05">
+      <geom name="tabletop" type="box" size="0.7 0.9 0.0175" rgba=".56 .49 .40 1" contype="2" conaffinity="3" friction="0.65 .005 .0001" />
+      <geom type="box" pos="-0.61 -0.81 -0.18" size=".025 .025 .17" rgba=".15 .16 .17 1" />
+      <geom type="box" pos="-0.61 0.81 -0.18" size=".025 .025 .17" rgba=".15 .16 .17 1" />
+      <geom type="box" pos="0.61 -0.81 -0.18" size=".025 .025 .17" rgba=".15 .16 .17 1" />
+      <geom type="box" pos="0.61 0.81 -0.18" size=".025 .025 .17" rgba=".15 .16 .17 1" />
+    </body>
+    <body name="pen" pos="-0.574503426329 0.094025313126 0.42073849748" quat="-0.151695362748 0.684727708732 0.147778920647 0.697350609398">
+      <freejoint name="pen_free" />
+      <inertial pos="0 0 0" mass="0.008" diaginertia="1.51880569196e-05 1.51880569196e-05 5.776e-08" />
+      <geom name="pen_barrel" type="cylinder" pos="0 0 0" size="0.0038 0.0753968921431" rgba="0.23 0.29 0.3 1" contype="2" conaffinity="3" friction="1.15 .002 .0001" />
+      <geom name="pen_cap" type="cylinder" pos="0 0 0.0452381352859" size="0.0044 0.0256349433287" rgba="0.23 0.29 0.3 1" contype="2" conaffinity="3" friction="1.15 .002 .0001" />
+      <geom name="pen_clip" type="box" pos="0.0049 0 0.0452381352859" size="0.00065 0.0011 0.0211111298001" rgba="0.23 0.29 0.3 1" contype="2" conaffinity="3" friction="1.15 .002 .0001" />
+    </body>
+    <body name="pen_secondary" pos="-0.469251490561 0.183847202719 0.423277440261" quat="-0.470638051652 0.51996475123 0.473480707594 0.532871937103">
+      <freejoint name="pen_secondary_free" />
+      <inertial pos="0 0 0" mass="0.008" diaginertia="1.51880569196e-05 1.51880569196e-05 5.776e-08" />
+      <geom name="pen_secondary_barrel" type="cylinder" pos="0 0 0" size="0.0038 0.0753968921431" rgba="0.23 0.29 0.3 1" contype="2" conaffinity="3" friction="1.15 .002 .0001" />
+      <geom name="pen_secondary_cap" type="cylinder" pos="0 0 0.0452381352859" size="0.0044 0.0256349433287" rgba="0.23 0.29 0.3 1" contype="2" conaffinity="3" friction="1.15 .002 .0001" />
+      <geom name="pen_secondary_clip" type="box" pos="0.0049 0 0.0452381352859" size="0.00065 0.0011 0.0211111298001" rgba="0.23 0.29 0.3 1" contype="2" conaffinity="3" friction="1.15 .002 .0001" />
+    </body>
+    <body name="book" pos="-0.543456216335 -0.0894074443029 0.41798639589" quat="0.665712838156 -0.0030113245447 -0.00884703308818 0.746149501805">
+      <freejoint name="book_free" />
+      <inertial pos="0 0 0" mass="0.32" diaginertia="0.00112237333333 0.00219263079219 0.00331159079219" />
+      <geom name="book_page_0" type="box" pos="-0.134360181992 0 0.0011705419321" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_1" type="box" pos="-0.11644549106 0 0.00333342139812" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_2" type="box" pos="-0.0985308001275 0 0.00498881767382" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_3" type="box" pos="-0.0806161091953 0 0.00588471168242" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_4" type="box" pos="-0.062701418263 0 0.00588471168242" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_5" type="box" pos="-0.0447867273307 0 0.00498881767382" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_6" type="box" pos="-0.0268720363984 0 0.00333342139812" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_7" type="box" pos="-0.00895734546614 0 0.0011705419321" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_8" type="box" pos="0.00895734546614 0 0.0011705419321" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_9" type="box" pos="0.0268720363984 0 0.00333342139812" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_10" type="box" pos="0.0447867273307 0 0.00498881767382" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_11" type="box" pos="0.062701418263 0 0.00588471168242" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_12" type="box" pos="0.0806161091953 0 0.00588471168242" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_13" type="box" pos="0.0985308001275 0 0.00498881767382" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_14" type="box" pos="0.11644549106 0 0.00333342139812" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_page_15" type="box" pos="0.134360181992 0 0.0011705419321" size="0.00895734546614 0.1025 0.004" rgba="0.86 0.85 0.79 1" contype="2" conaffinity="3" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_0" type="box" pos="-0.06879241318 -0.0902 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_1" type="box" pos="-0.06879241318 -0.084255 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_2" type="box" pos="-0.06879241318 -0.07831 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_3" type="box" pos="-0.06879241318 -0.072365 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_4" type="box" pos="-0.06879241318 -0.06642 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_5" type="box" pos="-0.06879241318 -0.060475 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_6" type="box" pos="-0.06879241318 -0.05453 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_7" type="box" pos="-0.06879241318 -0.048585 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_8" type="box" pos="-0.06879241318 -0.04264 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_9" type="box" pos="-0.06879241318 -0.036695 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_10" type="box" pos="-0.06879241318 -0.03075 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_11" type="box" pos="-0.06879241318 -0.024805 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_12" type="box" pos="-0.06879241318 -0.01886 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_13" type="box" pos="-0.06879241318 -0.012915 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_14" type="box" pos="-0.06879241318 -0.00697 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_15" type="box" pos="-0.06879241318 -0.001025 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_16" type="box" pos="-0.06879241318 0.00492 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_17" type="box" pos="-0.06879241318 0.010865 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_18" type="box" pos="-0.06879241318 0.01681 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_19" type="box" pos="-0.06879241318 0.022755 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_20" type="box" pos="-0.06879241318 0.0287 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_21" type="box" pos="-0.06879241318 0.034645 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_22" type="box" pos="-0.06879241318 0.04059 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_23" type="box" pos="-0.06879241318 0.046535 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_24" type="box" pos="-0.06879241318 0.05248 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_25" type="box" pos="-0.06879241318 0.058425 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_26" type="box" pos="-0.06879241318 0.06437 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_27" type="box" pos="-0.06879241318 0.070315 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_28" type="box" pos="-0.06879241318 0.07626 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_-1_29" type="box" pos="-0.06879241318 0.082205 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_0" type="box" pos="0.06879241318 -0.0902 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_1" type="box" pos="0.06879241318 -0.084255 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_2" type="box" pos="0.06879241318 -0.07831 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_3" type="box" pos="0.06879241318 -0.072365 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_4" type="box" pos="0.06879241318 -0.06642 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_5" type="box" pos="0.06879241318 -0.060475 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_6" type="box" pos="0.06879241318 -0.05453 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_7" type="box" pos="0.06879241318 -0.048585 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_8" type="box" pos="0.06879241318 -0.04264 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_9" type="box" pos="0.06879241318 -0.036695 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_10" type="box" pos="0.06879241318 -0.03075 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_11" type="box" pos="0.06879241318 -0.024805 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_12" type="box" pos="0.06879241318 -0.01886 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_13" type="box" pos="0.06879241318 -0.012915 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_14" type="box" pos="0.06879241318 -0.00697 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_15" type="box" pos="0.06879241318 -0.001025 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_16" type="box" pos="0.06879241318 0.00492 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_17" type="box" pos="0.06879241318 0.010865 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_18" type="box" pos="0.06879241318 0.01681 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_19" type="box" pos="0.06879241318 0.022755 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_20" type="box" pos="0.06879241318 0.0287 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_21" type="box" pos="0.06879241318 0.034645 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_22" type="box" pos="0.06879241318 0.04059 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_23" type="box" pos="0.06879241318 0.046535 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_24" type="box" pos="0.06879241318 0.05248 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_25" type="box" pos="0.06879241318 0.058425 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_26" type="box" pos="0.06879241318 0.06437 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_27" type="box" pos="0.06879241318 0.070315 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_28" type="box" pos="0.06879241318 0.07626 0.0100881603706" size="0.0401289076883 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+      <geom name="book_ink_1_29" type="box" pos="0.06879241318 0.082205 0.0100881603706" size="0.051594309885 0.00035 5e-05" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.65 .002 .0001" />
+    </body>
+    <body name="pen_rack" pos="-0.722086736206 0.14434053631 0.461959627364" quat="0.689570181444 -0.00272270943757 -0.00894007400951 0.724158564676">
+      <freejoint name="pen_rack_free" />
+      <inertial pos="0 0 0" mass="0.32" diaginertia="0.000480966866911 0.00139590211604 0.00139446099188" />
+      <geom name="rack_floor" type="box" pos="0 0 -0.0463529963109" size="0.104044677325 0.0474107257817 0.0012" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_left_rear" type="box" pos="-0.102844677325 0.0237053628908 0" size="0.0012 0.0237053628908 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" group="3" />
+      <geom name="rack_wire_left_rear_rim_-0.04755299631088184" type="box" pos="-0.102844677325 0.0237053628908 -0.0475529963109" size="0.0012 0.0237053628908 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_rim_0.04755299631088184" type="box" pos="-0.102844677325 0.0237053628908 0.0475529963109" size="0.0012 0.0237053628908 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v0" type="box" pos="-0.102844677325 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v1" type="box" pos="-0.102844677325 0.00592634072271 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v2" type="box" pos="-0.102844677325 0.0118526814454 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v3" type="box" pos="-0.102844677325 0.0177790221681 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v4" type="box" pos="-0.102844677325 0.0237053628908 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v5" type="box" pos="-0.102844677325 0.0296317036136 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v6" type="box" pos="-0.102844677325 0.0355580443363 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v7" type="box" pos="-0.102844677325 0.041484385059 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_v8" type="box" pos="-0.102844677325 0.0474107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h0" type="box" pos="-0.102844677325 0.0237053628908 -0.0475529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h1" type="box" pos="-0.102844677325 0.0237053628908 -0.0425529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h2" type="box" pos="-0.102844677325 0.0237053628908 -0.0375529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h3" type="box" pos="-0.102844677325 0.0237053628908 -0.0325529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h4" type="box" pos="-0.102844677325 0.0237053628908 -0.0275529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h5" type="box" pos="-0.102844677325 0.0237053628908 -0.0225529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h6" type="box" pos="-0.102844677325 0.0237053628908 -0.0175529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h7" type="box" pos="-0.102844677325 0.0237053628908 -0.0125529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h8" type="box" pos="-0.102844677325 0.0237053628908 -0.00755299631088" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h9" type="box" pos="-0.102844677325 0.0237053628908 -0.00255299631088" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h10" type="box" pos="-0.102844677325 0.0237053628908 0.00244700368912" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h11" type="box" pos="-0.102844677325 0.0237053628908 0.00744700368912" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h12" type="box" pos="-0.102844677325 0.0237053628908 0.0124470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h13" type="box" pos="-0.102844677325 0.0237053628908 0.0174470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h14" type="box" pos="-0.102844677325 0.0237053628908 0.0224470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h15" type="box" pos="-0.102844677325 0.0237053628908 0.0274470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h16" type="box" pos="-0.102844677325 0.0237053628908 0.0324470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h17" type="box" pos="-0.102844677325 0.0237053628908 0.0374470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h18" type="box" pos="-0.102844677325 0.0237053628908 0.0424470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_rear_h19" type="box" pos="-0.102844677325 0.0237053628908 0.0474470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_left_front" type="box" pos="-0.102844677325 -0.0237053628908 -0.0309094476021" size="0.0012 0.0237053628908 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" group="3" />
+      <geom name="rack_wire_left_front_rim_-0.04755299631088184" type="box" pos="-0.102844677325 -0.0237053628908 -0.0475529963109" size="0.0012 0.0237053628908 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_rim_-0.014265898893264552" type="box" pos="-0.102844677325 -0.0237053628908 -0.0142658988933" size="0.0012 0.0237053628908 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v0" type="box" pos="-0.102844677325 -0.0474107257817 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v1" type="box" pos="-0.102844677325 -0.041484385059 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v2" type="box" pos="-0.102844677325 -0.0355580443363 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v3" type="box" pos="-0.102844677325 -0.0296317036136 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v4" type="box" pos="-0.102844677325 -0.0237053628908 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v5" type="box" pos="-0.102844677325 -0.0177790221681 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v6" type="box" pos="-0.102844677325 -0.0118526814454 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v7" type="box" pos="-0.102844677325 -0.00592634072271 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_v8" type="box" pos="-0.102844677325 0 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_h0" type="box" pos="-0.102844677325 -0.0237053628908 -0.0475529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_h1" type="box" pos="-0.102844677325 -0.0237053628908 -0.0425529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_h2" type="box" pos="-0.102844677325 -0.0237053628908 -0.0375529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_h3" type="box" pos="-0.102844677325 -0.0237053628908 -0.0325529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_h4" type="box" pos="-0.102844677325 -0.0237053628908 -0.0275529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_h5" type="box" pos="-0.102844677325 -0.0237053628908 -0.0225529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_left_front_h6" type="box" pos="-0.102844677325 -0.0237053628908 -0.0175529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_right" type="box" pos="0.102844677325 0 -0.026154147971" size="0.0012 0.0474107257817 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" group="3" />
+      <geom name="rack_wire_right_rim_-0.04755299631088184" type="box" pos="0.102844677325 0 -0.0475529963109" size="0.0012 0.0474107257817 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_rim_-0.004755299631088186" type="box" pos="0.102844677325 0 -0.00475529963109" size="0.0012 0.0474107257817 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v0" type="box" pos="0.102844677325 -0.0474107257817 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v1" type="box" pos="0.102844677325 -0.0418329933368 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v2" type="box" pos="0.102844677325 -0.0362552608919 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v3" type="box" pos="0.102844677325 -0.030677528447 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v4" type="box" pos="0.102844677325 -0.0250997960021 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v5" type="box" pos="0.102844677325 -0.0195220635572 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v6" type="box" pos="0.102844677325 -0.0139443311123 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v7" type="box" pos="0.102844677325 -0.00836659866736 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v8" type="box" pos="0.102844677325 -0.00278886622245 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v9" type="box" pos="0.102844677325 0.00278886622245 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v10" type="box" pos="0.102844677325 0.00836659866736 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v11" type="box" pos="0.102844677325 0.0139443311123 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v12" type="box" pos="0.102844677325 0.0195220635572 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v13" type="box" pos="0.102844677325 0.0250997960021 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v14" type="box" pos="0.102844677325 0.030677528447 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v15" type="box" pos="0.102844677325 0.0362552608919 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v16" type="box" pos="0.102844677325 0.0418329933368 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_v17" type="box" pos="0.102844677325 0.0474107257817 -0.026154147971" size="0.00035 0.00035 0.0213988483399" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h0" type="box" pos="0.102844677325 0 -0.0475529963109" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h1" type="box" pos="0.102844677325 0 -0.0425529963109" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h2" type="box" pos="0.102844677325 0 -0.0375529963109" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h3" type="box" pos="0.102844677325 0 -0.0325529963109" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h4" type="box" pos="0.102844677325 0 -0.0275529963109" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h5" type="box" pos="0.102844677325 0 -0.0225529963109" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h6" type="box" pos="0.102844677325 0 -0.0175529963109" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h7" type="box" pos="0.102844677325 0 -0.0125529963109" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_right_h8" type="box" pos="0.102844677325 0 -0.00755299631088" size="0.00035 0.0474107257817 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_back_left" type="box" pos="-0.0520223386627 0.0462107257817 0" size="0.0520223386627 0.0012 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" group="3" />
+      <geom name="rack_wire_back_left_rim_-0.04755299631088184" type="box" pos="-0.0520223386627 0.0462107257817 -0.0475529963109" size="0.0520223386627 0.0012 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_rim_0.04755299631088184" type="box" pos="-0.0520223386627 0.0462107257817 0.0475529963109" size="0.0520223386627 0.0012 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v0" type="box" pos="-0.104044677325 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v1" type="box" pos="-0.0985686416767 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v2" type="box" pos="-0.093092606028 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v3" type="box" pos="-0.0876165703793 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v4" type="box" pos="-0.0821405347306 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v5" type="box" pos="-0.0766644990819 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v6" type="box" pos="-0.0711884634332 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v7" type="box" pos="-0.0657124277845 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v8" type="box" pos="-0.0602363921358 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v9" type="box" pos="-0.0547603564871 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v10" type="box" pos="-0.0492843208384 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v11" type="box" pos="-0.0438082851897 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v12" type="box" pos="-0.0383322495409 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v13" type="box" pos="-0.0328562138922 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v14" type="box" pos="-0.0273801782435 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v15" type="box" pos="-0.0219041425948 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v16" type="box" pos="-0.0164281069461 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v17" type="box" pos="-0.0109520712974 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v18" type="box" pos="-0.00547603564871 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_v19" type="box" pos="0 0.0462107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h0" type="box" pos="-0.0520223386627 0.0462107257817 -0.0475529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h1" type="box" pos="-0.0520223386627 0.0462107257817 -0.0425529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h2" type="box" pos="-0.0520223386627 0.0462107257817 -0.0375529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h3" type="box" pos="-0.0520223386627 0.0462107257817 -0.0325529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h4" type="box" pos="-0.0520223386627 0.0462107257817 -0.0275529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h5" type="box" pos="-0.0520223386627 0.0462107257817 -0.0225529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h6" type="box" pos="-0.0520223386627 0.0462107257817 -0.0175529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h7" type="box" pos="-0.0520223386627 0.0462107257817 -0.0125529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h8" type="box" pos="-0.0520223386627 0.0462107257817 -0.00755299631088" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h9" type="box" pos="-0.0520223386627 0.0462107257817 -0.00255299631088" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h10" type="box" pos="-0.0520223386627 0.0462107257817 0.00244700368912" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h11" type="box" pos="-0.0520223386627 0.0462107257817 0.00744700368912" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h12" type="box" pos="-0.0520223386627 0.0462107257817 0.0124470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h13" type="box" pos="-0.0520223386627 0.0462107257817 0.0174470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h14" type="box" pos="-0.0520223386627 0.0462107257817 0.0224470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h15" type="box" pos="-0.0520223386627 0.0462107257817 0.0274470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h16" type="box" pos="-0.0520223386627 0.0462107257817 0.0324470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h17" type="box" pos="-0.0520223386627 0.0462107257817 0.0374470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h18" type="box" pos="-0.0520223386627 0.0462107257817 0.0424470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_left_h19" type="box" pos="-0.0520223386627 0.0462107257817 0.0474470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_back_right" type="box" pos="0.0520223386627 0.0462107257817 -0.0166435487088" size="0.0520223386627 0.0012 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" group="3" />
+      <geom name="rack_wire_back_right_rim_-0.04755299631088184" type="box" pos="0.0520223386627 0.0462107257817 -0.0475529963109" size="0.0520223386627 0.0012 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_rim_0.014265898893264552" type="box" pos="0.0520223386627 0.0462107257817 0.0142658988933" size="0.0520223386627 0.0012 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v0" type="box" pos="0 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v1" type="box" pos="0.00547603564871 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v2" type="box" pos="0.0109520712974 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v3" type="box" pos="0.0164281069461 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v4" type="box" pos="0.0219041425948 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v5" type="box" pos="0.0273801782435 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v6" type="box" pos="0.0328562138922 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v7" type="box" pos="0.0383322495409 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v8" type="box" pos="0.0438082851897 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v9" type="box" pos="0.0492843208384 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v10" type="box" pos="0.0547603564871 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v11" type="box" pos="0.0602363921358 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v12" type="box" pos="0.0657124277845 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v13" type="box" pos="0.0711884634332 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v14" type="box" pos="0.0766644990819 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v15" type="box" pos="0.0821405347306 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v16" type="box" pos="0.0876165703793 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v17" type="box" pos="0.093092606028 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v18" type="box" pos="0.0985686416767 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_v19" type="box" pos="0.104044677325 0.0462107257817 -0.0166435487088" size="0.00035 0.00035 0.0309094476021" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h0" type="box" pos="0.0520223386627 0.0462107257817 -0.0475529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h1" type="box" pos="0.0520223386627 0.0462107257817 -0.0425529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h2" type="box" pos="0.0520223386627 0.0462107257817 -0.0375529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h3" type="box" pos="0.0520223386627 0.0462107257817 -0.0325529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h4" type="box" pos="0.0520223386627 0.0462107257817 -0.0275529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h5" type="box" pos="0.0520223386627 0.0462107257817 -0.0225529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h6" type="box" pos="0.0520223386627 0.0462107257817 -0.0175529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h7" type="box" pos="0.0520223386627 0.0462107257817 -0.0125529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h8" type="box" pos="0.0520223386627 0.0462107257817 -0.00755299631088" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h9" type="box" pos="0.0520223386627 0.0462107257817 -0.00255299631088" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h10" type="box" pos="0.0520223386627 0.0462107257817 0.00244700368912" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h11" type="box" pos="0.0520223386627 0.0462107257817 0.00744700368912" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_back_right_h12" type="box" pos="0.0520223386627 0.0462107257817 0.0124470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_front" type="box" pos="0 -0.0462107257817 -0.0446998165322" size="0.104044677325 0.0012 0.00285317977865" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_center_rear" type="box" pos="0 0.0237053628908 0" size="0.0012 0.0237053628908 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" group="3" />
+      <geom name="rack_wire_center_rear_rim_-0.04755299631088184" type="box" pos="0 0.0237053628908 -0.0475529963109" size="0.0012 0.0237053628908 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_rim_0.04755299631088184" type="box" pos="0 0.0237053628908 0.0475529963109" size="0.0012 0.0237053628908 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v0" type="box" pos="0 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v1" type="box" pos="0 0.00592634072271 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v2" type="box" pos="0 0.0118526814454 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v3" type="box" pos="0 0.0177790221681 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v4" type="box" pos="0 0.0237053628908 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v5" type="box" pos="0 0.0296317036136 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v6" type="box" pos="0 0.0355580443363 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v7" type="box" pos="0 0.041484385059 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_v8" type="box" pos="0 0.0474107257817 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h0" type="box" pos="0 0.0237053628908 -0.0475529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h1" type="box" pos="0 0.0237053628908 -0.0425529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h2" type="box" pos="0 0.0237053628908 -0.0375529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h3" type="box" pos="0 0.0237053628908 -0.0325529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h4" type="box" pos="0 0.0237053628908 -0.0275529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h5" type="box" pos="0 0.0237053628908 -0.0225529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h6" type="box" pos="0 0.0237053628908 -0.0175529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h7" type="box" pos="0 0.0237053628908 -0.0125529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h8" type="box" pos="0 0.0237053628908 -0.00755299631088" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h9" type="box" pos="0 0.0237053628908 -0.00255299631088" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h10" type="box" pos="0 0.0237053628908 0.00244700368912" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h11" type="box" pos="0 0.0237053628908 0.00744700368912" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h12" type="box" pos="0 0.0237053628908 0.0124470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h13" type="box" pos="0 0.0237053628908 0.0174470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h14" type="box" pos="0 0.0237053628908 0.0224470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h15" type="box" pos="0 0.0237053628908 0.0274470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h16" type="box" pos="0 0.0237053628908 0.0324470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h17" type="box" pos="0 0.0237053628908 0.0374470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h18" type="box" pos="0 0.0237053628908 0.0424470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_rear_h19" type="box" pos="0 0.0237053628908 0.0474470036891" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_center_front" type="box" pos="0 -0.0237053628908 -0.0309094476021" size="0.0012 0.0237053628908 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" group="3" />
+      <geom name="rack_wire_center_front_rim_-0.04755299631088184" type="box" pos="0 -0.0237053628908 -0.0475529963109" size="0.0012 0.0237053628908 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_rim_-0.014265898893264552" type="box" pos="0 -0.0237053628908 -0.0142658988933" size="0.0012 0.0237053628908 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v0" type="box" pos="0 -0.0474107257817 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v1" type="box" pos="0 -0.041484385059 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v2" type="box" pos="0 -0.0355580443363 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v3" type="box" pos="0 -0.0296317036136 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v4" type="box" pos="0 -0.0237053628908 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v5" type="box" pos="0 -0.0177790221681 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v6" type="box" pos="0 -0.0118526814454 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v7" type="box" pos="0 -0.00592634072271 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_v8" type="box" pos="0 0 -0.0309094476021" size="0.00035 0.00035 0.0166435487088" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_h0" type="box" pos="0 -0.0237053628908 -0.0475529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_h1" type="box" pos="0 -0.0237053628908 -0.0425529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_h2" type="box" pos="0 -0.0237053628908 -0.0375529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_h3" type="box" pos="0 -0.0237053628908 -0.0325529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_h4" type="box" pos="0 -0.0237053628908 -0.0275529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_h5" type="box" pos="0 -0.0237053628908 -0.0225529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_center_front_h6" type="box" pos="0 -0.0237053628908 -0.0175529963109" size="0.00035 0.0237053628908 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_cup_front" type="box" pos="-0.0520223386627 0 0" size="0.0520223386627 0.0012 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" group="3" />
+      <geom name="rack_wire_cup_front_rim_-0.04755299631088184" type="box" pos="-0.0520223386627 0 -0.0475529963109" size="0.0520223386627 0.0012 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_rim_0.04755299631088184" type="box" pos="-0.0520223386627 0 0.0475529963109" size="0.0520223386627 0.0012 0.0012" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v0" type="box" pos="-0.104044677325 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v1" type="box" pos="-0.0985686416767 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v2" type="box" pos="-0.093092606028 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v3" type="box" pos="-0.0876165703793 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v4" type="box" pos="-0.0821405347306 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v5" type="box" pos="-0.0766644990819 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v6" type="box" pos="-0.0711884634332 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v7" type="box" pos="-0.0657124277845 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v8" type="box" pos="-0.0602363921358 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v9" type="box" pos="-0.0547603564871 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v10" type="box" pos="-0.0492843208384 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v11" type="box" pos="-0.0438082851897 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v12" type="box" pos="-0.0383322495409 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v13" type="box" pos="-0.0328562138922 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v14" type="box" pos="-0.0273801782435 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v15" type="box" pos="-0.0219041425948 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v16" type="box" pos="-0.0164281069461 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v17" type="box" pos="-0.0109520712974 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v18" type="box" pos="-0.00547603564871 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_v19" type="box" pos="0 0 0" size="0.00035 0.00035 0.0475529963109" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h0" type="box" pos="-0.0520223386627 0 -0.0475529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h1" type="box" pos="-0.0520223386627 0 -0.0425529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h2" type="box" pos="-0.0520223386627 0 -0.0375529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h3" type="box" pos="-0.0520223386627 0 -0.0325529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h4" type="box" pos="-0.0520223386627 0 -0.0275529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h5" type="box" pos="-0.0520223386627 0 -0.0225529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h6" type="box" pos="-0.0520223386627 0 -0.0175529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h7" type="box" pos="-0.0520223386627 0 -0.0125529963109" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h8" type="box" pos="-0.0520223386627 0 -0.00755299631088" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h9" type="box" pos="-0.0520223386627 0 -0.00255299631088" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h10" type="box" pos="-0.0520223386627 0 0.00244700368912" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h11" type="box" pos="-0.0520223386627 0 0.00744700368912" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h12" type="box" pos="-0.0520223386627 0 0.0124470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h13" type="box" pos="-0.0520223386627 0 0.0174470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h14" type="box" pos="-0.0520223386627 0 0.0224470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h15" type="box" pos="-0.0520223386627 0 0.0274470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h16" type="box" pos="-0.0520223386627 0 0.0324470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h17" type="box" pos="-0.0520223386627 0 0.0374470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h18" type="box" pos="-0.0520223386627 0 0.0424470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wire_cup_front_h19" type="box" pos="-0.0520223386627 0 0.0474470036891" size="0.0520223386627 0.00035 0.00035" rgba="0.025 0.03 0.04 1" contype="0" conaffinity="0" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_slot1" type="box" pos="-0.0520223386627 -0.0293946499847 -0.0347136873069" size="0.0520223386627 0.0012 0.0128393090039" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" />
+      <geom name="rack_wall_slot2" type="box" pos="-0.0520223386627 -0.0123267887032 -0.0332870974176" size="0.0520223386627 0.0012 0.0142658988933" rgba="0.025 0.03 0.04 1" contype="2" conaffinity="3" friction="0.85 .002 .0001" />
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="joint_wheel1_motor" joint="joint_wheel1" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="joint_wheel2_motor" joint="joint_wheel2" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="joint_wheel3_motor" joint="joint_wheel3" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="joint_lift_motor" joint="joint_lift" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="joint_h_1_motor" joint="joint_h_1" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="joint_h_2_motor" joint="joint_h_2" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="left_joint7_motor" joint="left_joint7" kp="2500" kv="70" forcerange="-2000 2000" />
+    <position name="left_joint8_motor" joint="left_joint8" kp="2500" kv="70" forcerange="-2000 2000" />
+    <position name="left_joint6_motor" joint="left_joint6" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="left_joint5_motor" joint="left_joint5" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="left_joint4_motor" joint="left_joint4" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="left_joint3_motor" joint="left_joint3" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="left_joint2_motor" joint="left_joint2" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="left_joint1_motor" joint="left_joint1" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="right_joint17_motor" joint="right_joint17" kp="2500" kv="70" forcerange="-2000 2000" />
+    <position name="right_joint18_motor" joint="right_joint18" kp="2500" kv="70" forcerange="-2000 2000" />
+    <position name="right_joint16_motor" joint="right_joint16" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="right_joint15_motor" joint="right_joint15" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="right_joint14_motor" joint="right_joint14" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="right_joint13_motor" joint="right_joint13" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="right_joint12_motor" joint="right_joint12" kp="800" kv="70" forcerange="-2000 2000" />
+    <position name="right_joint11_motor" joint="right_joint11" kp="800" kv="70" forcerange="-2000 2000" />
+  </actuator>
+</mujoco>

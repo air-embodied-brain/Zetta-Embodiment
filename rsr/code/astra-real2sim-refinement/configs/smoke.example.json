@@ -1,9 +1,0 @@
-{
-  "schema_version": 1,
-  "run_root": "../runs/codex-smoke",
-  "prompt_file": "../examples/smoke_prompt.md",
-  "executor": {"kind": "codex", "command": ["codex"], "timeout_seconds": 180},
-  "policy": {"max_attempts": 1, "retry_delay_seconds": 0},
-  "acceptance": {"required_files": ["receipt.txt"], "required_checks": ["tool_execution"]},
-  "tasks": [{"id": "codex-smoke", "input_dir": "../examples/demo-input", "instruction": "Create and read back the readiness receipt."}]
-}

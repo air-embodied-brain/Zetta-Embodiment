@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/pen-episode000-foundationpose-v2",
+  "executor": {"kind":"codex","command":["codex"],"model":"gpt-6-astra","reasoning_effort":"high","sandbox":"danger-full-access","timeout_seconds":43200,"heartbeat_seconds":30},
+  "policy": {"max_attempts":2,"retry_delay_seconds":10,"stop_on_failure":true},
+  "acceptance": {
+    "required_files":["scene.blend","verification.json","real_rgb/front.mp4","real_rgb/left.mp4","real_rgb/right.mp4","sim_rgb/front.mp4","sim_rgb/left.mp4","sim_rgb/right.mp4","physics.json","scene.usd","isaacsim.json","reset_state.npz","metadata.json","mapping.json","task.yaml","cameras.json","articulation.json","pi05_execution.json","pi05_backend.json","SHA256SUMS","portable_scene.zip"],
+    "required_checks":["robot_replay","physics","portable_bundle"],
+    "validator_command":[],"validator_timeout_seconds":300
+  },
+  "prompt_file":"../modeling_agent/prompts/modeling.md",
+  "shared_context":"Follow docs/real2sim_scene_generation.md and docs/pi05-portable-scene-contract-v1.md. Run a fresh one-episode initialization for pen episode000 at /opt/zetta-rsr/code/Agentic-Embodied/real_rollouts/pen/episode000. Use FoundationPose at /opt/zetta-rsr/code/Agentic-Embodied/real_rollouts/pen/PutPenInBox-rollout000-success-attempt-20261023/poses and extract the first valid pose before scene placement. Anchor observed pen/book/rack poses, table height, object metric sizes and rotations from the first available pose; infer unobserved task-relevant placements from existing poses. Generate only pens, book, pen rack, table and native full-tree LIFT robot. Use robot/lift_camera_baseline_v1.json and local_assets/lift/lift.urdf with meshes. Preserve asynchronous timestamps and measured robot states. Render sim_rgb from the generated editable scene and Isaac Sim stage, never copy real video. Run physics with contact and gravity, matching mass/friction/damping from visible behavior. Allow at most two evidence-driven modifications after pose initialization; focus on materials, texture, lighting, and physical properties, comparing Isaac renders against real video. Finish with the native portable scene contract v1 ZIP, complete dependency closure, reset state, calibration, URDF, SHA256SUMS, provenance, and one final relocation check. Record limitations honestly.",
+  "tasks":[{"id":"PenEpisode000FoundationPose","input_dir":"/opt/zetta-rsr/code/Agentic-Embodied/real_rollouts/pen/episode000","episode":0,"instruction":"Complete the fresh one-episode real2sim pipeline with FoundationPose first-valid-pose initialization, task-relevant pens/book/rack/table/LIFT robot only, measured replay, Isaac Sim renders, up to two visual/material/lighting/physics refinements, and portable_scene.zip conforming to docs/pi05-portable-scene-contract-v1.md."}]
+}

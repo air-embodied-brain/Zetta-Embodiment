@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "run_root": "../runs/pen-episode000-cropped-foundationpose",
+  "executor": {"kind":"codex","command":["codex"],"model":"gpt-6-astra","reasoning_effort":"high","sandbox":"danger-full-access","timeout_seconds":43200,"heartbeat_seconds":30},
+  "policy": {"max_attempts":2,"retry_delay_seconds":10,"stop_on_failure":true},
+  "acceptance": {"required_files":["scene.blend","verification.json","portable_scene.zip","scene.usd","physics.json","isaacsim.json","sim_rgb/front.mp4","sim_rgb/left.mp4","sim_rgb/right.mp4"],"required_checks":["robot_replay","physics","portable_bundle"],"validator_command":[],"validator_timeout_seconds":300},
+  "prompt_file":"../modeling_agent/prompts/modeling.md",
+  "shared_context":"Follow docs/real2sim_scene_generation.md and docs/pi05-portable-scene-contract-v1.md. Run only the cropped 19.338-second segment episode000_cropped, frames 2471-3051 from the original pen episode. Use FoundationPose at /opt/zetta-rsr/code/Agentic-Embodied/real_rollouts/pen/PutPenInBox-rollout000-success-attempt-20261023/poses and extract the first valid pose before scene placement. Anchor observed pen/book/rack poses, table height, object metric sizes and rotations; infer unobserved placements. Generate only pens, book, pen rack, table and native full-tree LIFT robot. Use robot/lift_camera_baseline_v1.json and local_assets/lift/lift.urdf. Render Isaac Sim outputs, align materials, texture, lighting and physical properties, allow at most two modifications, and package a portable scene contract v1 ZIP.",
+  "tasks":[{"id":"PenEpisode000CroppedFoundationPose","input_dir":"/opt/zetta-rsr/code/Agentic-Embodied/real_rollouts/pen/episode000_cropped","episode":0,"instruction":"Generate and validate the cropped pen segment only, with FoundationPose initialization, Isaac Sim renders, up to two refinements, and portable_scene.zip."}]
+}

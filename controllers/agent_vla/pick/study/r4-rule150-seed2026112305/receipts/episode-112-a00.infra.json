@@ -1,0 +1,87 @@
+{
+  "launch": {
+    "episode": "episode-112-a00",
+    "gpu": 5,
+    "model": "pi05-lift-rtc-v14-replay7-1800",
+    "output": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/rollouts/episode-112-a00",
+    "log": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/rollouts/episode-112-a00.log",
+    "server_log": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/logs/policy-gpu5-1795441269725970580.log",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/rollouts/episode-112-a00.trial.json",
+    "collision_profile": "scene",
+    "repeat": 1,
+    "inference_seed": 2026112417,
+    "environment_seed": 2026112417,
+    "source_trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-112-draw-00/trial.json",
+    "server_port": 33049,
+    "gateway_port": 44519,
+    "exit_code": 3,
+    "status": "execution_uncertain",
+    "outcome": {
+      "evaluator_id": null,
+      "recovery_attempted": false,
+      "reentry_completed": false,
+      "task_success": null
+    }
+  },
+  "accepted_layout": {
+    "id": 112,
+    "draw": 0,
+    "source": "pick--episode029",
+    "source_path": "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029",
+    "trial": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/candidates/episode-112-draw-00/trial.json",
+    "sample_weights": [
+      0.7791272663581674,
+      0.011160519317324613,
+      0.20971221432450787
+    ],
+    "pose": {
+      "position": [
+        2.7353842010645946,
+        1.119867431193093,
+        0.8222488476266185
+      ],
+      "quaternion_wxyz": [
+        -0.3413089357677907,
+        0,
+        0,
+        0.939951174458045
+      ]
+    },
+    "environment_seed": 2026112417,
+    "inference_seed": 2026112417,
+    "dependencies": {
+      "source_usd_sha256": "d28d78f90c014e9c97c97387319d4e6d0487c1753be3d138b19d21be3cb72049",
+      "resolved_assets": [
+        "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029/episode_000000/foam_cream.png",
+        "/opt/zetta-rsr/controllers/agent_vla/pick/runs/pi05_multitask_v10_replay7_step1800/pick/pick--episode029/episode_000000/foam_ochre.png"
+      ],
+      "unresolved": [],
+      "preserved_robot_tray_matrices": true,
+      "stage_metadata_preserved": true
+    },
+    "accepted": true,
+    "accepted_pose": {
+      "position_m": [
+        2.735384225845337,
+        1.1198673248291016,
+        0.8217488527297974
+      ],
+      "quaternion_wxyz": [
+        -0.34130873337172024,
+        -1.5206204864740702e-07,
+        -5.240332318645835e-08,
+        0.9399512479507469
+      ]
+    },
+    "validation": {
+      "probe": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-rule150-seed2026112305/probes/reset-112-draw-00-a00",
+      "drift10_15_m": 0.0,
+      "authored_z_difference_m": 0.0004999948968211765,
+      "initial_finger_contacts": false,
+      "journal_sha256": "da63a52bdf62b3fc863995d79f497584be3ba97c1de4c55d1d301afbafab6cfc"
+    },
+    "execution_lock_sha256": "19f41291fcd284e9adb748eab2d9d80861d321e17ac4c9a247af325c79049804",
+    "scene_sha256": "d4640a104ebf55f14055333315cb3cd260ed6a6f9216854eca2c667e2a755ac5"
+  },
+  "same_layout_seed_retry": true
+}

@@ -1,0 +1,302 @@
+{
+  "charge_phone_3--episode002": {
+    "contact": "lifted",
+    "contact_pre_step": 98,
+    "contact_pre_hand_in_phone_mm": [
+      0.4,
+      17.1,
+      86.3
+    ],
+    "contact_onset_step": 101,
+    "lift_step": 131,
+    "max_lift_mm": 127.6,
+    "release": "not retained",
+    "release_step": 165,
+    "release_pre_step": 162,
+    "release_pre_lower_edge_in_charger_mm": [
+      -54.7,
+      -59.1,
+      6.8
+    ],
+    "release_pre_axis_z": 0.761,
+    "final_lower_edge_in_charger_mm": [
+      -54.7,
+      -59.1,
+      6.8
+    ],
+    "final_axis_z": 0.761,
+    "outcome": "failure",
+    "adjustments": [],
+    "trace_steps": 420
+  },
+  "charge_phone_3--episode014": {
+    "contact": "lifted",
+    "contact_pre_step": 89,
+    "contact_pre_hand_in_phone_mm": [
+      3.1,
+      57.7,
+      74.4
+    ],
+    "contact_onset_step": 92,
+    "lift_step": 113,
+    "max_lift_mm": 125.4,
+    "release": "retained on phone pad",
+    "release_step": 165,
+    "release_pre_step": 162,
+    "release_pre_lower_edge_in_charger_mm": [
+      -18.0,
+      -10.4,
+      20.6
+    ],
+    "release_pre_axis_z": 0.92,
+    "final_lower_edge_in_charger_mm": [
+      -17.2,
+      -20.8,
+      17.3
+    ],
+    "final_axis_z": 0.889,
+    "outcome": "success",
+    "adjustments": [],
+    "trace_steps": 369
+  },
+  "charge_phone_3--episode026": {
+    "contact": "lifted",
+    "contact_pre_step": 83,
+    "contact_pre_hand_in_phone_mm": [
+      -2.2,
+      -14.1,
+      81.0
+    ],
+    "contact_onset_step": 86,
+    "lift_step": 108,
+    "max_lift_mm": 190.9,
+    "release": "retained on phone pad",
+    "release_step": 168,
+    "release_pre_step": 165,
+    "release_pre_lower_edge_in_charger_mm": [
+      -31.8,
+      -26.8,
+      35.3
+    ],
+    "release_pre_axis_z": 0.868,
+    "final_lower_edge_in_charger_mm": [
+      -34.8,
+      -24.9,
+      25.2
+    ],
+    "final_axis_z": 0.849,
+    "outcome": "success",
+    "adjustments": [],
+    "trace_steps": 342
+  },
+  "charge_phone_3--episode036": {
+    "contact": "lifted",
+    "contact_pre_step": 86,
+    "contact_pre_hand_in_phone_mm": [
+      0.9,
+      25.6,
+      80.4
+    ],
+    "contact_onset_step": 89,
+    "lift_step": 115,
+    "max_lift_mm": 211.7,
+    "release": "not retained",
+    "release_step": 195,
+    "release_pre_step": 192,
+    "release_pre_lower_edge_in_charger_mm": [
+      -51.4,
+      51.6,
+      102.6
+    ],
+    "release_pre_axis_z": 0.94,
+    "final_lower_edge_in_charger_mm": [
+      -11.2,
+      97.9,
+      5.9
+    ],
+    "final_axis_z": 0.0,
+    "outcome": "failure",
+    "adjustments": [],
+    "trace_steps": 297
+  },
+  "charge_phone_3--episode047": {
+    "contact": "lifted",
+    "contact_pre_step": 71,
+    "contact_pre_hand_in_phone_mm": [
+      4.0,
+      19.3,
+      76.5
+    ],
+    "contact_onset_step": 74,
+    "lift_step": 106,
+    "max_lift_mm": 247.9,
+    "release": "retained on phone pad",
+    "release_step": 189,
+    "release_pre_step": 186,
+    "release_pre_lower_edge_in_charger_mm": [
+      -35.7,
+      -8.1,
+      19.3
+    ],
+    "release_pre_axis_z": 0.943,
+    "final_lower_edge_in_charger_mm": [
+      -35.8,
+      -8.9,
+      17.1
+    ],
+    "final_axis_z": 0.931,
+    "outcome": "success",
+    "adjustments": [],
+    "trace_steps": 369
+  },
+  "charge_phone_3--episode059": {
+    "contact": "lifted",
+    "contact_pre_step": 93,
+    "contact_pre_hand_in_phone_mm": [
+      -1.4,
+      17.2,
+      70.2
+    ],
+    "contact_onset_step": 96,
+    "lift_step": 200,
+    "max_lift_mm": 161.2,
+    "release": "retained on phone pad",
+    "release_step": 259,
+    "release_pre_step": 256,
+    "release_pre_lower_edge_in_charger_mm": [
+      -53.6,
+      2.0,
+      43.2
+    ],
+    "release_pre_axis_z": 0.976,
+    "final_lower_edge_in_charger_mm": [
+      -54.7,
+      -8.2,
+      17.1
+    ],
+    "final_axis_z": 0.933,
+    "outcome": "success",
+    "adjustments": [],
+    "trace_steps": 335
+  },
+  "charge_phone_3--episode069": {
+    "contact": "lifted",
+    "contact_pre_step": 97,
+    "contact_pre_hand_in_phone_mm": [
+      -9.5,
+      33.2,
+      85.8
+    ],
+    "contact_onset_step": 100,
+    "lift_step": 132,
+    "max_lift_mm": 200.1,
+    "release": "retained on phone pad",
+    "release_step": 189,
+    "release_pre_step": 186,
+    "release_pre_lower_edge_in_charger_mm": [
+      -27.3,
+      -45.4,
+      73.9
+    ],
+    "release_pre_axis_z": 0.533,
+    "final_lower_edge_in_charger_mm": [
+      -30.3,
+      -13.1,
+      19.3
+    ],
+    "final_axis_z": 0.91,
+    "outcome": "success",
+    "adjustments": [],
+    "trace_steps": 360
+  },
+  "charge_phone_3--episode079": {
+    "contact": "lifted",
+    "contact_pre_step": 83,
+    "contact_pre_hand_in_phone_mm": [
+      21.1,
+      -32.9,
+      78.5
+    ],
+    "contact_onset_step": 86,
+    "lift_step": 104,
+    "max_lift_mm": 184.1,
+    "release": "not retained",
+    "release_step": 167,
+    "release_pre_step": 164,
+    "release_pre_lower_edge_in_charger_mm": [
+      0.9,
+      -53.4,
+      62.3
+    ],
+    "release_pre_axis_z": 0.729,
+    "final_lower_edge_in_charger_mm": [
+      -7.5,
+      -50.3,
+      6.7
+    ],
+    "final_axis_z": 0.789,
+    "outcome": "failure",
+    "adjustments": [],
+    "trace_steps": 282
+  },
+  "charge_phone_3--episode090": {
+    "contact": "lifted",
+    "contact_pre_step": 68,
+    "contact_pre_hand_in_phone_mm": [
+      -4.4,
+      -9.9,
+      76.9
+    ],
+    "contact_onset_step": 71,
+    "lift_step": 85,
+    "max_lift_mm": 181.3,
+    "release": "not retained",
+    "release_step": 139,
+    "release_pre_step": 136,
+    "release_pre_lower_edge_in_charger_mm": [
+      -8.7,
+      -38.1,
+      31.1
+    ],
+    "release_pre_axis_z": 0.917,
+    "final_lower_edge_in_charger_mm": [
+      -13.3,
+      -51.9,
+      4.7
+    ],
+    "final_axis_z": 0.798,
+    "outcome": "failure",
+    "adjustments": [],
+    "trace_steps": 311
+  },
+  "charge_phone_3--episode100": {
+    "contact": "lifted",
+    "contact_pre_step": 90,
+    "contact_pre_hand_in_phone_mm": [
+      4.2,
+      58.0,
+      76.9
+    ],
+    "contact_onset_step": 93,
+    "lift_step": 115,
+    "max_lift_mm": 110.9,
+    "release": "not retained",
+    "release_step": 181,
+    "release_pre_step": 178,
+    "release_pre_lower_edge_in_charger_mm": [
+      -21.2,
+      -44.0,
+      3.0
+    ],
+    "release_pre_axis_z": 0.949,
+    "final_lower_edge_in_charger_mm": [
+      -18.4,
+      -53.9,
+      2.5
+    ],
+    "final_axis_z": 0.8,
+    "outcome": "failure",
+    "adjustments": [],
+    "trace_steps": 294
+  }
+}

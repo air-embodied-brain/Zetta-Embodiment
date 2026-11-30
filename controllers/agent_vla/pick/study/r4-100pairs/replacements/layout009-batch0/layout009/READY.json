@@ -1,0 +1,5 @@
+{
+  "status": "ready",
+  "bundle": "/opt/zetta-rsr/controllers/agent_vla/pick/study/r4-100pairs/replacements/layout009-batch0/layout009/episode_000000",
+  "execution_lock_sha256": "db68a574391f886fd7b77f2e5509560c50dabf1ff72c95456f351926610f3d6d"
+}

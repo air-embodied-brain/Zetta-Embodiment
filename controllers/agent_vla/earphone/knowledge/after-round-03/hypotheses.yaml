@@ -1,0 +1,33 @@
+{
+  "hypotheses": [
+    {
+      "id": "H03",
+      "stage": "C1 Contact",
+      "risk": "VLA can change the corrected approach relation while closing or lift before a retained hold forms, causing the case to slip from the fingers or remain on the table, resulting in Contact failure before Release.",
+      "status": "proposed takeover mechanism after inconsistent adjustments",
+      "evidence_for": [
+        "Round3 pure Contact fails6/10; rule fails6/10 despite9/9 achieved positional handbacks.",
+        "Across fresh rounds1\u20133 pure fails Contact17/30; position adjustments give5/10,5/10,4/10 lifts and inconsistent downstream outcomes.",
+        "Round3 corrections01/02/05/06/10 reach0\u20130.1mm residual and still fail Contact.03/08/09 gain early holds but03/09 lose case before Release.",
+        "Successful Contact04 pure116 andrule139, Round2 rule02/08 andinitial successful fits retain case with closed commanded jaw about-2.1; preserve pose while closing, then verify following lift before VLA resumes.",
+        "Two varied live pilots establish retained Contact with stock close+lift, exact scorer predicate crosschecked; completed handbacks281/301."
+      ],
+      "evidence_against": [
+        "Wrist orientation and physical finger placement may still make the median position unsuitable; a closed jaw does not prove grasp.",
+        "Stock10mm moves consume original episode budgets; controller completion and final placement must be reported separately.",
+        "Both pilot task placements fail: original budgets leave8/34 steps after successful Contact handback. The matched round will measure this general cost without increasing budgets."
+      ],
+      "falsifier": "Holding the corrected pose through measured closure and case-following lift still fails to establish retained Contact across varied layouts."
+    }
+  ],
+  "retired": [
+    {
+      "id": "H01",
+      "reason": "Position mismatch is sometimes repairable but achieved correction does not consistently improve Contact; position-only causal claim is insufficient."
+    },
+    {
+      "id": "H02",
+      "reason": "Held-case release translations lost the case and disturbed the phone; remains unsupported."
+    }
+  ]
+}

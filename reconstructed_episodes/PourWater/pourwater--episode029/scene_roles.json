@@ -1,0 +1,87 @@
+{
+  "schema_version": "arx.scene_roles.v1",
+  "physics_scene": "/PhysicsScene",
+  "roles": {
+    "robot": [
+      "/PlacedRobot/Bodies/base_link",
+      "/PlacedRobot/Bodies/wheel_1",
+      "/PlacedRobot/Bodies/wheel_2",
+      "/PlacedRobot/Bodies/wheel_3",
+      "/PlacedRobot/Bodies/lift_1",
+      "/PlacedRobot/Bodies/h_base_link",
+      "/PlacedRobot/Bodies/h_link1_1",
+      "/PlacedRobot/Bodies/h_link2_1",
+      "/PlacedRobot/Bodies/left_arm_base_link",
+      "/PlacedRobot/Bodies/left_arm_left_catch",
+      "/PlacedRobot/Bodies/left_arm_right_catch",
+      "/PlacedRobot/Bodies/left_arm_link6",
+      "/PlacedRobot/Bodies/left_arm_link5",
+      "/PlacedRobot/Bodies/left_arm_link4",
+      "/PlacedRobot/Bodies/left_arm_link3",
+      "/PlacedRobot/Bodies/left_arm_link2",
+      "/PlacedRobot/Bodies/left_arm_link1",
+      "/PlacedRobot/Bodies/right_arm_base_link",
+      "/PlacedRobot/Bodies/right_arm_left_catch",
+      "/PlacedRobot/Bodies/right_arm_right_catch",
+      "/PlacedRobot/Bodies/right_arm_link6",
+      "/PlacedRobot/Bodies/right_arm_link5",
+      "/PlacedRobot/Bodies/right_arm_link4",
+      "/PlacedRobot/Bodies/right_arm_link3",
+      "/PlacedRobot/Bodies/right_arm_link2",
+      "/PlacedRobot/Bodies/right_arm_link1",
+      "/PlacedRobot/Joints"
+    ],
+    "task": [
+      "/PlacedRobot/Bodies/kettle",
+      "/PlacedRobot/Bodies/cup_red",
+      "/PlacedRobot/Bodies/cup_blue",
+      "/Fluids"
+    ],
+    "supports": [
+      "/Supports",
+      "/Room/Room/desk",
+      "/Room/Room/floor"
+    ],
+    "background": [
+      "/Room/Room/ceiling",
+      "/Room/Room/ceiling_camera",
+      "/Room/Room/ceiling_vent_1",
+      "/Room/Room/ceiling_vent_2",
+      "/Room/Room/closed_laptop",
+      "/Room/Room/column_window",
+      "/Room/Room/credenza",
+      "/Room/Room/curtain_continuous",
+      "/Room/Room/door_left",
+      "/Room/Room/door_right",
+      "/Room/Room/downlight_1",
+      "/Room/Room/downlight_2",
+      "/Room/Room/downlight_3",
+      "/Room/Room/downlight_4",
+      "/Room/Room/keyboard",
+      "/Room/Room/office_chair",
+      "/Room/Room/outlet_1",
+      "/Room/Room/outlet_2",
+      "/Room/Room/partition_back",
+      "/Room/Room/plant_cabinet",
+      "/Room/Room/plant_floor",
+      "/Room/Room/small_puck",
+      "/Room/Room/thermostat_1",
+      "/Room/Room/thermostat_2",
+      "/Room/Room/visitor_back",
+      "/Room/Room/vr_headset",
+      "/Room/Room/wall_back",
+      "/Room/Room/wall_doors",
+      "/Room/Room/wall_wardrobe",
+      "/Room/Room/wall_window",
+      "/Room/Room/wardrobe",
+      "/Room/Room/water_bottle",
+      "/Room/Room/water_jug"
+    ],
+    "lighting": [
+      "/Lighting"
+    ],
+    "review_cameras": [
+      "/Cameras"
+    ]
+  }
+}

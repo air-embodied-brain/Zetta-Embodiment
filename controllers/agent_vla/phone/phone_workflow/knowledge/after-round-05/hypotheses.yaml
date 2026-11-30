@@ -1,0 +1,28 @@
+{
+  "hypotheses": [
+    {
+      "id": "H01",
+      "stage": "Contact",
+      "failure_stage": "Release",
+      "risk": "VLA can approach with persistent lateral jaw asymmetry across the phone, causing the fingers to contact unevenly, resulting in a delayed or uncaptured grasp during Contact.",
+      "evidence": "Strong lateral offsets improved the grasp in R2 L02 and R3 L04/L07. R4 L05 naturally converged to X +2 mm but the rule fired at +15.6 mm and the resulting Contact failed. The longitudinal mechanism has no isolated retention improvement.",
+      "latest_review": null
+    },
+    {
+      "id": "H02",
+      "stage": "Release",
+      "failure_stage": "Release",
+      "risk": "VLA can approach release with the phone's bottom edge off the charge pad's seating corridor, causing the edge to miss the retaining tray, resulting in an unretained phone.",
+      "evidence": "R1 L08, R2 L05/L06 improved after one Release motion. R4 L07's two motions reduced Y error at handback but still missed, and R4 L01 never opened after two motions.",
+      "latest_review": null
+    },
+    {
+      "id": "H03",
+      "stage": "Release",
+      "failure_stage": "Release",
+      "risk": "VLA can let a held phone approach opening at an excessive angle to vertical, causing the lower edge to move away from the tray or pivot against the stand, resulting in an unretained placement in Release.",
+      "evidence": "R2 L09 tilted from about 39 to 51 degrees and slid in the grasp during the translation, then failed release. This is a hypothesis because grip slip may precede tilt.",
+      "latest_review": null
+    }
+  ]
+}

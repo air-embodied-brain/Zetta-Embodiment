@@ -1,7 +1,0 @@
-{
-  "schema_version": "arx.portable_scene.v2",
-  "scene_id": "close_computer_room_lift_plus_040m",
-  "task_name": "pick_eraser",
-  "authoritative_stage": "scene.usd",
-  "source": "/opt/zetta-rsr/code/rax/artifacts/pick-eraser-replay-20261117/episodes/000"
-}

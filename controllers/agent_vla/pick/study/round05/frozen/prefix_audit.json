@@ -1,0 +1,20 @@
+[
+  {
+    "source": "000",
+    "first": 62,
+    "proposals": 39,
+    "scope": "prefix only, no physical feedback"
+  },
+  {
+    "source": "003",
+    "first": 63,
+    "proposals": 16,
+    "scope": "prefix only, no physical feedback"
+  },
+  {
+    "source": "029",
+    "first": 67,
+    "proposals": 1,
+    "scope": "prefix only, no physical feedback"
+  }
+]

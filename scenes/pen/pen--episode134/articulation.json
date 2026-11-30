@@ -1,0 +1,103 @@
+{
+  "schema_version": "arx.articulation.v1",
+  "robot": "LIFT",
+  "root_body": "base_link",
+  "isaac_articulation_prim": "/PlacedRobot/Bodies/base_link",
+  "controllable_joints": [
+    "left_joint1",
+    "left_joint2",
+    "left_joint3",
+    "left_joint4",
+    "left_joint5",
+    "left_joint6",
+    "left_joint7",
+    "left_joint8",
+    "right_joint11",
+    "right_joint12",
+    "right_joint13",
+    "right_joint14",
+    "right_joint15",
+    "right_joint16",
+    "right_joint17",
+    "right_joint18"
+  ],
+  "auxiliary_robot_joints": [
+    "joint_wheel1",
+    "joint_wheel2",
+    "joint_wheel3",
+    "joint_lift",
+    "joint_h_1",
+    "joint_h_2"
+  ],
+  "non_robot_joints": [
+    "joint_wheel1",
+    "joint_wheel2",
+    "joint_wheel3",
+    "joint_lift",
+    "joint_h_1",
+    "joint_h_2"
+  ],
+  "non_robot_joints_note": "Legacy field means auxiliary non-policy robot DOFs, not task joints.",
+  "task_object_joints": [],
+  "native_links": 26,
+  "native_joints": 25,
+  "units": {
+    "revolute": "rad",
+    "prismatic": "m"
+  },
+  "calibration_file": "calibration/lift_camera_baseline_v1.json",
+  "calibration_sha256": "96b76be0c943514cbce99cab5c638af7bdf581c67b24d1be63a4973cf5ba7c65",
+  "calibration_version": 1,
+  "right_arm_signs": [
+    -1,
+    -1,
+    1,
+    1,
+    -1,
+    -1
+  ],
+  "left_arm_signs": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "right_arm_offsets_rad": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "jaw_total_formula": "clip(SDK,0,5)*0.089/5",
+  "maximum_per_catch_m": 0.0445,
+  "camera_extrinsics": "Transferred baseline v1, not independently measured for this episode.",
+  "initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_h_1": -0.00286102294921875,
+    "left_joint1": -0.00095367431640625,
+    "right_joint11": 0.06351566314697266,
+    "joint_h_2": 0.6664026975631714,
+    "left_joint2": -0.00057220458984375,
+    "right_joint12": -0.00629425048828125,
+    "left_joint3": 0.01430511474609375,
+    "right_joint13": 0.07267093658447266,
+    "left_joint4": -0.036049842834472656,
+    "right_joint14": -0.2181374579668045,
+    "left_joint5": -0.01544952392578125,
+    "right_joint15": 0.10700416564941406,
+    "left_joint6": 0.004068467766046524,
+    "right_joint16": 0.00705718994140625,
+    "left_joint7": -0.0013410780811682343,
+    "left_joint8": 0.0013410780811682343,
+    "right_joint17": -0.04359689727425575,
+    "right_joint18": 0.04359689727425575,
+    "joint_lift": 0.47731555938720704
+  },
+  "lift_height_change_m": 0.3
+}

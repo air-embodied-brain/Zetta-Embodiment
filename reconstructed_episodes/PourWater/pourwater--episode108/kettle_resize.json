@@ -1,0 +1,64 @@
+{
+  "variant": "kettle-21x11-camera-v2",
+  "source_scene": "/opt/external/robo_data/simulated/PourWater/pourwater--episode108/scene_cupfit",
+  "source_selected_replay": "/opt/external/robo_data/simulated/PourWater/pourwater--episode108/physical_replay_cupfit",
+  "visual_dimensions_before_m": [
+    0.19672338962557132,
+    0.09133287829658344,
+    0.13515113997143136
+  ],
+  "visual_dimensions_after_m": [
+    0.20999999889191476,
+    0.11000000081095519,
+    0.13515113997143136
+  ],
+  "kettle_local_scale_xyz": [
+    1.0674887231238663,
+    1.2043855624783792,
+    1.0
+  ],
+  "source_mesh_uniform_scale_m": 0.19608536362648007,
+  "visual_bottom_world_m": 0.8090298134737267,
+  "collision_bottom_world_m": 0.8124458193778992,
+  "collision_piece_count": 212,
+  "orthogonal_boxes_retained": 4,
+  "affine_convex_hulls": 208,
+  "maximum_collider_vertex_affine_error_m": 3.707040716061094e-09,
+  "starting_particle_count": 5861,
+  "dry_mass_kg": 0.41999998688697815,
+  "diagonal_inertia_before_kg_m2": [
+    0.0007999999797903001,
+    0.0010000000474974513,
+    0.0010000000474974513
+  ],
+  "diagonal_inertia_after_kg_m2": [
+    0.0009802178084801594,
+    0.0010837193599327992,
+    0.0012639371886226584
+  ],
+  "spout": {
+    "reference_report": "/opt/zetta-rsr/code/astra-real2sim-refinement/runs/water-episode001-physics-correction-v5/collision_repair_report.json",
+    "inlet_local_m": [
+      0.07326162005431858,
+      0.0,
+      0.03137365818023681
+    ],
+    "outlet_local_m": [
+      0.0991112129178209,
+      0.0,
+      0.05968696955655742
+    ],
+    "direction_local_unit": [
+      0.6742453032055525,
+      0.0,
+      0.7385074617803481
+    ],
+    "source_circular_inner_radius_m": 0.005882560908794402,
+    "source_radial_affine_local_xyz": [
+      1.0674887231238663,
+      1.2043855624783792,
+      1.0
+    ],
+    "note": "Apply the inverse scale before testing an old circular cross-section. All spout lining hulls carry the same affine."
+  }
+}

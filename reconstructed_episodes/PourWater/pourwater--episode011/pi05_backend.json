@@ -1,0 +1,40 @@
+{
+  "schema_version": "arx.portable_scene.v2",
+  "backend": "isaacsim",
+  "stage": "scene.usd",
+  "binding": "isaacsim.json",
+  "requires": [
+    "Isaac Sim 5.1",
+    "PhysX GPU particle fluids",
+    "NVIDIA CUDA GPU"
+  ],
+  "particle_fluids_supported_by_provided_reset_code": true,
+  "reset_implementation": "scripts/validate_room_tasks.py",
+  "legacy_adapter_compatibility": "not established",
+  "policy_inference_executed": false,
+  "lift_height_change_m": 0.3,
+  "robot_initial_joint_positions": {
+    "joint_wheel1": 0.0,
+    "joint_wheel2": 0.0,
+    "joint_wheel3": 0.0,
+    "joint_lift": 0.47742618560791017,
+    "joint_h_1": -0.00247955322265625,
+    "joint_h_2": 0.6666288375854492,
+    "left_catch_joint1": -0.04361386699676513,
+    "left_catch_joint2": 0.04361386699676513,
+    "left_arm_joint6": -0.3938732147216797,
+    "left_arm_joint5": 0.00858306884765625,
+    "left_arm_joint4": -0.033379554748535156,
+    "left_arm_joint3": 0.02040863037109375,
+    "left_arm_joint2": -0.00057220458984375,
+    "left_arm_joint1": 0.13866615295410156,
+    "right_catch_joint1": -0.043600286674499514,
+    "right_catch_joint2": 0.043600286674499514,
+    "right_arm_joint6": 0.14133644104003906,
+    "right_arm_joint5": -0.01125335693359375,
+    "right_arm_joint4": -0.10624122619628906,
+    "right_arm_joint3": 0.037194252014160156,
+    "right_arm_joint2": -0.00629425048828125,
+    "right_arm_joint1": -0.011523737572133541
+  }
+}

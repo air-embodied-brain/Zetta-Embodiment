@@ -1,0 +1,57 @@
+{
+  "schema_version": "zetta_arx_task_v1",
+  "task_id": 0,
+  "name": "pick_eraser",
+  "display_name": "PickEraser",
+  "instruction": "Pick up the eraser from the whiteboard tray and hold it",
+  "execution_steps": 30,
+  "max_steps": 240,
+  "control": {
+    "lock_left_arm": false,
+    "lock_right_arm": false,
+    "lock_right_gripper": false,
+    "zero_left_model_state": false,
+    "zero_right_model_state": false,
+    "model_left_gripper": null,
+    "model_right_gripper": null,
+    "arm_filter_alpha": 0.35,
+    "gripper_filter_alpha": 0.35,
+    "max_joint_delta": 100.0,
+    "max_gripper_delta": 100.0,
+    "gripper_command_offsets": [
+      0,
+      0
+    ]
+  },
+  "starting_scenes": {
+    "selection": "explicit",
+    "default_scene_id": "close_computer_room_lift_plus_040m",
+    "allowed_scene_ids": [
+      "close_computer_room_lift_plus_040m"
+    ]
+  },
+  "start_state": [
+    0.00286102294921875,
+    -0.00057220458984375,
+    0.01888275146484375,
+    -0.036812782287597656,
+    0.01544952392578125,
+    0.02231597900390625,
+    -3.3317769813537597,
+    0.057030677795410156,
+    -0.00743865966796875,
+    0.01316070556640625,
+    -0.038720130920410156,
+    0.08182621002197266,
+    -0.09670448303222656,
+    -3.3317769813537597
+  ],
+  "success": {
+    "evaluator": "unscored",
+    "parameters": {}
+  },
+  "failure": {
+    "evaluator": "nonfinite_state",
+    "parameters": {}
+  }
+}

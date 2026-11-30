@@ -1,0 +1,5 @@
+{
+  "source_bytes": 52701711,
+  "xz_archive_bytes": 52968548,
+  "decision": "PNG already compressed; retain original byte-identical images. Remove only this redundant temporary compression-test archive."
+}
