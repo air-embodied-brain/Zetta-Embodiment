@@ -4,13 +4,14 @@
     {
       "dataset": "/path/to/PutPenInBox",
       "task": "PutPenInBox",
-      "instruction": "Pick up the pen and put it in the pen box.",
+      "instruction": "Pick up the pen and place it in the pen box.",
+      "active_arms": ["right"],
       "validation_episodes": [12, 17]
     },
     {
       "dataset": "/path/to/PutPenInBox-Agent-Sim",
       "task": "PutPenInBox",
-      "instruction": "Pick up the pen and put it in the pen box.",
+      "instruction": "Pick up the pen and place it in the pen box.",
       "train_episodes": [0, 1, 2, 3],
       "validation_episodes": []
     }

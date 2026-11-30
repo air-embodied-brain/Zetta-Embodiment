@@ -4,6 +4,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 import json
 from pathlib import Path
+import re
 import shutil
 import tempfile
 
@@ -26,6 +27,35 @@ ACTION_TIMES = ("source.host_monotonic_ns", "source.action_monotonic_ns")
 
 def write_json(path, payload):
     path.write_text(json.dumps(payload, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+
+
+def deployment_tasks(records):
+    tasks = {}
+    for record in records:
+        if not record["train_windows"]:
+            continue
+        task, prompt = record["task"], record["instruction"]
+        if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_-]{0,63}", task) or task == "custom" or not 1 <= len(prompt) <= 300:
+            raise ValueError(f"invalid deployment task ID or instruction: {task!r}")
+        entry = tasks.setdefault(task, {"id": task, "prompt": prompt})
+        if entry["prompt"] != prompt:
+            raise ValueError(f"conflicting instructions for {task}")
+        for key in ("label", "active_arms"):
+            if key not in record:
+                continue
+            value = record[key]
+            if key == "label" and (not isinstance(value, str) or not 1 <= len(value.strip()) <= 100):
+                raise ValueError(f"invalid label for {task}")
+            if key == "active_arms":
+                if not isinstance(value, list) or value not in (["left"], ["right"], ["left", "right"], ["right", "left"]):
+                    raise ValueError(f"invalid active arms for {task}")
+                value = sorted(value)
+            if key in entry and entry[key] != value:
+                raise ValueError(f"conflicting {key} for {task}")
+            entry[key] = value
+    if not 1 <= len(tasks) <= 64:
+        raise ValueError("expected 1–64 distinct training tasks")
+    return list(tasks.values())
 
 
 def read_dataset(root):
@@ -218,6 +248,7 @@ def prepare_source(source, dst, root):
     record = {"id": dst.name, "task": task, "instruction": instruction, "dataset": str(dataset),
               "train_episodes": sorted(train), "validation_episodes": sorted(val),
               "train_windows": len(starts), "validation_windows": len(windows["val"])}
+    record.update({key: source[key] for key in ("label", "active_arms") if key in source})
     return record, state[starts], actions[starts]
 
 
@@ -265,7 +296,7 @@ def prepare(manifest, output):
         asset.mkdir(parents=True)
         write_json(asset / "norm_stats.json", {"norm_stats": stats})
         write_json(temporary / "dataset.json", {"schema": "rsr.pi05.arx.prepared.v1", "fps": FPS,
-                   "action_semantics": ACTION_SEMANTICS, "sources": records})
+                   "action_semantics": ACTION_SEMANTICS, "sources": records, "tasks": deployment_tasks(records)})
         temporary.rename(output)
     finally:
         if temporary.exists():

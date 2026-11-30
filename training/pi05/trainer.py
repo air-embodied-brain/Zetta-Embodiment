@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from dataset import LiftDataset
-from prepare import ACTION_DIM, FPS, HORIZON, STATE_DIM, write_json
+from prepare import ACTION_DIM, FPS, HORIZON, STATE_DIM, deployment_tasks, write_json
 
 BASE_PARAMS = "gs://openpi-assets/checkpoints/pi05_base/params"
 
@@ -45,11 +45,12 @@ def parse_args():
     return args
 
 
-def model_info(directory, output, step, args, data_hash, tokenizer_hash):
+def model_info(directory, output, step, args, data_hash, tokenizer_hash, tasks):
     if not (directory / "params/_METADATA").is_file() or not (directory / "assets/lift/norm_stats.json").is_file():
         raise RuntimeError(f"incomplete OpenPI checkpoint: {directory}")
     info = {"model": f"{output.name}-{step}", "architecture": "pi05", "base_model": "pi05_base",
             "training_scope": "full_fine_tuning", "parameter_variant": "ema", "steps": step,
+            "weight_type": "full", "checkpoint_step": step, "tasks": tasks,
             "state_dim": STATE_DIM, "action_dim": ACTION_DIM, "action_horizon": HORIZON, "fps": FPS,
             "rtc_trained": args.rtc_max_delay > 0, "rtc_training_max_delay": args.rtc_max_delay,
             "first_action_offset_s": 1 / FPS, "dataset_manifest_sha256": data_hash,
@@ -66,6 +67,7 @@ def main():
     output = args.output.resolve()
     train = LiftDataset(args.data, "train", args.tokenizer)
     val = LiftDataset(args.data, "val", args.tokenizer)
+    tasks = deployment_tasks(train.records)
     if args.preflight:
         print("Data samples:", len(train), "train,", len(val), "validation")
         for split, dataset in (("train", train), ("validation", val)):
@@ -151,7 +153,7 @@ def main():
         if checkpoint_step is not None:
             state = checkpoints.restore_state(manager, state, train_loader, step=checkpoint_step)
             model_info(output / "checkpoints" / str(checkpoint_step), output, checkpoint_step,
-                       args, data_hash, tokenizer_hash)
+                       args, data_hash, tokenizer_hash, tasks)
 
         update = jax.jit(functools.partial(train_step, cfg),
                          in_shardings=(replicated, state_sharding, batches),
@@ -186,7 +188,7 @@ def main():
             if save:
                 checkpoints.save_state(manager, state, train_loader, step)
                 manager.wait_until_finished()
-                model_info(output / "checkpoints" / str(step), output, step, args, data_hash, tokenizer_hash)
+                model_info(output / "checkpoints" / str(step), output, step, args, data_hash, tokenizer_hash, tasks)
         logging.info("EMA checkpoint: %s", output / "checkpoints" / str(args.steps))
 
 

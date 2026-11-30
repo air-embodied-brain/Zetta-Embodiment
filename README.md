@@ -66,6 +66,8 @@ Read the [short construction guide](code/astra-real2sim-refinement/readme.md) or
 
 Use the [training guide](training/pi05/README.md) to prepare ARX LIFT LeRobot v3 datasets and fully fine-tune the official `pi05_base` checkpoint with the bundled OpenPI JAX trainer. It exports EMA parameters, LIFT normalization statistics, and model metadata for the policy server.
 
+The [ARX LIFT deployment guide](deployment/arx_lift/README.md) covers exporting the trained checkpoint, installing it on the robot's NUC, previewing live predictions, and running through the existing real-robot supervisor.
+
 ### Agent + VLA
 
 Give a fresh agent the bundle-root [AGENT.md](AGENT.md). Its main entrypoint is the [Agent+VLA workflow skill](code/Agentic-Embodied/.agents/skills/vla-failure-analysis/SKILL.md), which links inspection, review, adjustment, rollback, takeover, and tool references.

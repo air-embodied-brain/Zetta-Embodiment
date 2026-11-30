@@ -6,6 +6,8 @@ Use Linux with CUDA-enabled NVIDIA GPUs, Python 3.11 and `uv`. The trainer uses 
 
 Copy [datasets.example.json](datasets.example.json) and enter your LeRobot v3 paths, task prompts and episode splits. Relative paths resolve from the manifest directory. Leave `train_episodes` absent to use all episodes outside `validation_episodes`. A source can contribute to either split or both. Assign an entire original recording to one split if it was segmented into multiple episodes. Use the same instruction and task name across real and simulated sources for the same task.
 
+For physical deployment, use the same semantic task ID as the NUC console. Optional `label` and `active_arms` (for example `["right"]`) are exported with the exact training prompt. See the [ARX LIFT deployment guide](../../deployment/arx_lift/README.md) to export and run the trained policy on the robot.
+
 ```bash
 bash tools/train_pi05.sh setup
 bash tools/train_pi05.sh prepare --manifest datasets.json --output /local/rsr-data
