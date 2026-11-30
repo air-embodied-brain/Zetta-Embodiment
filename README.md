@@ -54,6 +54,30 @@ Use `--mode pure-vla` for the baseline. Use a new output directory for each run.
 
 [Scene inventory](manifest/scenes.json) · [Controller entries](CONTROLLERS.md) · [Validation results](manifest/code-validation.json)
 
+### Real-robot inference on ARX LIFT
+
+Use an ARX LIFT with the ARX SDK, three RGB cameras, and the existing `chenfu-control.service` and `chenfu-policy.service` running on the robot's NUC. Start with a completed LIFT checkpoint from the [Pi0.5 training guide](training/pi05/README.md). The policy reads head and wrist RGB plus 17 values of robot feedback, and predicts dual-arm end-effector and gripper targets at 20 Hz.
+
+1. **Export and transfer.** On the training machine, package the EMA weights, normalization, and trained task prompts. Transfer the resulting directory to a staging location on the NUC.
+
+   ```bash
+   python3 deployment/arx_lift/model_bundle.py export \
+     --checkpoint output/pi05-rsr/checkpoints/30000 \
+     --output output/pi05-rsr-30000
+   rsync -a --partial output/pi05-rsr-30000/ arx-nuc:~/chenfu/transfers/pi05-rsr-30000/
+   ```
+
+2. **Install and preview.** From a copy of this repository on the NUC, install the bundle. Open `http://127.0.0.1:8765/policy` on the NUC, load `pi05-rsr-30000`, and choose a trained task. Use **Single prediction preview** to check a prediction with live camera images and feedback before moving the robot.
+
+   ```bash
+   python3 deployment/arx_lift/model_bundle.py install \
+     --bundle ~/chenfu/transfers/pi05-rsr-30000
+   ```
+
+3. **Run on the robot.** Prepare the robot and task area at the console, set the task's initial head and lift pose, and select the execution arm or arms. Confirm locally and click **Start real inference**. The existing NUC supervisor executes the policy through the ARX SDK and handles feedback checks, the control lease, and stopping.
+
+See the [ARX LIFT deployment guide](deployment/arx_lift/README.md) for terminal commands, SSD installation, and optional rollout recording.
+
 ## Simulation construction
 
 A simulated scene can be constructed from three-view rgb observations and robot states of a real ARX Lift execution episode. Fit task-object geometry and placement against synchronized front and wrist views. Use measured grasp/release poses as placement constraints, then replay robot commands with their original timestamps. Check appearance and physical behavior in all three views before exporting the initial scene and reset configuration.
@@ -66,7 +90,7 @@ Read the [short construction guide](code/astra-real2sim-refinement/readme.md) or
 
 Use the [training guide](training/pi05/README.md) to prepare ARX LIFT LeRobot v3 datasets and fully fine-tune the official `pi05_base` checkpoint with the bundled OpenPI JAX trainer. It exports EMA parameters, LIFT normalization statistics, and model metadata for the policy server.
 
-The [ARX LIFT deployment guide](deployment/arx_lift/README.md) covers exporting the trained checkpoint, installing it on the robot's NUC, previewing live predictions, and running through the existing real-robot supervisor.
+After training, follow the [real-robot inference quickstart](#real-robot-inference-on-arx-lift) to use the checkpoint on the ARX LIFT.
 
 ### Agent + VLA
 
