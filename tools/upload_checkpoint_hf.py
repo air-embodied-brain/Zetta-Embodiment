@@ -52,8 +52,10 @@ tags:
 ---
 # Zetta-RSR Pi0.5 v14 replay finetune (step 1800)
 
-Initialized from the v14 step-45000 EMA export and finetuned for 1800 steps
-on simulated replays (162 entries across seven tasks; all used for training).
+The model was trained for **45,000 steps on 10 real-world indoor tasks**,
+then finetuned for **1,800 steps on simulated replays**
+(162 entries across seven tasks; all used for training).
+The replay finetune initializes from the v14 step-45000 EMA export.
 Tasks: PutPenInBox, PourWater, ChargePhone, ChargeEarphone, DumpTrash,
 PickEraser, and WipeWhiteboard.
 
