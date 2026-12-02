@@ -2,6 +2,7 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.41455-b31b1b.svg)](https://arxiv.org/abs/2611.41455)
 [![Project Page](https://img.shields.io/badge/Project-Website-2088FF?logo=googlechrome&logoColor=white)](https://air-embodied-brain.github.io/zetta-rsr/)
+[![Model](https://img.shields.io/badge/🤗_Hugging_Face-Model-FFD21E)](https://huggingface.co/fredzheng/zetta-rsr-pi05-v14-replay1800)
 
 https://github.com/user-attachments/assets/8d147a62-8ae7-4e4b-b432-2d1154e27469
 
@@ -13,7 +14,7 @@ https://github.com/user-attachments/assets/d7c95775-62a1-4565-a5fd-4261764449ae
 
 ### Install
 
-Use Linux with an NVIDIA GPU, **Isaac Sim 5.1**, and `uv`. Keep Isaac Sim and Pi0.5 in separate Python environments. Supply a compatible Pi0.5 checkpoint and its tokenizer; weights are not included.
+Use Linux with an NVIDIA GPU, **Isaac Sim 5.1**, and `uv`. Keep Isaac Sim and Pi0.5 in separate Python environments. Use our [v14 replay-finetuned Pi0.5 checkpoint](https://huggingface.co/fredzheng/zetta-rsr-pi05-v14-replay1800), trained for 45,000 steps on 10 real-world indoor tasks and finetuned for 1,800 steps on simulated replays. Download the weights separately and supply the compatible PaliGemma tokenizer.
 
 From the bundle root:
 
@@ -24,7 +25,11 @@ source tools/env.sh
 export ARX_ISAAC_PYTHON=/path/to/isaac/python.sh
 "$ARX_ISAAC_PYTHON" -m pip install -r requirements-runtime.txt
 
-export PI05_ARX_BUNDLE=/path/to/pi05-checkpoint
+# Download the published checkpoint (requires the Hugging Face CLI).
+# Install with: python3 -m pip install -U huggingface_hub
+hf download fredzheng/zetta-rsr-pi05-v14-replay1800 \
+  --local-dir output/pi05-v14-replay1800
+export PI05_ARX_BUNDLE="$PWD/output/pi05-v14-replay1800"
 export PI05_TOKENIZER=/path/to/paligemma_tokenizer.model
 export PI05_ENV_DIR="$PWD/.pi05-venv"
 bash code/Agentic-Embodied/scripts/deployment/setup_pi05_arx_env.sh
