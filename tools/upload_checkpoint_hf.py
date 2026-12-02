@@ -59,22 +59,11 @@ The replay finetune initializes from the v14 step-45000 EMA export.
 Tasks: PutPenInBox, PourWater, ChargePhone, ChargeEarphone, DumpTrash,
 PickEraser, and WipeWhiteboard.
 
-This is an OpenPI Orbax/OCDBT inference export, not a Transformers model.
-Keep the complete params/ directory intact. No optimizer/trainer state is included.
-Use assets/lift/norm_stats.json and task_inactive_arm_anchors.json at inference;
-a compatible runtime must implement task_inactive_state_v1 preprocessing.
-Interface: 17 state values, 16 physical action values, three cameras, 20 Hz,
-action horizon 50, and trained RTC delays 0-10. Task prompts are in MODEL_INFO.json.
-The prompt catalog also includes tasks inherited from the base model and does
-not imply those tasks were included in this replay finetune.
-
 Tokenizer and compatible OpenPI runtime must be supplied separately.
 Check the upstream base model and tokenizer terms before reuse or redistribution;
 no additional weight license is asserted here.
 
-Paper: https://arxiv.org/abs/2611.41455
-Project: https://air-embodied-brain.github.io/zetta-rsr/
-Code: https://github.com/air-embodied-brain/Zetta-Embodiment/tree/feat/rsr
+[**📄 Paper**](https://arxiv.org/abs/2611.41455) · [**🌐 Project**](https://air-embodied-brain.github.io/zetta-rsr/) · [**💻 Code**](https://github.com/air-embodied-brain/Zetta-Embodiment/tree/feat/rsr)
 """
     api.upload_file(repo_id=args.repo_id, repo_type="model", path_in_repo="README.md",
                     path_or_fileobj=io.BytesIO(card.encode()), commit_message="Add model usage notes")
