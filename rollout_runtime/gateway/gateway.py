@@ -915,6 +915,11 @@ class RuntimeGateway:
             record = self.sessions.get(session_id)
         except RuntimeApiError as exc:
             return err(exc.info)
+        async with record.lock:
+            return await self._close_locked_session(record)
+
+    async def _close_locked_session(self, record: SessionRecord) -> Result[None]:
+        session_id = record.session_id
         if record.state is SessionState.CLOSED:
             return ok(None)
         try:
@@ -922,9 +927,10 @@ class RuntimeGateway:
                 await self._release_lost_binding(record)
                 self.sessions.finish_close(session_id)
             else:
-                self.sessions.begin_close(session_id)
+                if record.state is not SessionState.CLOSING:
+                    self.sessions.begin_close(session_id)
                 if self._dispatcher is not None and record.worker_rank is not None:
-                    await self._dispatcher.send_control(
+                    result = await self._dispatcher.send_control(
                         record.worker_rank,
                         ControlEnvelope(
                             request_id=new_request_id(),
@@ -933,6 +939,10 @@ class RuntimeGateway:
                             payload={"binding_token": record.binding_token},
                         ),
                     )
+                    if not result.ok:
+                        raise RuntimeApiError(
+                            result.error or self._synthesize_error(result)
+                        )
                 self.sessions.finish_close(session_id)
         except RuntimeApiError as exc:
             self.metrics.record_error(exc.info.code.name)
@@ -1436,6 +1446,11 @@ class RuntimeGateway:
             # the worker is never touched (the first of the four cancellation states).
             self.metrics.record_operation(operation.name.lower(), "cancelled")
             return err(cancelled)
+        try:
+            self._require_session(record.session_id, operation)
+        except RuntimeApiError as exc:
+            self.operations.fail(request_id, exc.info)
+            raise
         if mutating:
             self.sessions.begin_operation(record, request_id)
             operation_seq = self.sessions.allocate_operation_seq(record)

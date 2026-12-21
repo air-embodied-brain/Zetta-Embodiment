@@ -2048,12 +2048,16 @@ class RuntimeEnvWorker:
         Args:
             session_id: Session identifier.
         """
-        slot = self.sessions.pop(session_id, None)
+        slot = self.sessions.get(session_id)
         if slot is None:
             return
-        pool = self.pools.find(slot.pool_key)
-        if pool is not None:
-            pool.release(slot.slot_index)
+        async with slot.lock:
+            if self.sessions.get(session_id) is not slot:
+                return
+            self.sessions.pop(session_id)
+            pool = self.pools.find(slot.pool_key)
+            if pool is not None:
+                pool.release(slot.slot_index)
 
     async def renew_lease(self, session_id: SessionId, lease_expiration: float) -> None:
         """Update the session's lease expiration time.
